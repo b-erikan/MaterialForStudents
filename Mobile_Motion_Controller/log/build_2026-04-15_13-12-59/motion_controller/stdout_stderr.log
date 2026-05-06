@@ -1,0 +1,44 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/motion_control_start.dir/src/motion_control.cpp.o[0m
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:5[m[K,
+                 from [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:1[m[K:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kbool MPC::[01;32m[Koptimize[m[K(Eigen::VectorXd, Eigen::MatrixXd)[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:125:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass MPC[m[K’ has no member named ‘[01m[Kget_logger[m[K’
+  125 |         RCLCPP_ERROR(this->[01;31m[Kget_logger[m[K(), "Current states vector must be exactly 6 elements long!");
+      |                            [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:125:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass MPC[m[K’ has no member named ‘[01m[Kget_logger[m[K’
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:125:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  125 |         [01;31m[KRCLCPP_ERROR[m[K(this->get_logger(), "Current states vector must be exactly 6 elements long!");
+      |         [01;31m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:125:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass MPC[m[K’ has no member named ‘[01m[Kget_logger[m[K’
+  125 |         RCLCPP_ERROR(this->[01;31m[Kget_logger[m[K(), "Current states vector must be exactly 6 elements long!");
+      |                            [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:125:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass MPC[m[K’ has no member named ‘[01m[Kget_logger[m[K’
+  125 |         RCLCPP_ERROR(this->[01;31m[Kget_logger[m[K(), "Current states vector must be exactly 6 elements long!");
+      |                            [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:[m[K In constructor ‘[01m[KPID::[01;32m[KPID[m[K(float, float, float, float, float)[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:94:35:[m[K [01;35m[Kwarning: [m[K‘[01m[KPID::prev_output_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   94 |     float prev_error_, integral_, [01;35m[Kprev_output_[m[K, derivative_;
+      |                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:92:11:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kfloat PID::dt_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   92 |     float [01;35m[Kdt_[m[K;          // dt_ comes before max_output_
+      |           [01;35m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:240:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+  240 | [01;35m[KPID[m[K::PID(float kp, float ki, float kd, float dt, float max_output)
+      | [01;35m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[Kupdate_wheel_speeds[m[K(float, float, float)[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:382:51:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kw_max_sqr[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  382 |     const float Lx = 0.65, Ly = 0.65, Rw = 0.125, [01;35m[Kw_max_sqr[m[K = 400;
+      |                                                   [01;35m[K^~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KstartControlLoop[m[K()[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:719:20:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KcurrentIndex[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  719 |             size_t [01;35m[KcurrentIndex[m[K = selectNearestPoint(desired_states);
+      |                    [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:694:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KendTime[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  694 |     double [01;35m[KendTime[m[K = desired_trajectory.back().time;
+      |            [01;35m[K^~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/motion_control_start.dir/build.make:76: CMakeFiles/motion_control_start.dir/src/motion_control.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/motion_control_start.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

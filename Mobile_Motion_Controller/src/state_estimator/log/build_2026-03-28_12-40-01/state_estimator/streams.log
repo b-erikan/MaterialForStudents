@@ -1,0 +1,62 @@
+[0.022s] Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator -DCMAKE_INSTALL_PREFIX=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator
+[0.222s] -- The C compiler identification is GNU 13.3.0
+[0.375s] -- The CXX compiler identification is GNU 13.3.0
+[0.401s] -- Detecting C compiler ABI info
+[0.530s] -- Detecting C compiler ABI info - done
+[0.542s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.543s] -- Detecting C compile features
+[0.543s] -- Detecting C compile features - done
+[0.556s] -- Detecting CXX compiler ABI info
+[0.680s] -- Detecting CXX compiler ABI info - done
+[0.696s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.697s] -- Detecting CXX compile features
+[0.697s] -- Detecting CXX compile features - done
+[0.706s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.898s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.062s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.131s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.152s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.180s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.212s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.342s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.348s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.478s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.513s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.556s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.690s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[1.792s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[1.842s] -- Found tf2: 0.36.19 (/opt/ros/jazzy/share/tf2/cmake)
+[1.852s] -- Found tf2_ros: 0.36.19 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[2.072s] -- Found tf2_geometry_msgs: 0.36.19 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[2.094s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[2.096s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[2.096s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.224s] -- Configuring done (2.2s)
+[2.247s] -- Generating done (0.0s)
+[2.257s] -- Build files have been written to: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator
+[2.268s] Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator -DCMAKE_INSTALL_PREFIX=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator
+[2.270s] Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator -- -j8 -l8
+[2.342s] [ 50%] [32mBuilding CXX object CMakeFiles/mecanum_odometry.dir/src/mecanum_odometry.cpp.o[0m
+[12.956s] [100%] [32m[1mLinking CXX executable mecanum_odometry[0m
+[13.511s] [100%] Built target mecanum_odometry
+[13.525s] Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator -- -j8 -l8
+[13.536s] Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator
+[13.547s] -- Install configuration: ""
+[13.547s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/lib/state_estimator/mecanum_odometry
+[13.556s] -- Set non-toolchain portion of runtime path of "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/lib/state_estimator/mecanum_odometry" to ""
+[13.557s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/ament_index/resource_index/package_run_dependencies/state_estimator
+[13.557s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/ament_index/resource_index/parent_prefix_path/state_estimator
+[13.557s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/environment/ament_prefix_path.sh
+[13.557s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/environment/ament_prefix_path.dsv
+[13.557s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/environment/path.sh
+[13.557s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/environment/path.dsv
+[13.557s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/local_setup.bash
+[13.558s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/local_setup.sh
+[13.558s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/local_setup.zsh
+[13.558s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/local_setup.dsv
+[13.558s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/package.dsv
+[13.558s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/ament_index/resource_index/packages/state_estimator
+[13.558s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/cmake/state_estimatorConfig.cmake
+[13.559s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/cmake/state_estimatorConfig-version.cmake
+[13.559s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/package.xml
+[13.561s] Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator

@@ -1,0 +1,12 @@
+{
+  "package_name": "xsens_srvs",
+  "output_dir": "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs/rosidl_generator_type_description/xsens_srvs",
+  "idl_tuples": [
+    "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs/rosidl_adapter/xsens_srvs:srv/StartRecording.idl",
+    "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs/rosidl_adapter/xsens_srvs:srv/Trigger.idl"
+  ],
+  "include_paths": [
+    "service_msgs:/opt/ros/jazzy/share/service_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+MPC_Base_Control/__init__.py
+MPC_Base_Control/mpc_node.py
+MPC_Base_Control.egg-info/PKG-INFO
+MPC_Base_Control.egg-info/SOURCES.txt
+MPC_Base_Control.egg-info/dependency_links.txt
+MPC_Base_Control.egg-info/entry_points.txt
+MPC_Base_Control.egg-info/requires.txt
+MPC_Base_Control.egg-info/top_level.txt
+MPC_Base_Control.egg-info/zip-safe
+resource/MPC_Base_Control

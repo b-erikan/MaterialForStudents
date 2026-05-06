@@ -1,0 +1,37 @@
+[1.574s] Invoking command in '/home/lrs-rptu/Projects/Ahmet/odom_visualizer': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/odom_visualizer build --build-base /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build install --record /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/install.log --single-version-externally-managed install_data
+[2.047s] running egg_info
+[2.048s] creating build/odom_visualizer/odom_visualizer.egg-info
+[2.077s] writing build/odom_visualizer/odom_visualizer.egg-info/PKG-INFO
+[2.077s] writing dependency_links to build/odom_visualizer/odom_visualizer.egg-info/dependency_links.txt
+[2.078s] writing entry points to build/odom_visualizer/odom_visualizer.egg-info/entry_points.txt
+[2.078s] writing requirements to build/odom_visualizer/odom_visualizer.egg-info/requires.txt
+[2.078s] writing top-level names to build/odom_visualizer/odom_visualizer.egg-info/top_level.txt
+[2.078s] writing manifest file 'build/odom_visualizer/odom_visualizer.egg-info/SOURCES.txt'
+[2.161s] reading manifest file 'build/odom_visualizer/odom_visualizer.egg-info/SOURCES.txt'
+[2.163s] writing manifest file 'build/odom_visualizer/odom_visualizer.egg-info/SOURCES.txt'
+[2.163s] running build
+[2.163s] running build_py
+[2.164s] creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build
+[2.164s] creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build/lib
+[2.164s] creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build/lib/odom_visualizer
+[2.164s] copying odom_visualizer/__init__.py -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build/lib/odom_visualizer
+[2.164s] copying odom_visualizer/odom_plotter.py -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build/lib/odom_visualizer
+[2.164s] running install
+[2.180s] running install_lib
+[2.218s] creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer
+[2.218s] copying /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build/lib/odom_visualizer/__init__.py -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer
+[2.219s] copying /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build/lib/odom_visualizer/odom_plotter.py -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer
+[2.219s] byte-compiling /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer/__init__.py to __init__.cpython-312.pyc
+[2.219s] byte-compiling /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer/odom_plotter.py to odom_plotter.cpython-312.pyc
+[2.221s] running install_data
+[2.221s] creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/share/ament_index
+[2.222s] creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/share/ament_index/resource_index
+[2.222s] creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/share/ament_index/resource_index/packages
+[2.222s] copying resource/odom_visualizer -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/share/ament_index/resource_index/packages
+[2.222s] copying package.xml -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/share/odom_visualizer
+[2.222s] running install_egg_info
+[2.259s] Copying build/odom_visualizer/odom_visualizer.egg-info to /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer-0.0.0-py3.12.egg-info
+[2.261s] running install_scripts
+[2.492s] Installing plotter script to /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/odom_visualizer
+[2.492s] writing list of installed files to '/home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/install.log'
+[2.540s] Invoked command in '/home/lrs-rptu/Projects/Ahmet/odom_visualizer' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/odom_visualizer build --build-base /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build install --record /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/install.log --single-version-externally-managed install_data

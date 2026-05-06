@@ -1,0 +1,25 @@
+[0.034s] Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com -- -j8 -l8
+[0.139s] [  2%] Built target base_com__rosidl_generator_type_description
+[0.159s] [  2%] Built target ament_cmake_python_copy_base_com
+[0.179s] [  5%] Built target base_com__cpp
+[0.216s] [ 19%] Built target base_com__rosidl_generator_c
+[0.308s] [ 27%] Built target base_com__rosidl_typesupport_c
+[0.310s] [ 36%] Built target base_com__rosidl_typesupport_fastrtps_c
+[0.319s] [ 44%] Built target base_com__rosidl_typesupport_introspection_c
+[0.338s] [ 52%] Built target base_com__rosidl_typesupport_introspection_cpp
+[0.340s] [ 61%] Built target base_com__rosidl_typesupport_cpp
+[0.358s] [ 69%] Built target base_com__rosidl_typesupport_fastrtps_cpp
+[0.412s] [ 69%] Built target base_com
+[0.440s] [ 75%] Built target start_com
+[0.463s] [ 77%] Built target base_com__py
+[0.511s] [ 83%] Built target base_com__rosidl_generator_py
+[0.572s] [ 88%] Built target base_com_s__rosidl_typesupport_fastrtps_c
+[0.587s] [ 94%] Built target base_com_s__rosidl_typesupport_c
+[0.590s] [100%] Built target base_com_s__rosidl_typesupport_introspection_c
+[0.779s] running egg_info
+[0.826s] writing base_com.egg-info/PKG-INFO
+[0.826s] writing dependency_links to base_com.egg-info/dependency_links.txt
+[0.826s] writing top-level names to base_com.egg-info/top_level.txt
+[0.938s] reading manifest file 'base_com.egg-info/SOURCES.txt'
+[0.940s] writing manifest file 'base_com.egg-info/SOURCES.txt'
+[0.988s] [100%] Built target ament_cmake_python_build_base_com_egg

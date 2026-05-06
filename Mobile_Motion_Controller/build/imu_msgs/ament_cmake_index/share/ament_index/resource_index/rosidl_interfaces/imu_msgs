@@ -1,0 +1,8 @@
+msg/IMUData.idl
+msg/IMUData.msg
+msg/IMUDataArray.idl
+msg/IMUDataArray.msg
+msg/IMUDataSingle.idl
+msg/IMUDataSingle.msg
+msg/Quaternion.idl
+msg/Quaternion.msg

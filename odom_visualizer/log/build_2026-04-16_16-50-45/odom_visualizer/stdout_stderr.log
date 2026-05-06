@@ -1,0 +1,28 @@
+running develop
+Removing /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom-visualizer.egg-link (link to .)
+running egg_info
+writing build/odom_visualizer/odom_visualizer.egg-info/PKG-INFO
+writing dependency_links to build/odom_visualizer/odom_visualizer.egg-info/dependency_links.txt
+writing entry points to build/odom_visualizer/odom_visualizer.egg-info/entry_points.txt
+writing requirements to build/odom_visualizer/odom_visualizer.egg-info/requires.txt
+writing top-level names to build/odom_visualizer/odom_visualizer.egg-info/top_level.txt
+reading manifest file 'build/odom_visualizer/odom_visualizer.egg-info/SOURCES.txt'
+writing manifest file 'build/odom_visualizer/odom_visualizer.egg-info/SOURCES.txt'
+running build
+running build_py
+copying odom_visualizer/odom_plotter.py -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build/lib/odom_visualizer
+running install
+running install_lib
+creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer
+copying /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build/lib/odom_visualizer/__init__.py -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer
+copying /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build/lib/odom_visualizer/odom_plotter.py -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer
+byte-compiling /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer/odom_plotter.py to odom_plotter.cpython-312.pyc
+running install_data
+copying resource/odom_visualizer -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/share/ament_index/resource_index/packages
+copying package.xml -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/share/odom_visualizer
+running install_egg_info
+Copying build/odom_visualizer/odom_visualizer.egg-info to /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer-0.0.0-py3.12.egg-info
+running install_scripts
+Installing plotter script to /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/odom_visualizer
+writing list of installed files to '/home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/install.log'

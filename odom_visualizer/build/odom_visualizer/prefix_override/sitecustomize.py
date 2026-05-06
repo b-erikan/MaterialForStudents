@@ -1,0 +1,4 @@
+import sys
+if sys.prefix == '/usr':
+    sys.real_prefix = sys.prefix
+    sys.prefix = sys.exec_prefix = '/home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer'

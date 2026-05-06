@@ -1,0 +1,21 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/motion_control_start.dir/src/motion_control.cpp.o[0m
+[100%] [32m[1mLinking CXX executable motion_control_start[0m
+[100%] Built target motion_control_start
+-- Install configuration: ""
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/lib/motion_controller/motion_control_start
+-- Set non-toolchain portion of runtime path of "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/lib/motion_controller/motion_control_start" to ""
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/ament_index/resource_index/package_run_dependencies/motion_controller
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/ament_index/resource_index/parent_prefix_path/motion_controller
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/environment/ament_prefix_path.sh
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/environment/ament_prefix_path.dsv
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/environment/path.sh
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/environment/path.dsv
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/local_setup.bash
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/local_setup.sh
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/local_setup.zsh
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/local_setup.dsv
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/package.dsv
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/ament_index/resource_index/packages/motion_controller
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/cmake/motion_controllerConfig.cmake
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/cmake/motion_controllerConfig-version.cmake
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/package.xml

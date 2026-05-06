@@ -1,0 +1,385 @@
+[0.092s] Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller': AMENT_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller -- -j8 -l8
+[0.251s] [ 50%] [32mBuilding CXX object CMakeFiles/motion_control_start.dir/src/motion_control.cpp.o[0m
+[5.803s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[5.804s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[5.804s]                  from [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:5[m[K,
+[5.804s]                  from [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:1[m[K:
+[5.804s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kbool MPC::[01;32m[Koptimize[m[K(Eigen::VectorXd, Eigen::MatrixXd)[m[K’:
+[5.805s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:125:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass MPC[m[K’ has no member named ‘[01m[Kget_logger[m[K’
+[5.806s]   125 |         RCLCPP_ERROR(this->[01;31m[Kget_logger[m[K("MPC"), "Current states vector must be exactly 6 elements long!");
+[5.806s]       |                            [01;31m[K^~~~~~~~~~[m[K
+[5.806s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:125:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass MPC[m[K’ has no member named ‘[01m[Kget_logger[m[K’
+[5.806s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:125:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[5.806s]   125 |         [01;31m[KRCLCPP_ERROR[m[K(this->get_logger("MPC"), "Current states vector must be exactly 6 elements long!");
+[5.807s]       |         [01;31m[K^~~~~~~~~~~~[m[K
+[5.807s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K:
+[5.807s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:125:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass MPC[m[K’ has no member named ‘[01m[Kget_logger[m[K’
+[5.807s]   125 |         RCLCPP_ERROR(this->[01;31m[Kget_logger[m[K("MPC"), "Current states vector must be exactly 6 elements long!");
+[5.807s]       |                            [01;31m[K^~~~~~~~~~[m[K
+[5.807s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:125:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass MPC[m[K’ has no member named ‘[01m[Kget_logger[m[K’
+[5.808s]   125 |         RCLCPP_ERROR(this->[01;31m[Kget_logger[m[K("MPC"), "Current states vector must be exactly 6 elements long!");
+[5.808s]       |                            [01;31m[K^~~~~~~~~~[m[K
+[5.808s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:138:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass MPC[m[K’ has no member named ‘[01m[Kget_logger[m[K’
+[5.808s]   138 |         RCLCPP_ERROR(this->[01;31m[Kget_logger[m[K("MPC"), "Desired states matrix must be 6x(N+1)!");
+[5.808s]       |                            [01;31m[K^~~~~~~~~~[m[K
+[5.808s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:138:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass MPC[m[K’ has no member named ‘[01m[Kget_logger[m[K’
+[5.809s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:138:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[5.809s]   138 |         [01;31m[KRCLCPP_ERROR[m[K(this->get_logger("MPC"), "Desired states matrix must be 6x(N+1)!");
+[5.809s]       |         [01;31m[K^~~~~~~~~~~~[m[K
+[5.809s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:138:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass MPC[m[K’ has no member named ‘[01m[Kget_logger[m[K’
+[5.809s]   138 |         RCLCPP_ERROR(this->[01;31m[Kget_logger[m[K("MPC"), "Desired states matrix must be 6x(N+1)!");
+[5.809s]       |                            [01;31m[K^~~~~~~~~~[m[K
+[5.810s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:138:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass MPC[m[K’ has no member named ‘[01m[Kget_logger[m[K’
+[5.810s]   138 |         RCLCPP_ERROR(this->[01;31m[Kget_logger[m[K("MPC"), "Desired states matrix must be 6x(N+1)!");
+[5.810s]       |                            [01;31m[K^~~~~~~~~~[m[K
+[5.819s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:[m[K In constructor ‘[01m[KPID::[01;32m[KPID[m[K(float, float, float, float, float)[m[K’:
+[5.819s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:94:11:[m[K [01;35m[Kwarning: [m[K‘[01m[KPID::dt_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.819s]    94 |     float [01;35m[Kdt_[m[K;
+[5.819s]       |           [01;35m[K^~~[m[K
+[5.819s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:91:26:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kfloat PID::max_output_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.819s]    91 |     float kp_, ki_, kd_, [01;35m[Kmax_output_[m[K;
+[5.820s]       |                          [01;35m[K^~~~~~~~~~~[m[K
+[5.820s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:240:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.820s]   240 | [01;35m[KPID[m[K::PID(float kp, float ki, float kd, float dt, float max_output)
+[5.820s]       | [01;35m[K^~~[m[K
+[5.821s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In constructor ‘[01m[KController::[01;32m[KController[m[K()[m[K’:
+[5.821s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:276:112:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::Node()[m[K’
+[5.821s]   276 | Controller::Controller() : vx_meas(0.0), vy_meas(0.0), wz_meas(0.0), px_meas(0.0), py_meas(0.0), theta_meas(0.0[01;31m[K)[m[K
+[5.821s]       |                                                                                                                [01;31m[K^[m[K
+[5.822s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[5.822s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[5.822s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172[m[K:
+[5.822s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:1629:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Node::[01;32m[KNode[m[K(const rclcpp::Node&, const std::string&)[m[K’
+[5.822s]  1629 |   [01;36m[KNode[m[K(
+[5.822s]       |   [01;36m[K^~~~[m[K
+[5.823s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:1629:3:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 0 provided
+[5.823s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:103:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Node::[01;32m[KNode[m[K(const std::string&, const std::string&, const rclcpp::NodeOptions&)[m[K’
+[5.823s]   103 |   explicit [01;36m[KNode[m[K(
+[5.823s]       |            [01;36m[K^~~~[m[K
+[5.823s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:103:12:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 0 provided
+[5.824s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:91:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Node::[01;32m[KNode[m[K(const std::string&, const rclcpp::NodeOptions&)[m[K’
+[5.826s]    91 |   explicit [01;36m[KNode[m[K(
+[5.826s]       |            [01;36m[K^~~~[m[K
+[5.826s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:91:12:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 0 provided
+[5.855s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:285:26:[m[K [01;31m[Kerror: [m[K‘[01m[Knh[m[K’ was not declared in this scope
+[5.855s]   285 |     prediction_viz_pub = [01;31m[Knh[m[K.advertise<visualization_msgs::msg::MarkerArray>("predicted_trajectory", 1);
+[5.855s]       |                          [01;31m[K^~[m[K
+[5.855s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:285:75:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[5.856s]   285 |     prediction_viz_pub = nh.advertise<visualization_msgs::msg::MarkerArray[01;31m[K>[m[K("predicted_trajectory", 1);
+[5.856s]       |                                                                           [01;31m[K^[m[K
+[5.856s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:285:77:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[5.856s]   285 |     prediction_viz_pub = nh.advertise<visualization_msgs::msg::MarkerArray>([01;35m[K"predicted_trajectory"[m[K, 1);
+[5.856s]       |                                                                             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.860s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KsaveLogFile[m[K()[m[K’:
+[5.860s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:331:42:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[5.860s]   331 |             RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Could not open log file: %s", log_filename.c_str());
+[5.861s]       |                          [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[5.861s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[5.861s]   144 |   [01;36m[Kget_logger[m[K() const;
+[5.861s]       |   [01;36m[K^~~~~~~~~~[m[K
+[5.861s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[5.861s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:331:42:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[5.862s]   331 |             RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Could not open log file: %s", log_filename.c_str());
+[5.862s]       |                          [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[5.862s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[5.862s]   144 |   [01;36m[Kget_logger[m[K() const;
+[5.862s]       |   [01;36m[K^~~~~~~~~~[m[K
+[5.862s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[5.863s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:331:13:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[5.863s]   331 |             [01;31m[KRCLCPP_ERROR[m[K(this->get_logger("MPC"), "Could not open log file: %s", log_filename.c_str());
+[5.863s]       |             [01;31m[K^~~~~~~~~~~~[m[K
+[5.863s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:331:42:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[5.863s]   331 |             RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Could not open log file: %s", log_filename.c_str());
+[5.864s]       |                          [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[5.864s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[5.864s]   144 |   [01;36m[Kget_logger[m[K() const;
+[5.864s]       |   [01;36m[K^~~~~~~~~~[m[K
+[5.865s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[5.865s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:331:42:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[5.865s]   331 |             RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Could not open log file: %s", log_filename.c_str());
+[5.865s]       |                          [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[5.865s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[5.866s]   144 |   [01;36m[Kget_logger[m[K() const;
+[5.866s]       |   [01;36m[K^~~~~~~~~~[m[K
+[5.866s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[5.869s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[Kupdate_wheel_speeds[m[K(float, float, float)[m[K’:
+[5.869s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:394:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[5.869s]   394 |         RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Wheel speed limit exceeded!!\n\n Front Left Wheel: %.2f\n Front Right Wheel: %.2f\n Rear Left Wheel:%.2f\n Rear Right Wheel: %.2f\n", w1, w2, w3, w4);
+[5.869s]       |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[5.870s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[5.870s]   144 |   [01;36m[Kget_logger[m[K() const;
+[5.870s]       |   [01;36m[K^~~~~~~~~~[m[K
+[5.870s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[5.870s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:394:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[5.870s]   394 |         RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Wheel speed limit exceeded!!\n\n Front Left Wheel: %.2f\n Front Right Wheel: %.2f\n Rear Left Wheel:%.2f\n Rear Right Wheel: %.2f\n", w1, w2, w3, w4);
+[5.871s]       |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[5.871s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[5.871s]   144 |   [01;36m[Kget_logger[m[K() const;
+[5.871s]       |   [01;36m[K^~~~~~~~~~[m[K
+[5.871s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[5.871s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:394:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[5.872s]   394 |         [01;31m[KRCLCPP_ERROR[m[K(this->get_logger("MPC"), "Wheel speed limit exceeded!!\n\n Front Left Wheel: %.2f\n Front Right Wheel: %.2f\n Rear Left Wheel:%.2f\n Rear Right Wheel: %.2f\n", w1, w2, w3, w4);
+[5.872s]       |         [01;31m[K^~~~~~~~~~~~[m[K
+[5.872s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:394:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[5.872s]   394 |         RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Wheel speed limit exceeded!!\n\n Front Left Wheel: %.2f\n Front Right Wheel: %.2f\n Rear Left Wheel:%.2f\n Rear Right Wheel: %.2f\n", w1, w2, w3, w4);
+[5.873s]       |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[5.873s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[5.873s]   144 |   [01;36m[Kget_logger[m[K() const;
+[5.873s]       |   [01;36m[K^~~~~~~~~~[m[K
+[5.873s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[5.874s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:394:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[5.874s]   394 |         RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Wheel speed limit exceeded!!\n\n Front Left Wheel: %.2f\n Front Right Wheel: %.2f\n Rear Left Wheel:%.2f\n Rear Right Wheel: %.2f\n", w1, w2, w3, w4);
+[5.874s]       |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[5.874s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[5.874s]   144 |   [01;36m[Kget_logger[m[K() const;
+[5.874s]       |   [01;36m[K^~~~~~~~~~[m[K
+[5.875s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[5.875s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:410:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing rclcpp::Publisher<base_com::msg::BaseWheelVel_<std::allocator<void> > >::SharedPtr = class std::shared_ptr<rclcpp::Publisher<base_com::msg::BaseWheelVel_<std::allocator<void> > > >[m[K’ {aka ‘[01m[Kclass std::shared_ptr<rclcpp::Publisher<base_com::msg::BaseWheelVel_<std::allocator<void> > > >[m[K’} has no member named ‘[01m[Kpublish[m[K’
+[5.875s]   410 |     VelCmdPub.[01;31m[Kpublish[m[K(wheel_speed_command);
+[5.875s]       |               [01;31m[K^~~~~~~[m[K
+[5.875s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:381:51:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kw_max_sqr[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.875s]   381 |     const float Lx = 0.65, Ly = 0.65, Rw = 0.125, [01;35m[Kw_max_sqr[m[K = 400;
+[5.876s]       |                                                   [01;35m[K^~~~~~~~~[m[K
+[5.903s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KvisualizePredictedTrajectory[m[K(const std::vector<double, std::allocator<double> >&)[m[K’:
+[5.903s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:498:6:[m[K [01;31m[Kerror: [m[K‘[01m[Kpath_line_strip[m[K’ was not declared in this scope
+[5.903s]   498 |      [01;31m[Kpath_line_strip[m[K;
+[5.904s]       |      [01;31m[K^~~~~~~~~~~~~~~[m[K
+[5.926s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:503:30:[m[K [01;31m[Kerror: [m[K‘[01m[K::LINE_STRIP[m[K’ has not been declared
+[5.926s]   503 |     path_line_strip.type = ::[01;31m[KLINE_STRIP[m[K;
+[5.926s]       |                              [01;31m[K^~~~~~~~~~[m[K
+[5.928s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:515:24:[m[K [01;31m[Kerror: [m[K‘[01m[KPoint[m[K’ is not a member of ‘[01m[Kgeometry_msgs[m[K’
+[5.928s]   515 |         geometry_msgs::[01;31m[KPoint[m[K p;
+[5.928s]       |                        [01;31m[K^~~~~[m[K
+[5.928s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:515:24:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[5.929s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:37:8:[m[K [01;36m[Knote: [m[K  ‘[01m[KPoint[m[K’
+[5.929s]    37 | struct [01;36m[KPoint[m[K {
+[5.929s]       |        [01;36m[K^~~~~[m[K
+[5.929s] In file included from [01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/pose__struct.hpp:24[m[K,
+[5.929s]                  from [01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__struct.hpp:24[m[K,
+[5.930s]                  from [01m[K/opt/ros/jazzy/include/nav_msgs/nav_msgs/msg/detail/odometry__struct.hpp:26[m[K,
+[5.930s]                  from [01m[K/opt/ros/jazzy/include/nav_msgs/nav_msgs/msg/odometry.hpp:7[m[K,
+[5.931s]                  from [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:26[m[K:
+[5.931s] [01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/point__struct.hpp:154:7:[m[K [01;36m[Knote: [m[K  ‘[01m[Kgeometry_msgs::msg::Point[m[K’
+[5.931s]   154 | using [01;36m[KPoint[m[K =
+[5.931s]       |       [01;36m[K^~~~~[m[K
+[5.944s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:516:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kp[m[K’ was not declared in this scope
+[5.945s]   516 |         [01;31m[Kp[m[K.x = point.x;
+[5.945s]       |         [01;31m[K^[m[K
+[5.945s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:561:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing rclcpp::Publisher<visualization_msgs::msg::MarkerArray_<std::allocator<void> > >::SharedPtr = class std::shared_ptr<rclcpp::Publisher<visualization_msgs::msg::MarkerArray_<std::allocator<void> > > >[m[K’ {aka ‘[01m[Kclass std::shared_ptr<rclcpp::Publisher<visualization_msgs::msg::MarkerArray_<std::allocator<void> > > >[m[K’} has no member named ‘[01m[Kpublish[m[K’
+[5.946s]   561 |     prediction_viz_pub.[01;31m[Kpublish[m[K(marker_array);
+[5.946s]       |                        [01;31m[K^~~~~~~[m[K
+[5.946s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> > Controller::[01;32m[KinterpolateVelocities[m[K(const std::vector<double, std::allocator<double> >&)[m[K’:
+[5.947s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:574:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[5.947s]   574 |         RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Not enough inputs for interpolation!")
+[5.948s]       |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[5.949s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[5.949s]   144 |   [01;36m[Kget_logger[m[K() const;
+[5.949s]       |   [01;36m[K^~~~~~~~~~[m[K
+[5.949s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[5.950s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:574:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[5.950s]   574 |         RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Not enough inputs for interpolation!")
+[5.950s]       |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[5.950s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[5.950s]   144 |   [01;36m[Kget_logger[m[K() const;
+[5.951s]       |   [01;36m[K^~~~~~~~~~[m[K
+[5.951s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[5.951s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:574:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[5.951s]   574 |         [01;31m[KRCLCPP_ERROR[m[K(this->get_logger("MPC"), "Not enough inputs for interpolation!")
+[5.951s]       |         [01;31m[K^~~~~~~~~~~~[m[K
+[5.951s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:574:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[5.952s]   574 |         RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Not enough inputs for interpolation!")
+[5.952s]       |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[5.952s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[5.952s]   144 |   [01;36m[Kget_logger[m[K() const;
+[5.952s]       |   [01;36m[K^~~~~~~~~~[m[K
+[5.953s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[5.953s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:574:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[5.953s]   574 |         RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Not enough inputs for interpolation!")
+[5.953s]       |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[5.953s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[5.954s]   144 |   [01;36m[Kget_logger[m[K() const;
+[5.954s]       |   [01;36m[K^~~~~~~~~~[m[K
+[5.954s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[5.954s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:575:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kreturn[m[K’
+[5.954s]   575 |         [01;31m[Kreturn[m[K interpolated_velocities;
+[5.954s]       |         [01;31m[K^~~~~~[m[K
+[6.042s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KsystemIdentificationLoop[m[K()[m[K’:
+[6.043s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:663:27:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ was not declared in this scope; did you mean ‘[01m[KNode[m[K’?
+[6.043s]   663 |         rclcpp::spin_some([01;31m[Knode[m[K);
+[6.043s]       |                           [01;31m[K^~~~[m[K
+[6.043s]       |                           [32m[KNode[m[K
+[6.045s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KstartControlLoop[m[K()[m[K’:
+[6.045s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:697:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ has not been declared
+[6.046s]   697 |         [01;31m[Kros[m[K::Time current_time = this->now();
+[6.046s]       |         [01;31m[K^~~[m[K
+[6.047s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:723:46:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.047s]   723 |                 RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "MPC optimization failed!");
+[6.048s]       |                              [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.048s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.048s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.048s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.048s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.049s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:723:46:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.049s]   723 |                 RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "MPC optimization failed!");
+[6.049s]       |                              [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.049s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.049s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.049s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.050s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.050s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:723:17:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[6.050s]   723 |                 [01;31m[KRCLCPP_ERROR[m[K(this->get_logger("MPC"), "MPC optimization failed!");
+[6.050s]       |                 [01;31m[K^~~~~~~~~~~~[m[K
+[6.050s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:723:46:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.050s]   723 |                 RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "MPC optimization failed!");
+[6.051s]       |                              [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.051s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.051s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.051s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.051s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.052s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:723:46:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.052s]   723 |                 RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "MPC optimization failed!");
+[6.052s]       |                              [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.052s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.052s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.052s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.053s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.053s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:705:20:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KcurrentIndex[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.053s]   705 |             size_t [01;35m[KcurrentIndex[m[K = selectNearestPoint(desired_states);
+[6.053s]       |                    [01;35m[K^~~~~~~~~~~~[m[K
+[6.060s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:756:27:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ was not declared in this scope; did you mean ‘[01m[KNode[m[K’?
+[6.060s]   756 |         rclcpp::spin_some([01;31m[Knode[m[K);
+[6.060s]       |                           [01;31m[K^~~~[m[K
+[6.061s]       |                           [32m[KNode[m[K
+[6.061s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:680:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KendTime[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.061s]   680 |     double [01;35m[KendTime[m[K = desired_trajectory.back().time;
+[6.061s]       |            [01;35m[K^~~~~~~[m[K
+[6.061s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kbool Controller::[01;32m[KreadWaypoints[m[K(const std::string&, std::vector<Point>&)[m[K’:
+[6.062s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:771:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.062s]   771 |         RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Could not open waypoint file!");
+[6.062s]       |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.063s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.063s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.063s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.063s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.063s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:771:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.064s]   771 |         RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Could not open waypoint file!");
+[6.064s]       |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.064s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.064s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.065s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.065s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.065s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:771:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[6.065s]   771 |         [01;31m[KRCLCPP_ERROR[m[K(this->get_logger("MPC"), "Could not open waypoint file!");
+[6.066s]       |         [01;31m[K^~~~~~~~~~~~[m[K
+[6.066s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:771:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.066s]   771 |         RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Could not open waypoint file!");
+[6.066s]       |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.066s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.066s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.067s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.067s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.067s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:771:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.067s]   771 |         RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Could not open waypoint file!");
+[6.067s]       |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.067s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.067s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.068s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.068s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.068s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:794:50:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.068s]   794 |                     RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "This is a trajectory file, not a path file!");
+[6.068s]       |                                  [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.068s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.068s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.069s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.069s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.069s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:794:50:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.069s]   794 |                     RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "This is a trajectory file, not a path file!");
+[6.069s]       |                                  [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.070s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.070s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.070s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.070s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.070s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:794:21:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[6.070s]   794 |                     [01;31m[KRCLCPP_ERROR[m[K(this->get_logger("MPC"), "This is a trajectory file, not a path file!");
+[6.070s]       |                     [01;31m[K^~~~~~~~~~~~[m[K
+[6.071s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:794:50:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.071s]   794 |                     RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "This is a trajectory file, not a path file!");
+[6.071s]       |                                  [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.071s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.071s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.071s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.072s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.072s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:794:50:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.072s]   794 |                     RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "This is a trajectory file, not a path file!");
+[6.072s]       |                                  [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.072s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.073s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.073s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.073s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.073s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:801:50:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.073s]   801 |                     RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Invalid path file structure. The column headers should be in the [X, Y , Angle] order!");
+[6.073s]       |                                  [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.074s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.074s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.074s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.074s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.074s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:801:50:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.074s]   801 |                     RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Invalid path file structure. The column headers should be in the [X, Y , Angle] order!");
+[6.074s]       |                                  [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.075s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.075s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.075s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.075s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.075s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:801:21:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[6.075s]   801 |                     [01;31m[KRCLCPP_ERROR[m[K(this->get_logger("MPC"), "Invalid path file structure. The column headers should be in the [X, Y , Angle] order!");
+[6.075s]       |                     [01;31m[K^~~~~~~~~~~~[m[K
+[6.076s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:801:50:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.076s]   801 |                     RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Invalid path file structure. The column headers should be in the [X, Y , Angle] order!");
+[6.076s]       |                                  [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.076s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.076s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.076s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.076s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.076s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:801:50:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.076s]   801 |                     RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Invalid path file structure. The column headers should be in the [X, Y , Angle] order!");
+[6.076s]       |                                  [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.076s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.077s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.077s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.077s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.087s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KwriteTrajectoryToCSV[m[K(const std::vector<TrajectoryPoint>&, const std::string&)[m[K’:
+[6.087s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:1020:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.087s]  1020 |         RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Could not open trajectory file!");
+[6.087s]       |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.087s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.087s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.087s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.088s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.088s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:1020:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.088s]  1020 |         RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Could not open trajectory file!");
+[6.088s]       |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.088s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.088s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.088s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.088s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.088s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:1020:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[6.088s]  1020 |         [01;31m[KRCLCPP_ERROR[m[K(this->get_logger("MPC"), "Could not open trajectory file!");
+[6.088s]       |         [01;31m[K^~~~~~~~~~~~[m[K
+[6.088s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:1020:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.089s]  1020 |         RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Could not open trajectory file!");
+[6.089s]       |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.089s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.089s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.089s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.089s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[6.089s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:1020:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::get_logger(const char [4])[m[K’
+[6.090s]  1020 |         RCLCPP_ERROR([01;31m[Kthis->get_logger("MPC")[m[K, "Could not open trajectory file!");
+[6.090s]       |                      [01;31m[K~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.090s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[6.090s]   144 |   [01;36m[Kget_logger[m[K() const;
+[6.090s]       |   [01;36m[K^~~~~~~~~~[m[K
+[6.091s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:144:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[9.588s] gmake[2]: *** [CMakeFiles/motion_control_start.dir/build.make:76: CMakeFiles/motion_control_start.dir/src/motion_control.cpp.o] Error 1
+[9.588s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/motion_control_start.dir/all] Error 2
+[9.589s] gmake: *** [Makefile:146: all] Error 2
+[9.592s] Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller' returned '2': AMENT_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller -- -j8 -l8

@@ -1,0 +1,175 @@
+[0.024s] Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs -- -j8 -l8
+[0.119s] [  2%] Built target xsens_srvs__rosidl_generator_type_description
+[0.159s] [ 15%] Built target ament_cmake_python_copy_xsens_srvs
+[0.160s] [ 20%] Built target xsens_srvs__rosidl_generator_c
+[0.202s] [ 22%] Built target xsens_srvs__cpp
+[0.221s] [ 31%] Built target xsens_srvs__rosidl_typesupport_introspection_c
+[0.265s] [ 40%] Built target xsens_srvs__rosidl_typesupport_c
+[0.268s] [ 50%] Built target xsens_srvs__rosidl_typesupport_fastrtps_c
+[0.300s] [ 59%] Built target xsens_srvs__rosidl_typesupport_introspection_cpp
+[0.308s] [ 68%] Built target xsens_srvs__rosidl_typesupport_cpp
+[0.340s] [ 77%] Built target xsens_srvs__rosidl_typesupport_fastrtps_cpp
+[0.377s] [ 77%] Built target xsens_srvs
+[0.420s] [ 79%] Built target xsens_srvs__py
+[0.462s] [ 86%] Built target xsens_srvs__rosidl_generator_py
+[0.545s] [ 90%] Built target xsens_srvs_s__rosidl_typesupport_fastrtps_c
+[0.549s] [ 95%] Built target xsens_srvs_s__rosidl_typesupport_c
+[0.553s] [100%] Built target xsens_srvs_s__rosidl_typesupport_introspection_c
+[0.764s] running egg_info
+[0.823s] writing xsens_srvs.egg-info/PKG-INFO
+[0.823s] writing dependency_links to xsens_srvs.egg-info/dependency_links.txt
+[0.824s] writing top-level names to xsens_srvs.egg-info/top_level.txt
+[1.025s] reading manifest file 'xsens_srvs.egg-info/SOURCES.txt'
+[1.026s] writing manifest file 'xsens_srvs.egg-info/SOURCES.txt'
+[1.117s] [100%] Built target ament_cmake_python_build_xsens_srvs_egg
+[1.139s] Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs -- -j8 -l8
+[1.141s] Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs
+[1.169s] -- Install configuration: ""
+[1.169s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/ament_index/resource_index/rosidl_interfaces/xsens_srvs
+[1.169s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/srv/StartRecording.json
+[1.169s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/srv/Trigger.json
+[1.169s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs
+[1.169s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv
+[1.169s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/start_recording.h
+[1.169s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail
+[1.170s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/start_recording__type_support.h
+[1.170s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/trigger__type_support.h
+[1.170s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/trigger__description.c
+[1.170s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/start_recording__functions.h
+[1.171s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/start_recording__functions.c
+[1.171s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/trigger__functions.c
+[1.171s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/trigger__functions.h
+[1.172s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/start_recording__description.c
+[1.172s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/start_recording__struct.h
+[1.172s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/trigger__type_support.c
+[1.172s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/start_recording__type_support.c
+[1.172s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/trigger__struct.h
+[1.173s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/trigger.h
+[1.173s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/msg
+[1.173s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/msg/rosidl_generator_c__visibility_control.h
+[1.173s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/environment/library_path.sh
+[1.173s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/environment/library_path.dsv
+[1.173s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/libxsens_srvs__rosidl_generator_c.so
+[1.173s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs
+[1.174s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv
+[1.174s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail
+[1.174s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/start_recording__rosidl_typesupport_fastrtps_c.h
+[1.174s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/trigger__rosidl_typesupport_fastrtps_c.h
+[1.174s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/msg
+[1.174s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.174s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/libxsens_srvs__rosidl_typesupport_fastrtps_c.so
+[1.175s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs
+[1.175s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv
+[1.175s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail
+[1.175s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/trigger__rosidl_typesupport_introspection_c.h
+[1.175s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/start_recording__rosidl_typesupport_introspection_c.h
+[1.175s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/trigger__type_support.c
+[1.175s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/start_recording__type_support.c
+[1.176s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/msg
+[1.176s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.176s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/libxsens_srvs__rosidl_typesupport_introspection_c.so
+[1.176s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/libxsens_srvs__rosidl_typesupport_c.so
+[1.176s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs
+[1.176s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv
+[1.177s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/start_recording.hpp
+[1.177s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/trigger.hpp
+[1.177s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail
+[1.177s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/start_recording__struct.hpp
+[1.177s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/trigger__traits.hpp
+[1.177s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/start_recording__type_support.hpp
+[1.177s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/start_recording__builder.hpp
+[1.178s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/trigger__builder.hpp
+[1.178s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/trigger__type_support.hpp
+[1.178s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/trigger__struct.hpp
+[1.178s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/start_recording__traits.hpp
+[1.178s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/msg
+[1.178s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.178s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs
+[1.179s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv
+[1.179s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail
+[1.179s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/dds_fastrtps
+[1.179s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/trigger__rosidl_typesupport_fastrtps_cpp.hpp
+[1.179s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/start_recording__rosidl_typesupport_fastrtps_cpp.hpp
+[1.180s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/msg
+[1.180s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.180s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/libxsens_srvs__rosidl_typesupport_fastrtps_cpp.so
+[1.180s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs
+[1.180s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv
+[1.180s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail
+[1.180s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/trigger__rosidl_typesupport_introspection_cpp.hpp
+[1.181s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/start_recording__rosidl_typesupport_introspection_cpp.hpp
+[1.181s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/trigger__type_support.cpp
+[1.181s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/include/xsens_srvs/xsens_srvs/srv/detail/start_recording__type_support.cpp
+[1.181s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/libxsens_srvs__rosidl_typesupport_introspection_cpp.so
+[1.181s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/libxsens_srvs__rosidl_typesupport_cpp.so
+[1.181s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/environment/pythonpath.sh
+[1.182s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/environment/pythonpath.dsv
+[1.182s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs-1.2.0-py3.12.egg-info
+[1.182s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs-1.2.0-py3.12.egg-info/top_level.txt
+[1.182s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs-1.2.0-py3.12.egg-info/PKG-INFO
+[1.182s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs-1.2.0-py3.12.egg-info/SOURCES.txt
+[1.182s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs-1.2.0-py3.12.egg-info/dependency_links.txt
+[1.182s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs
+[1.182s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/srv
+[1.182s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/srv/_start_recording_s.c
+[1.182s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/srv/_start_recording.py
+[1.182s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/srv/_trigger_s.c
+[1.182s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/srv/__init__.py
+[1.183s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/srv/_trigger.py
+[1.183s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/xsens_srvs_s__rosidl_typesupport_fastrtps_c.so
+[1.183s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/__init__.py
+[1.183s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/xsens_srvs_s__rosidl_typesupport_c.so
+[1.183s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/_xsens_srvs_s.ep.rosidl_typesupport_introspection_c.c
+[1.183s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/_xsens_srvs_s.ep.rosidl_typesupport_c.c
+[1.183s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/xsens_srvs_s__rosidl_typesupport_introspection_c.so
+[1.183s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/_xsens_srvs_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.247s] Listing '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs'...
+[1.247s] Listing '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/srv'...
+[1.269s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/xsens_srvs_s__rosidl_typesupport_fastrtps_c.so
+[1.269s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/xsens_srvs_s__rosidl_typesupport_introspection_c.so
+[1.271s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages/xsens_srvs/xsens_srvs_s__rosidl_typesupport_c.so
+[1.271s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/libxsens_srvs__rosidl_generator_py.so
+[1.272s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/srv/StartRecording.idl
+[1.272s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/srv/Trigger.idl
+[1.272s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/srv/StartRecording.srv
+[1.272s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/srv/Trigger.srv
+[1.272s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/ament_index/resource_index/package_run_dependencies/xsens_srvs
+[1.272s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/ament_index/resource_index/parent_prefix_path/xsens_srvs
+[1.273s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/environment/ament_prefix_path.sh
+[1.273s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/environment/ament_prefix_path.dsv
+[1.273s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/environment/path.sh
+[1.273s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/environment/path.dsv
+[1.273s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/local_setup.bash
+[1.273s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/local_setup.sh
+[1.274s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/local_setup.zsh
+[1.274s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/local_setup.dsv
+[1.274s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/package.dsv
+[1.274s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/ament_index/resource_index/packages/xsens_srvs
+[1.274s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/export_xsens_srvs__rosidl_generator_cExport.cmake
+[1.274s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/export_xsens_srvs__rosidl_generator_cExport-noconfig.cmake
+[1.276s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/export_xsens_srvs__rosidl_typesupport_fastrtps_cExport.cmake
+[1.276s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/export_xsens_srvs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.277s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/xsens_srvs__rosidl_typesupport_introspection_cExport.cmake
+[1.277s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/xsens_srvs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.277s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/xsens_srvs__rosidl_typesupport_cExport.cmake
+[1.277s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/xsens_srvs__rosidl_typesupport_cExport-noconfig.cmake
+[1.277s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/export_xsens_srvs__rosidl_generator_cppExport.cmake
+[1.277s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/export_xsens_srvs__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.278s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/export_xsens_srvs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.278s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/xsens_srvs__rosidl_typesupport_introspection_cppExport.cmake
+[1.278s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/xsens_srvs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.278s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/xsens_srvs__rosidl_typesupport_cppExport.cmake
+[1.279s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/xsens_srvs__rosidl_typesupport_cppExport-noconfig.cmake
+[1.279s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/export_xsens_srvs__rosidl_generator_pyExport.cmake
+[1.279s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/export_xsens_srvs__rosidl_generator_pyExport-noconfig.cmake
+[1.279s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/rosidl_cmake-extras.cmake
+[1.279s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.279s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.279s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/ament_cmake_export_libraries-extras.cmake
+[1.279s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/ament_cmake_export_targets-extras.cmake
+[1.279s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.280s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.280s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/xsens_srvsConfig.cmake
+[1.280s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake/xsens_srvsConfig-version.cmake
+[1.280s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/package.xml
+[1.322s] Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs

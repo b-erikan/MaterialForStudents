@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "xsens_srvs__py",
+		"source" : "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs/xsens_srvs__py"
+	}
+}

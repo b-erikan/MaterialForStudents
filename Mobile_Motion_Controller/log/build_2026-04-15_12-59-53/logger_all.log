@@ -1,0 +1,519 @@
+[0.147s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.147s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7d38bf179430>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7d38bf178e00>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7d38bf178e00>>)
+[0.200s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.201s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.201s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.201s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.201s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.201s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.201s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/base_com) by extensions ['ignore', 'ignore_ament_install']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/base_com) by extension 'ignore'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/base_com) by extension 'ignore_ament_install'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/base_com) by extensions ['colcon_pkg']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/base_com) by extension 'colcon_pkg'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/base_com) by extensions ['colcon_meta']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/base_com) by extension 'colcon_meta'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/base_com) by extensions ['ros']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/base_com) by extension 'ros'
+[0.249s] DEBUG:colcon.colcon_core.package_identification:Package 'src/base_com' with type 'ros.ament_cmake' and name 'base_com'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/motion_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/motion_controller) by extension 'ignore'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/motion_controller) by extension 'ignore_ament_install'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/motion_controller) by extensions ['colcon_pkg']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/motion_controller) by extension 'colcon_pkg'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/motion_controller) by extensions ['colcon_meta']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/motion_controller) by extension 'colcon_meta'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/motion_controller) by extensions ['ros']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/motion_controller) by extension 'ros'
+[0.251s] DEBUG:colcon.colcon_core.package_identification:Package 'src/motion_controller' with type 'ros.ament_cmake' and name 'motion_controller'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/state_estimator) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/state_estimator) by extension 'ignore'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/state_estimator) by extension 'ignore_ament_install'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/state_estimator) by extensions ['colcon_pkg']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/state_estimator) by extension 'colcon_pkg'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/state_estimator) by extensions ['colcon_meta']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/state_estimator) by extension 'colcon_meta'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/state_estimator) by extensions ['ros']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/state_estimator) by extension 'ros'
+[0.252s] DEBUG:colcon.colcon_core.package_identification:Package 'src/state_estimator' with type 'ros.ament_cmake' and name 'state_estimator'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2) by extension 'ignore'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2) by extension 'ignore_ament_install'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2) by extensions ['colcon_pkg']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2) by extension 'colcon_pkg'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2) by extensions ['colcon_meta']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2) by extension 'colcon_meta'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2) by extensions ['ros']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2) by extension 'ros'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2) by extensions ['cmake', 'python']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2) by extension 'cmake'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2) by extension 'python'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2) by extensions ['python_setup_py']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2) by extension 'python_setup_py'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces) by extension 'ignore'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces) by extension 'ignore_ament_install'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces) by extensions ['colcon_pkg']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces) by extension 'colcon_pkg'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces) by extensions ['colcon_meta']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces) by extension 'colcon_meta'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces) by extensions ['ros']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces) by extension 'ros'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces) by extensions ['cmake', 'python']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces) by extension 'cmake'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces) by extension 'python'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces) by extensions ['python_setup_py']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces) by extension 'python_setup_py'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/imu_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/imu_msgs) by extension 'ignore'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/imu_msgs) by extension 'ignore_ament_install'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/imu_msgs) by extensions ['colcon_pkg']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/imu_msgs) by extension 'colcon_pkg'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/imu_msgs) by extensions ['colcon_meta']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/imu_msgs) by extension 'colcon_meta'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/imu_msgs) by extensions ['ros']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/imu_msgs) by extension 'ros'
+[0.257s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xsens_mtw_driver_ros2/interfaces/imu_msgs' with type 'ros.ament_cmake' and name 'imu_msgs'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/xsens_srvs) by extensions ['ignore', 'ignore_ament_install']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/xsens_srvs) by extension 'ignore'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/xsens_srvs) by extension 'ignore_ament_install'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/xsens_srvs) by extensions ['colcon_pkg']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/xsens_srvs) by extension 'colcon_pkg'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/xsens_srvs) by extensions ['colcon_meta']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/xsens_srvs) by extension 'colcon_meta'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/xsens_srvs) by extensions ['ros']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/interfaces/xsens_srvs) by extension 'ros'
+[0.258s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xsens_mtw_driver_ros2/interfaces/xsens_srvs' with type 'ros.ament_cmake' and name 'xsens_srvs'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/xsens_mtw_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/xsens_mtw_driver) by extension 'ignore'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/xsens_mtw_driver) by extension 'ignore_ament_install'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/xsens_mtw_driver) by extensions ['colcon_pkg']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/xsens_mtw_driver) by extension 'colcon_pkg'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/xsens_mtw_driver) by extensions ['colcon_meta']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/xsens_mtw_driver) by extension 'colcon_meta'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/xsens_mtw_driver) by extensions ['ros']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/xsens_mtw_driver_ros2/xsens_mtw_driver) by extension 'ros'
+[0.259s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xsens_mtw_driver_ros2/xsens_mtw_driver' with type 'ros.ament_cmake' and name 'xsens_mtw_driver'
+[0.260s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.260s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.260s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.260s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.260s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.283s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.283s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.288s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 321 installed packages in /opt/ros/jazzy
+[0.289s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'base_com' build argument 'cmake_args' from command line to 'None'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'base_com' build argument 'cmake_target' from command line to 'None'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'base_com' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'base_com' build argument 'cmake_clean_cache' from command line to 'False'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'base_com' build argument 'cmake_clean_first' from command line to 'False'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'base_com' build argument 'cmake_force_configure' from command line to 'False'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'base_com' build argument 'ament_cmake_args' from command line to 'None'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'base_com' build argument 'catkin_cmake_args' from command line to 'None'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'base_com' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.368s] DEBUG:colcon.colcon_core.verb:Building package 'base_com' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com', 'merge_install': False, 'path': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/base_com', 'symlink_install': False, 'test_result_base': None}
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'imu_msgs' build argument 'cmake_args' from command line to 'None'
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'imu_msgs' build argument 'cmake_target' from command line to 'None'
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'imu_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'imu_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'imu_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'imu_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'imu_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'imu_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.369s] Level 5:colcon.colcon_core.verb:set package 'imu_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.369s] DEBUG:colcon.colcon_core.verb:Building package 'imu_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/imu_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs', 'merge_install': False, 'path': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/xsens_mtw_driver_ros2/interfaces/imu_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'xsens_srvs' build argument 'cmake_args' from command line to 'None'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'xsens_srvs' build argument 'cmake_target' from command line to 'None'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'xsens_srvs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'xsens_srvs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'xsens_srvs' build argument 'cmake_clean_first' from command line to 'False'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'xsens_srvs' build argument 'cmake_force_configure' from command line to 'False'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'xsens_srvs' build argument 'ament_cmake_args' from command line to 'None'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'xsens_srvs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.370s] Level 5:colcon.colcon_core.verb:set package 'xsens_srvs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.370s] DEBUG:colcon.colcon_core.verb:Building package 'xsens_srvs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs', 'merge_install': False, 'path': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/xsens_mtw_driver_ros2/interfaces/xsens_srvs', 'symlink_install': False, 'test_result_base': None}
+[0.371s] Level 5:colcon.colcon_core.verb:set package 'motion_controller' build argument 'cmake_args' from command line to 'None'
+[0.371s] Level 5:colcon.colcon_core.verb:set package 'motion_controller' build argument 'cmake_target' from command line to 'None'
+[0.371s] Level 5:colcon.colcon_core.verb:set package 'motion_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.371s] Level 5:colcon.colcon_core.verb:set package 'motion_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.371s] Level 5:colcon.colcon_core.verb:set package 'motion_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.371s] Level 5:colcon.colcon_core.verb:set package 'motion_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.371s] Level 5:colcon.colcon_core.verb:set package 'motion_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.371s] Level 5:colcon.colcon_core.verb:set package 'motion_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.371s] Level 5:colcon.colcon_core.verb:set package 'motion_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.371s] DEBUG:colcon.colcon_core.verb:Building package 'motion_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller', 'merge_install': False, 'path': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller', 'symlink_install': False, 'test_result_base': None}
+[0.371s] Level 5:colcon.colcon_core.verb:set package 'state_estimator' build argument 'cmake_args' from command line to 'None'
+[0.372s] Level 5:colcon.colcon_core.verb:set package 'state_estimator' build argument 'cmake_target' from command line to 'None'
+[0.372s] Level 5:colcon.colcon_core.verb:set package 'state_estimator' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.372s] Level 5:colcon.colcon_core.verb:set package 'state_estimator' build argument 'cmake_clean_cache' from command line to 'False'
+[0.372s] Level 5:colcon.colcon_core.verb:set package 'state_estimator' build argument 'cmake_clean_first' from command line to 'False'
+[0.372s] Level 5:colcon.colcon_core.verb:set package 'state_estimator' build argument 'cmake_force_configure' from command line to 'False'
+[0.372s] Level 5:colcon.colcon_core.verb:set package 'state_estimator' build argument 'ament_cmake_args' from command line to 'None'
+[0.372s] Level 5:colcon.colcon_core.verb:set package 'state_estimator' build argument 'catkin_cmake_args' from command line to 'None'
+[0.372s] Level 5:colcon.colcon_core.verb:set package 'state_estimator' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.372s] DEBUG:colcon.colcon_core.verb:Building package 'state_estimator' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/state_estimator', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator', 'merge_install': False, 'path': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/state_estimator', 'symlink_install': False, 'test_result_base': None}
+[0.373s] Level 5:colcon.colcon_core.verb:set package 'xsens_mtw_driver' build argument 'cmake_args' from command line to 'None'
+[0.373s] Level 5:colcon.colcon_core.verb:set package 'xsens_mtw_driver' build argument 'cmake_target' from command line to 'None'
+[0.373s] Level 5:colcon.colcon_core.verb:set package 'xsens_mtw_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.373s] Level 5:colcon.colcon_core.verb:set package 'xsens_mtw_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[0.373s] Level 5:colcon.colcon_core.verb:set package 'xsens_mtw_driver' build argument 'cmake_clean_first' from command line to 'False'
+[0.373s] Level 5:colcon.colcon_core.verb:set package 'xsens_mtw_driver' build argument 'cmake_force_configure' from command line to 'False'
+[0.373s] Level 5:colcon.colcon_core.verb:set package 'xsens_mtw_driver' build argument 'ament_cmake_args' from command line to 'None'
+[0.373s] Level 5:colcon.colcon_core.verb:set package 'xsens_mtw_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[0.373s] Level 5:colcon.colcon_core.verb:set package 'xsens_mtw_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.373s] DEBUG:colcon.colcon_core.verb:Building package 'xsens_mtw_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_mtw_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver', 'merge_install': False, 'path': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/xsens_mtw_driver_ros2/xsens_mtw_driver', 'symlink_install': False, 'test_result_base': None}
+[0.373s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.375s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.375s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/xsens_mtw_driver_ros2/interfaces/imu_msgs' with build type 'ament_cmake'
+[0.376s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/xsens_mtw_driver_ros2/interfaces/imu_msgs'
+[0.381s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.382s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.382s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.388s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/base_com' with build type 'ament_cmake'
+[0.388s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/base_com'
+[0.388s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.389s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.393s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/xsens_mtw_driver_ros2/interfaces/xsens_srvs' with build type 'ament_cmake'
+[0.394s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/xsens_mtw_driver_ros2/interfaces/xsens_srvs'
+[0.395s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.396s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.411s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/imu_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/imu_msgs -- -j8 -l8
+[0.418s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com -- -j8 -l8
+[0.423s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs -- -j8 -l8
+[1.591s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/imu_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/imu_msgs -- -j8 -l8
+[1.614s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/imu_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/imu_msgs
+[1.617s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com -- -j8 -l8
+[1.619s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com
+[1.677s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs -- -j8 -l8
+[1.678s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs
+[1.729s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(imu_msgs)
+[1.741s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs' for CMake module files
+[1.746s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs' for CMake config files
+[1.747s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/imu_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/imu_msgs
+[1.748s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_msgs', 'cmake_prefix_path')
+[1.749s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/cmake_prefix_path.ps1'
+[1.750s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/cmake_prefix_path.dsv'
+[1.751s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/cmake_prefix_path.sh'
+[1.753s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib'
+[1.754s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_msgs', 'ld_library_path_lib')
+[1.755s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/ld_library_path_lib.ps1'
+[1.757s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/ld_library_path_lib.dsv'
+[1.759s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/ld_library_path_lib.sh'
+[1.760s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/bin'
+[1.760s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib/pkgconfig/imu_msgs.pc'
+[1.761s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib/python3.12/site-packages'
+[1.761s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_msgs', 'pythonpath')
+[1.761s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/pythonpath.ps1'
+[1.763s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/pythonpath.dsv'
+[1.764s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/pythonpath.sh'
+[1.766s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/bin'
+[1.766s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/package.ps1'
+[1.769s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/package.dsv'
+[1.771s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/package.sh'
+[1.772s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/package.bash'
+[1.774s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/package.zsh'
+[1.775s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/colcon-core/packages/imu_msgs)
+[1.777s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(imu_msgs)
+[1.777s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs' for CMake module files
+[1.778s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs' for CMake config files
+[1.779s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_msgs', 'cmake_prefix_path')
+[1.779s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/cmake_prefix_path.ps1'
+[1.780s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/cmake_prefix_path.dsv'
+[1.780s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/cmake_prefix_path.sh'
+[1.781s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib'
+[1.781s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_msgs', 'ld_library_path_lib')
+[1.781s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/ld_library_path_lib.ps1'
+[1.782s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/ld_library_path_lib.dsv'
+[1.782s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/ld_library_path_lib.sh'
+[1.783s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/bin'
+[1.783s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib/pkgconfig/imu_msgs.pc'
+[1.783s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib/python3.12/site-packages'
+[1.783s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_msgs', 'pythonpath')
+[1.783s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/pythonpath.ps1'
+[1.784s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/pythonpath.dsv'
+[1.784s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/hook/pythonpath.sh'
+[1.785s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/bin'
+[1.786s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/package.ps1'
+[1.787s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/package.dsv'
+[1.788s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/package.sh'
+[1.789s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/package.bash'
+[1.790s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/package.zsh'
+[1.790s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/colcon-core/packages/imu_msgs)
+[1.791s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/state_estimator' with build type 'ament_cmake'
+[1.791s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/state_estimator'
+[1.792s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.792s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.799s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xsens_srvs)
+[1.800s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs' for CMake module files
+[1.801s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs
+[1.801s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs' for CMake config files
+[1.802s] Level 1:colcon.colcon_core.shell:create_environment_hook('xsens_srvs', 'cmake_prefix_path')
+[1.802s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/cmake_prefix_path.ps1'
+[1.803s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/cmake_prefix_path.dsv'
+[1.803s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/cmake_prefix_path.sh'
+[1.804s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib'
+[1.804s] Level 1:colcon.colcon_core.shell:create_environment_hook('xsens_srvs', 'ld_library_path_lib')
+[1.805s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/ld_library_path_lib.ps1'
+[1.805s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/ld_library_path_lib.dsv'
+[1.806s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/ld_library_path_lib.sh'
+[1.807s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/bin'
+[1.807s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/pkgconfig/xsens_srvs.pc'
+[1.807s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages'
+[1.808s] Level 1:colcon.colcon_core.shell:create_environment_hook('xsens_srvs', 'pythonpath')
+[1.808s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/pythonpath.ps1'
+[1.808s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/pythonpath.dsv'
+[1.809s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/pythonpath.sh'
+[1.811s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/bin'
+[1.811s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/package.ps1'
+[1.813s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/package.dsv'
+[1.813s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/package.sh'
+[1.814s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/package.bash'
+[1.814s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/package.zsh'
+[1.815s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/colcon-core/packages/xsens_srvs)
+[1.816s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xsens_srvs)
+[1.816s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs' for CMake module files
+[1.817s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs' for CMake config files
+[1.818s] Level 1:colcon.colcon_core.shell:create_environment_hook('xsens_srvs', 'cmake_prefix_path')
+[1.818s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/cmake_prefix_path.ps1'
+[1.818s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/cmake_prefix_path.dsv'
+[1.819s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/cmake_prefix_path.sh'
+[1.819s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib'
+[1.819s] Level 1:colcon.colcon_core.shell:create_environment_hook('xsens_srvs', 'ld_library_path_lib')
+[1.820s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/ld_library_path_lib.ps1'
+[1.820s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/ld_library_path_lib.dsv'
+[1.821s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/ld_library_path_lib.sh'
+[1.821s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/bin'
+[1.821s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/pkgconfig/xsens_srvs.pc'
+[1.822s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages'
+[1.822s] Level 1:colcon.colcon_core.shell:create_environment_hook('xsens_srvs', 'pythonpath')
+[1.822s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/pythonpath.ps1'
+[1.822s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/pythonpath.dsv'
+[1.823s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/hook/pythonpath.sh'
+[1.824s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/bin'
+[1.824s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/package.ps1'
+[1.825s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/package.dsv'
+[1.826s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/package.sh'
+[1.826s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/package.bash'
+[1.827s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/package.zsh'
+[1.828s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/colcon-core/packages/xsens_srvs)
+[1.828s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(base_com)
+[1.829s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com' for CMake module files
+[1.830s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com
+[1.831s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com' for CMake config files
+[1.831s] Level 1:colcon.colcon_core.shell:create_environment_hook('base_com', 'cmake_prefix_path')
+[1.831s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/cmake_prefix_path.ps1'
+[1.832s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/cmake_prefix_path.dsv'
+[1.832s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/cmake_prefix_path.sh'
+[1.833s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib'
+[1.833s] Level 1:colcon.colcon_core.shell:create_environment_hook('base_com', 'ld_library_path_lib')
+[1.834s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/ld_library_path_lib.ps1'
+[1.834s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/ld_library_path_lib.dsv'
+[1.834s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/ld_library_path_lib.sh'
+[1.835s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/bin'
+[1.835s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/pkgconfig/base_com.pc'
+[1.835s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages'
+[1.836s] Level 1:colcon.colcon_core.shell:create_environment_hook('base_com', 'pythonpath')
+[1.836s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/pythonpath.ps1'
+[1.836s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/pythonpath.dsv'
+[1.837s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/pythonpath.sh'
+[1.838s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/bin'
+[1.838s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/package.ps1'
+[1.839s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/package.dsv'
+[1.840s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/package.sh'
+[1.840s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/package.bash'
+[1.841s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/package.zsh'
+[1.841s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/colcon-core/packages/base_com)
+[1.842s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(base_com)
+[1.842s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com' for CMake module files
+[1.843s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com' for CMake config files
+[1.844s] Level 1:colcon.colcon_core.shell:create_environment_hook('base_com', 'cmake_prefix_path')
+[1.844s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/cmake_prefix_path.ps1'
+[1.845s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/cmake_prefix_path.dsv'
+[1.845s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/cmake_prefix_path.sh'
+[1.846s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib'
+[1.846s] Level 1:colcon.colcon_core.shell:create_environment_hook('base_com', 'ld_library_path_lib')
+[1.846s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/ld_library_path_lib.ps1'
+[1.847s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/ld_library_path_lib.dsv'
+[1.847s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/ld_library_path_lib.sh'
+[1.848s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/bin'
+[1.848s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/pkgconfig/base_com.pc'
+[1.848s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages'
+[1.849s] Level 1:colcon.colcon_core.shell:create_environment_hook('base_com', 'pythonpath')
+[1.849s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/pythonpath.ps1'
+[1.849s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/pythonpath.dsv'
+[1.850s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/hook/pythonpath.sh'
+[1.851s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/bin'
+[1.851s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/package.ps1'
+[1.852s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/package.dsv'
+[1.853s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/package.sh'
+[1.853s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/package.bash'
+[1.854s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/package.zsh'
+[1.854s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/colcon-core/packages/base_com)
+[1.856s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller' with build type 'ament_cmake'
+[1.856s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller'
+[1.856s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.856s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.861s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/xsens_mtw_driver_ros2/xsens_mtw_driver' with build type 'ament_cmake'
+[1.861s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/xsens_mtw_driver_ros2/xsens_mtw_driver'
+[1.861s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.861s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.872s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/state_estimator': AMENT_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/state_estimator -- -j8 -l8
+[1.876s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller': AMENT_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller -- -j8 -l8
+[1.881s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_mtw_driver': AMENT_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_mtw_driver -- -j8 -l8
+[2.021s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/state_estimator' returned '0': AMENT_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/state_estimator -- -j8 -l8
+[2.023s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/state_estimator': AMENT_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/state_estimator
+[2.043s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(state_estimator)
+[2.044s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator' for CMake module files
+[2.045s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator' for CMake config files
+[2.046s] Level 1:colcon.colcon_core.shell:create_environment_hook('state_estimator', 'cmake_prefix_path')
+[2.046s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/state_estimator/hook/cmake_prefix_path.ps1'
+[2.048s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/state_estimator' returned '0': AMENT_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/state_estimator
+[2.048s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/state_estimator/hook/cmake_prefix_path.dsv'
+[2.049s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/state_estimator/hook/cmake_prefix_path.sh'
+[2.050s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/lib'
+[2.051s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/bin'
+[2.051s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/lib/pkgconfig/state_estimator.pc'
+[2.051s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/lib/python3.12/site-packages'
+[2.054s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/bin'
+[2.055s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/state_estimator/package.ps1'
+[2.056s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/state_estimator/package.dsv'
+[2.058s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/state_estimator/package.sh'
+[2.058s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/state_estimator/package.bash'
+[2.059s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/state_estimator/package.zsh'
+[2.060s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/colcon-core/packages/state_estimator)
+[2.061s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(state_estimator)
+[2.061s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator' for CMake module files
+[2.062s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator' for CMake config files
+[2.062s] Level 1:colcon.colcon_core.shell:create_environment_hook('state_estimator', 'cmake_prefix_path')
+[2.063s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/state_estimator/hook/cmake_prefix_path.ps1'
+[2.064s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/state_estimator/hook/cmake_prefix_path.dsv'
+[2.064s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/state_estimator/hook/cmake_prefix_path.sh'
+[2.066s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/lib'
+[2.066s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/bin'
+[2.066s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/lib/pkgconfig/state_estimator.pc'
+[2.066s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/lib/python3.12/site-packages'
+[2.067s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/bin'
+[2.067s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/state_estimator/package.ps1'
+[2.069s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/state_estimator/package.dsv'
+[2.069s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/state_estimator/package.sh'
+[2.070s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/state_estimator/package.bash'
+[2.071s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/state_estimator/package.zsh'
+[2.071s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator/share/colcon-core/packages/state_estimator)
+[2.104s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_mtw_driver' returned '0': AMENT_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_mtw_driver -- -j8 -l8
+[2.106s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_mtw_driver': AMENT_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_mtw_driver
+[2.134s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xsens_mtw_driver)
+[2.135s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver' for CMake module files
+[2.140s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver' for CMake config files
+[2.146s] Level 1:colcon.colcon_core.shell:create_environment_hook('xsens_mtw_driver', 'cmake_prefix_path')
+[2.146s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/hook/cmake_prefix_path.ps1'
+[2.147s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/hook/cmake_prefix_path.dsv'
+[2.148s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/hook/cmake_prefix_path.sh'
+[2.154s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib'
+[2.154s] Level 1:colcon.colcon_core.shell:create_environment_hook('xsens_mtw_driver', 'ld_library_path_lib')
+[2.154s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/hook/ld_library_path_lib.ps1'
+[2.155s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/hook/ld_library_path_lib.dsv'
+[2.155s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/hook/ld_library_path_lib.sh'
+[2.156s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/bin'
+[2.156s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/pkgconfig/xsens_mtw_driver.pc'
+[2.157s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/python3.12/site-packages'
+[2.158s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/bin'
+[2.158s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/package.ps1'
+[2.161s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/package.dsv'
+[2.163s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/package.sh'
+[2.164s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/package.bash'
+[2.166s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/package.zsh'
+[2.168s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/colcon-core/packages/xsens_mtw_driver)
+[2.170s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xsens_mtw_driver)
+[2.170s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver' for CMake module files
+[2.173s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver' for CMake config files
+[2.176s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_mtw_driver' returned '0': AMENT_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_mtw_driver
+[2.176s] Level 1:colcon.colcon_core.shell:create_environment_hook('xsens_mtw_driver', 'cmake_prefix_path')
+[2.176s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/hook/cmake_prefix_path.ps1'
+[2.177s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/hook/cmake_prefix_path.dsv'
+[2.178s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/hook/cmake_prefix_path.sh'
+[2.178s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib'
+[2.179s] Level 1:colcon.colcon_core.shell:create_environment_hook('xsens_mtw_driver', 'ld_library_path_lib')
+[2.179s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/hook/ld_library_path_lib.ps1'
+[2.180s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/hook/ld_library_path_lib.dsv'
+[2.180s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/hook/ld_library_path_lib.sh'
+[2.181s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/bin'
+[2.181s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/pkgconfig/xsens_mtw_driver.pc'
+[2.181s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/python3.12/site-packages'
+[2.181s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/bin'
+[2.182s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/package.ps1'
+[2.183s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/package.dsv'
+[2.183s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/package.sh'
+[2.184s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/package.bash'
+[2.184s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/package.zsh'
+[2.185s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/colcon-core/packages/xsens_mtw_driver)
+[11.591s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller' returned '2': AMENT_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller -- -j8 -l8
+[11.592s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(motion_controller)
+[11.592s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller' for CMake module files
+[11.593s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller' for CMake config files
+[11.594s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/bin'
+[11.594s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/lib/pkgconfig/motion_controller.pc'
+[11.594s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/lib/python3.12/site-packages'
+[11.595s] Level 1:colcon.colcon_core.environment:checking '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/bin'
+[11.596s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/package.ps1'
+[11.597s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/package.dsv'
+[11.597s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/package.sh'
+[11.598s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/package.bash'
+[11.599s] INFO:colcon.colcon_core.shell:Creating package script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/package.zsh'
+[11.599s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/colcon-core/packages/motion_controller)
+[11.610s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[11.610s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[11.610s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[11.610s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[11.617s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[11.618s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[11.618s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[11.632s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[11.632s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/local_setup.ps1'
+[11.634s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/_local_setup_util_ps1.py'
+[11.636s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/setup.ps1'
+[11.638s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/local_setup.sh'
+[11.640s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/_local_setup_util_sh.py'
+[11.641s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/setup.sh'
+[11.643s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/local_setup.bash'
+[11.644s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/setup.bash'
+[11.645s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/local_setup.zsh'
+[11.646s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/setup.zsh'

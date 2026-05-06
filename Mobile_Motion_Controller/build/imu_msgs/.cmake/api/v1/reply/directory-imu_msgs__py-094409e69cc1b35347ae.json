@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "imu_msgs__py",
+		"source" : "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/imu_msgs/imu_msgs__py"
+	}
+}

@@ -1,0 +1,22 @@
+running egg_info
+writing ../../build/MPC_Base_Control/MPC_Base_Control.egg-info/PKG-INFO
+writing dependency_links to ../../build/MPC_Base_Control/MPC_Base_Control.egg-info/dependency_links.txt
+writing entry points to ../../build/MPC_Base_Control/MPC_Base_Control.egg-info/entry_points.txt
+writing requirements to ../../build/MPC_Base_Control/MPC_Base_Control.egg-info/requires.txt
+writing top-level names to ../../build/MPC_Base_Control/MPC_Base_Control.egg-info/top_level.txt
+reading manifest file '../../build/MPC_Base_Control/MPC_Base_Control.egg-info/SOURCES.txt'
+writing manifest file '../../build/MPC_Base_Control/MPC_Base_Control.egg-info/SOURCES.txt'
+running build
+running build_py
+copying MPC_Base_Control/mpc_controller_start.py -> /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/MPC_Base_Control/build/lib/MPC_Base_Control
+running install
+running install_lib
+copying /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/MPC_Base_Control/build/lib/MPC_Base_Control/mpc_controller_start.py -> /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/MPC_Base_Control/lib/python3.12/site-packages/MPC_Base_Control
+byte-compiling /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/MPC_Base_Control/lib/python3.12/site-packages/MPC_Base_Control/mpc_controller_start.py to mpc_controller_start.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/MPC_Base_Control/lib/python3.12/site-packages/MPC_Base_Control-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/MPC_Base_Control/MPC_Base_Control.egg-info to /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/MPC_Base_Control/lib/python3.12/site-packages/MPC_Base_Control-0.0.0-py3.12.egg-info
+running install_scripts
+Installing mpc_base_control script to /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/MPC_Base_Control/lib/MPC_Base_Control
+writing list of installed files to '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/MPC_Base_Control/install.log'

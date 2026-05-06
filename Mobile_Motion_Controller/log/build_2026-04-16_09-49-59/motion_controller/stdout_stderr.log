@@ -1,0 +1,32 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/motion_control_start.dir/src/motion_control.cpp.o[0m
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KvisualizePredictedTrajectory[m[K(const std::vector<double, std::allocator<double> >&)[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:466:57:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kvisualization_msgs::msg::Marker_<std::allocator<void> >::_color_type[m[K’ {aka ‘[01m[Kstd_msgs::msg::ColorRGBA_<std::allocator<void> >[m[K’} and ‘[01m[K<brace-enclosed initializer list>[m[K’)
+  466 |         m.color                = {1.0f, 1.0f, 0.0f, 0.8f[01;31m[K}[m[K;
+      |                                                         [01;31m[K^[m[K
+In file included from [01m[K/opt/ros/jazzy/include/visualization_msgs/visualization_msgs/msg/detail/marker__struct.hpp:31[m[K,
+                 from [01m[K/opt/ros/jazzy/include/visualization_msgs/visualization_msgs/msg/marker.hpp:7[m[K,
+                 from [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:27[m[K,
+                 from [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:1[m[K:
+[01m[K/opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/color_rgba__struct.hpp:36:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::msg::ColorRGBA_<std::allocator<void> >& std_msgs::msg::ColorRGBA_<std::allocator<void> >::[01;32m[Koperator=[m[K(const std_msgs::msg::ColorRGBA_<std::allocator<void> >&)[m[K’
+   36 | struct [01;36m[KColorRGBA_[m[K
+      |        [01;36m[K^~~~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/color_rgba__struct.hpp:36:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kconst std_msgs::msg::ColorRGBA_<std::allocator<void> >&[m[K’
+[01m[K/opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/color_rgba__struct.hpp:36:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::msg::ColorRGBA_<std::allocator<void> >& std_msgs::msg::ColorRGBA_<std::allocator<void> >::[01;32m[Koperator=[m[K(std_msgs::msg::ColorRGBA_<std::allocator<void> >&&)[m[K’
+[01m[K/opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/color_rgba__struct.hpp:36:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kstd_msgs::msg::ColorRGBA_<std::allocator<void> >&&[m[K’
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:491:59:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kgeometry_msgs::msg::Pose_<std::allocator<void> >::_orientation_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Quaternion_<std::allocator<void> >[m[K’} and ‘[01m[K<brace-enclosed initializer list>[m[K’)
+  491 |         m.pose.orientation   = {q.x(), q.y(), q.z(), q.w()[01;31m[K}[m[K;  // NOTE: using initializer for clarity
+      |                                                           [01;31m[K^[m[K
+In file included from [01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/pose__struct.hpp:26[m[K,
+                 from [01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__struct.hpp:24[m[K,
+                 from [01m[K/opt/ros/jazzy/include/nav_msgs/nav_msgs/msg/detail/odometry__struct.hpp:26[m[K,
+                 from [01m[K/opt/ros/jazzy/include/nav_msgs/nav_msgs/msg/odometry.hpp:7[m[K,
+                 from [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:26[m[K:
+[01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__struct.hpp:36:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr geometry_msgs::msg::Quaternion_<std::allocator<void> >& geometry_msgs::msg::Quaternion_<std::allocator<void> >::[01;32m[Koperator=[m[K(const geometry_msgs::msg::Quaternion_<std::allocator<void> >&)[m[K’
+   36 | struct [01;36m[KQuaternion_[m[K
+      |        [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__struct.hpp:36:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kconst geometry_msgs::msg::Quaternion_<std::allocator<void> >&[m[K’
+[01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__struct.hpp:36:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr geometry_msgs::msg::Quaternion_<std::allocator<void> >& geometry_msgs::msg::Quaternion_<std::allocator<void> >::[01;32m[Koperator=[m[K(geometry_msgs::msg::Quaternion_<std::allocator<void> >&&)[m[K’
+[01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__struct.hpp:36:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kgeometry_msgs::msg::Quaternion_<std::allocator<void> >&&[m[K’
+gmake[2]: *** [CMakeFiles/motion_control_start.dir/build.make:76: CMakeFiles/motion_control_start.dir/src/motion_control.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/motion_control_start.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

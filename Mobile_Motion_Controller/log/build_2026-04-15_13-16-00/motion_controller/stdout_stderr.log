@@ -1,0 +1,43 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/motion_control_start.dir/src/motion_control.cpp.o[0m
+In file included from [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:1[m[K:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:[m[K In constructor ‘[01m[KPID::[01;32m[KPID[m[K(float, float, float, float, float)[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:94:35:[m[K [01;35m[Kwarning: [m[K‘[01m[KPID::prev_output_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   94 |     float prev_error_, integral_, [01;35m[Kprev_output_[m[K, derivative_;
+      |                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:92:11:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kfloat PID::dt_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   92 |     float [01;35m[Kdt_[m[K;          // dt_ comes before max_output_
+      |           [01;35m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:240:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+  240 | [01;35m[KPID[m[K::PID(float kp, float ki, float kd, float dt, float max_output)
+      | [01;35m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[Kupdate_wheel_speeds[m[K(float, float, float)[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:382:51:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kw_max_sqr[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  382 |     const float Lx = 0.65, Ly = 0.65, Rw = 0.125, [01;35m[Kw_max_sqr[m[K = 400;
+      |                                                   [01;35m[K^~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KstartControlLoop[m[K()[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:700:20:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KcurrentIndex[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  700 |             size_t [01;35m[KcurrentIndex[m[K = selectNearestPoint(desired_states);
+      |                    [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:675:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KendTime[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  675 |     double [01;35m[KendTime[m[K = desired_trajectory.back().time;
+      |            [01;35m[K^~~~~~~[m[K
+[100%] [32m[1mLinking CXX executable motion_control_start[0m
+[100%] Built target motion_control_start
+-- Install configuration: ""
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/lib/motion_controller/motion_control_start
+-- Set non-toolchain portion of runtime path of "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/lib/motion_controller/motion_control_start" to ""
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/ament_index/resource_index/package_run_dependencies/motion_controller
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/ament_index/resource_index/parent_prefix_path/motion_controller
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/environment/ament_prefix_path.sh
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/environment/ament_prefix_path.dsv
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/environment/path.sh
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/environment/path.dsv
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/local_setup.bash
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/local_setup.sh
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/local_setup.zsh
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/local_setup.dsv
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/package.dsv
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/ament_index/resource_index/packages/motion_controller
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/cmake/motion_controllerConfig.cmake
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/cmake/motion_controllerConfig-version.cmake
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller/share/motion_controller/package.xml

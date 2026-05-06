@@ -1,0 +1,24 @@
+running develop
+running egg_info
+creating MPC_Base_Control.egg-info
+writing MPC_Base_Control.egg-info/PKG-INFO
+writing dependency_links to MPC_Base_Control.egg-info/dependency_links.txt
+writing entry points to MPC_Base_Control.egg-info/entry_points.txt
+writing requirements to MPC_Base_Control.egg-info/requires.txt
+writing top-level names to MPC_Base_Control.egg-info/top_level.txt
+writing manifest file 'MPC_Base_Control.egg-info/SOURCES.txt'
+reading manifest file 'MPC_Base_Control.egg-info/SOURCES.txt'
+writing manifest file 'MPC_Base_Control.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/lib/python3.12/site-packages/MPC-Base-Control.egg-link (link to .)
+Installing mpc_node script to /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/lib/MPC_Base_Control
+
+Installed /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control
+running symlink_data
+creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share
+creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/ament_index
+creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/ament_index/resource_index
+creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/ament_index/resource_index/packages
+symbolically linking /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control/resource/MPC_Base_Control -> /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/ament_index/resource_index/packages
+creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/MPC_Base_Control
+symbolically linking /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control/package.xml -> /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/MPC_Base_Control

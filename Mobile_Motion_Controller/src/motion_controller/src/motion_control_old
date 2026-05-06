@@ -1,0 +1,725 @@
+#include "motion_controller/motion_control.h"
+MPC::MPC(int N, float dt, float u_max_x, float u_max_y, float w_max) : N_(N), dt_(dt), u_max_x_(u_max_x), u_max_y_(u_max_y), w_max_(w_max)
+{
+    std::vector<double> weights = {100, 100, 100, 0, 0, 0, 1, 1, 1, 100, 100, 100, 0, 0, 0};
+    u_min_x_ = -u_max_x_;
+    u_min_y_ = -u_max_y_;
+    w_min_ = -w_max_;
+    Q_ = DM::zeros(6, 6);
+    R_ = DM::zeros(3, 3);
+    P_ = DM::zeros(6, 6);
+    setWeights(weights);
+    system_dynamics_ = setSystemModel();
+}
+MPC::~MPC() {}
+void MPC::setWeights(std::vector<double> weights)
+{
+    Q_(0, 0) = weights[0];
+    Q_(1, 1) = weights[1];
+    Q_(2, 2) = weights[2];
+    Q_(3, 3) = weights[3];
+    Q_(4, 4) = weights[4];
+    Q_(5, 5) = weights[5];
+    R_(0, 0) = weights[6];
+    R_(1, 1) = weights[7];
+    R_(2, 2) = weights[8];
+    P_(0, 0) = weights[9];
+    P_(1, 1) = weights[10];
+    P_(2, 2) = weights[11];
+    P_(3, 3) = weights[12];
+    P_(4, 4) = weights[13];
+    P_(5, 5) = weights[14];
+}
+Function MPC::setSystemModel()
+{
+    MX p_x = MX::sym("p_x");
+    MX p_y = MX::sym("p_y");
+    MX theta = MX::sym("theta");
+    MX v_x = MX::sym("v_x");
+    MX v_y = MX::sym("v_y");
+    MX w = MX::sym("w");
+    MX state_vars = MX::vertcat({p_x, p_y, theta, v_x, v_y, w});
+    MX v_x_ref = MX::sym("v_x_ref");
+    MX v_y_ref = MX::sym("v_y_ref");
+    MX w_ref = MX::sym("w_ref");
+    MX control_vars = MX::vertcat({v_x_ref, v_y_ref, w_ref});
+    const double tau_vx = 0.1;
+    const double tau_vy = 0.1;
+    const double tau_w = 0.1;
+    MX R_z = MX::vertcat({MX::horzcat({MX::cos(theta), -MX::sin(theta), MX::zeros(1, 1)}),
+                          MX::horzcat({MX::sin(theta), MX::cos(theta), MX::zeros(1, 1)}),
+                          MX::horzcat({MX::zeros(1, 1), MX::zeros(1, 1), MX::ones(1, 1)})});
+    MX G = dt_ * R_z;
+    const double a1 = std::exp(-dt_ / tau_vx);
+    const double a2 = std::exp(-dt_ / tau_vy);
+    const double a3 = std::exp(-dt_ / tau_w);
+    MX A_v = MX::diag(MX::vertcat({a1, a2, a3}));
+    MX A = MX::vertcat({MX::horzcat({MX::eye(3), G}),
+                        MX::horzcat({MX::zeros(3, 3), A_v})});
+    const double b1 = (1 - std::exp(-dt_ / tau_vx));
+    const double b2 = (1 - std::exp(-dt_ / tau_vy));
+    const double b3 = (1 - std::exp(-dt_ / tau_w));
+    MX B_v = MX::diag(MX::vertcat({b1, b2, b3}));
+    MX B = MX::vertcat({MX::zeros(3, 3),
+                        B_v});
+    MX rhs = mtimes(A, state_vars) + mtimes(B, control_vars);
+    return Function("system_dynamics", {state_vars, control_vars}, {rhs});
+}
+bool MPC::optimize(Eigen::VectorXd current_states, Eigen::MatrixXd desired_states)
+{
+    const int n_states = 6;
+    const int n_controls = 3;
+    Opti opti = Opti();
+    Slice all;
+    MX cost = 0;
+    X = opti.variable(n_states, N_ + 1);
+    U = opti.variable(n_controls, N_);
+    MX p_x = X(0, all);
+    MX p_y = X(1, all);
+    MX theta = X(2, all);
+    MX v_x = X(3, all);
+    MX v_y = X(4, all);
+    MX w = X(5, all);
+    MX v_x_ref = U(0, all);
+    MX v_y_ref = U(1, all);
+    MX w_ref = U(2, all);
+    MX X_ref = opti.parameter(6, N_ + 1);
+    MX X_cur = opti.parameter(6);
+    if (current_states.size() != 6)
+    {
+        RCLCPP_ERROR(rclcpp::get_logger("Motion_Controller"), "Current states vector must be exactly 6 elements long!");
+        return false;
+    }
+    std::vector<double> x_tmp_v(current_states.data(), current_states.data() + current_states.size());
+    DM x_tmp1 = x_tmp_v;
+    opti.set_value(X_cur, x_tmp1);
+    if (desired_states.rows() != 6 || desired_states.cols() != N_ + 1)
+    {
+        RCLCPP_ERROR(rclcpp::get_logger("MPC"), "Desired states matrix must be 6x(N+1)!");
+        return false;
+    }
+    std::vector<double> X_ref_v(desired_states.data(),
+                                desired_states.data() + desired_states.size());
+    DM X_ref_d(X_ref_v);
+    X_ref = MX::reshape(X_ref_d, n_states, N_ + 1);
+    for (int i = 0; i < N_; ++i)
+    {
+        MX X_err = X(all, i) - X_ref(all, i);
+        MX U_0 = U(all, i);
+        cost += MX::mtimes({X_err.T(), Q_, X_err});
+        cost += MX::mtimes({U_0.T(), R_, U_0});
+    }
+    cost += MX::mtimes({(X(all, N_) - X_ref(all, N_)).T(), P_,
+                        X(all, N_) - X_ref(all, N_)});
+    opti.minimize(cost);
+    for (int i = 0; i < N_; ++i)
+    {
+        std::vector<MX> input(2);
+        input[0] = X(all, i);
+        input[1] = U(all, i);
+        MX X_next = system_dynamics_(input)[0];
+        opti.subject_to(X_next == X(all, i + 1));
+    }
+    opti.subject_to(X(all, 0) == X_cur);
+    opti.subject_to(-u_max_x_ <= v_x_ref <= u_max_x_);
+    opti.subject_to(-u_max_y_ <= v_y_ref <= u_max_y_);
+    opti.subject_to(-w_max_ <= w_ref <= w_max_);
+    casadi::Dict solver_opts;
+    solver_opts["expand"] = true;
+    solver_opts["ipopt.max_iter"] = 10000;
+    solver_opts["ipopt.print_level"] = 0;
+    solver_opts["print_time"] = 0;
+    solver_opts["ipopt.acceptable_tol"] = 1e-6;
+    solver_opts["ipopt.acceptable_obj_change_tol"] = 1e-6;
+    opti.solver("ipopt", solver_opts);
+    solution_ = std::make_unique<casadi::OptiSol>(opti.solve());
+    return true;
+}
+std::vector<double> MPC::getPredictU()
+{
+    std::vector<double> u_res;
+    auto vel_cmd = solution_->value(U);
+    for (int i = 0; i < N_; ++i)
+    {
+        u_res.push_back(static_cast<double>(vel_cmd(0, i)));
+        u_res.push_back(static_cast<double>(vel_cmd(1, i)));
+        u_res.push_back(static_cast<double>(vel_cmd(2, i)));
+    }
+    return u_res;
+}
+std::vector<double> MPC::getPredictX()
+{
+    std::vector<double> res;
+    auto predict_x = solution_->value(X);
+    for (int i = 0; i <= N_; ++i)
+    {
+        res.push_back(static_cast<double>(predict_x(0, i)));
+        res.push_back(static_cast<double>(predict_x(1, i)));
+        res.push_back(static_cast<double>(predict_x(2, i)));
+        res.push_back(static_cast<double>(predict_x(3, i)));
+        res.push_back(static_cast<double>(predict_x(4, i)));
+        res.push_back(static_cast<double>(predict_x(5, i)));
+    }
+    return res;
+}
+int MPC::getHorizon()
+{
+    return N_;
+}
+PID::PID(float kp, float ki, float kd, float dt, float max_output)
+    : kp_(kp), ki_(ki), kd_(kd), prev_error_(0.0), integral_(0.0), prev_output_(0.0), dt_(dt), max_output_(max_output) {}
+float PID::update(float error)
+{
+    integral_ += error * dt_;
+    derivative_ = (error - prev_error_) / dt_;
+    float output = kp_ * error + ki_ * integral_ + kd_ * derivative_;
+    prev_error_ = error;
+    prev_output_ = output;
+    if (output > max_output_){
+        return max_output_;
+    }
+    else if(output < -max_output_){
+        return -max_output_;
+    }
+    else{
+        return output;
+    }
+}
+Controller::Controller() : Node("motion_controller"), vx_meas(0.0), vy_meas(0.0), wz_meas(0.0), px_meas(0.0), py_meas(0.0), theta_meas(0.0)
+{
+    VelCmdPub = this->create_publisher<base_com::msg::BaseWheelVel>("robot_wheel_command", 10);
+    PosFeedbackSub = this->create_subscription<nav_msgs::msg::Odometry>(
+        "/odometry/filtered",
+        10,
+        std::bind(&Controller::stateEstimatorCallback, this, std::placeholders::_1)
+    );
+    prediction_viz_pub = this->create_publisher<visualization_msgs::msg::MarkerArray>(
+    "predicted_trajectory", 10);
+    trajectory_planner = std::make_unique<MPC>(MPC_PredictionHorizon, MPC_dt, u_max_x, u_max_y, w_max);
+    if (readWaypoints(waypoints_path, waypoints))
+    {
+        printWaypoints(waypoints);
+    }
+    std::vector<TrajectoryPoint> desired_trajectory_tmp = generateTrajectory(waypoints, cruise_speed);
+    desired_trajectory = interpolateTrajectory(desired_trajectory_tmp, MPC_dt);
+    writeTrajectoryToCSV(desired_trajectory, trajectory_path);
+}
+void Controller::saveLogFile()
+{   
+    if (!state_history.empty() && !ref_history.empty()) {
+        std::ofstream file(log_filename);
+        if (file.is_open()) {
+            file << "idx,px,py,theta,vx,vy,wz,vx_ref,vy_ref,wz_ref\n";
+            for (size_t i = 0; i < state_history.size(); ++i) {
+                file << i;
+                for (size_t j = 0; j < state_history[i].size(); ++j) {
+                    file << "," << state_history[i][j];
+                }
+                for (size_t j = 0; j < ref_history[i].size(); ++j) {
+                    file << "," << ref_history[i][j];
+                }
+                file << "\n";
+            }
+            file.close();
+            RCLCPP_INFO(this->get_logger(), "Controller log saved to %s (%zu entries)", log_filename.c_str(), state_history.size());
+        } else {
+            RCLCPP_ERROR(rclcpp::get_logger("MPC"), "Could not open log file: %s", log_filename.c_str());
+        }
+    } else {
+        RCLCPP_WARN(this->get_logger(), "No data to save to log file");
+    }
+}
+void Controller::logStates(const std::vector<float>& reference, const std::vector<float>& states)
+{
+    if (reference.size() != 3 || states.size() != 6) {
+        RCLCPP_WARN(this->get_logger(), "Invalid vector sizes: reference=%zu (expect 3), states=%zu (expect 6)", 
+                reference.size(), states.size());
+        return;
+    }
+    ref_history.push_back(reference);
+    state_history.push_back(states);
+}
+void Controller::stateEstimatorCallback(
+    const nav_msgs::msg::Odometry::SharedPtr msg)
+{
+    px_meas = msg->pose.pose.position.x;
+    py_meas = msg->pose.pose.position.y;
+    auto q = msg->pose.pose.orientation;
+    theta_meas = std::atan2(
+        2.0 * (q.w * q.z + q.x * q.y),
+        1.0 - 2.0 * (q.y * q.y + q.z * q.z));
+    vx_meas = msg->twist.twist.linear.x;
+    vy_meas = msg->twist.twist.linear.y;
+    wz_meas = msg->twist.twist.angular.z;
+}
+void Controller::update_wheel_speeds(float vx, float vy, float wz)
+{
+    base_com::msg::BaseWheelVel wheel_speed_command;
+    const float Lx = 0.65, Ly = 0.65, Rw = 0.125, w_max_sqr = 400;
+    float w1 = (vx - vy - (Lx + Ly) * wz) / Rw;
+    float w2 = (vx + vy + (Lx + Ly) * wz) / Rw;
+    float w3 = (vx + vy - (Lx + Ly) * wz) / Rw;
+    float w4 = (vx - vy + (Lx + Ly) * wz) / Rw;
+    float max_wheel_speed_curr = fmax(fmax(fabs(w1), fabs(w2)), fmax(fabs(w3), fabs(w4)));
+    if (max_wheel_speed_curr > max_wheel_speed)
+    {
+        RCLCPP_ERROR(rclcpp::get_logger("MPC"), "Wheel speed limit exceeded!!\n\n Front Left Wheel: %.2f\n Front Right Wheel: %.2f\n Rear Left Wheel:%.2f\n Rear Right Wheel: %.2f\n", w1, w2, w3, w4);
+        float scale_factor = max_wheel_speed / max_wheel_speed_curr;
+        w1 *= scale_factor;
+        w2 *= scale_factor;
+        w3 *= scale_factor;
+        w4 *= scale_factor;
+    }
+    wheel_speed_command.w1 = w1;
+    wheel_speed_command.w2 = w2;
+    wheel_speed_command.w3 = w3;
+    wheel_speed_command.w4 = w4;
+    VelCmdPub->publish(wheel_speed_command);
+}
+size_t Controller::selectNearestPoint(Eigen::MatrixXd &desired_states)
+{
+    size_t currentIndex = 0;
+    double closestDistanceSq = std::numeric_limits<double>::max();
+    for (size_t i = 0; i < desired_trajectory.size(); ++i)
+    {
+        double dx = desired_trajectory[i].x - px_meas;
+        double dy = desired_trajectory[i].y - py_meas;
+        double distanceSq = dx * dx + dy * dy;
+        if (distanceSq < closestDistanceSq)
+        {
+            closestDistanceSq = distanceSq;
+            currentIndex = i;
+        }
+    }
+    size_t startIndex = currentIndex;
+    if (startIndex + 1 < desired_trajectory.size())
+    {
+        double path_dx = desired_trajectory[startIndex + 1].x - desired_trajectory[startIndex].x;
+        double path_dy = desired_trajectory[startIndex + 1].y - desired_trajectory[startIndex].y;
+        double robot_dx = px_meas - desired_trajectory[startIndex].x;
+        double robot_dy = py_meas - desired_trajectory[startIndex].y;
+        double dot_product = path_dx * robot_dx + path_dy * robot_dy;
+        if (dot_product > 0 && std::sqrt(path_dx * path_dx + path_dy * path_dy) > 0.01)
+        {
+            startIndex++;
+        }
+    }
+    if (startIndex + trajectory_planner->getHorizon() >= desired_trajectory.size())
+    {
+        for (int i = 0; i <= trajectory_planner->getHorizon(); ++i)
+        {
+            size_t idx = std::min(startIndex + i, desired_trajectory.size() - 1);
+            desired_states(0, i) = desired_trajectory[idx].x;
+            desired_states(1, i) = desired_trajectory[idx].y;
+            desired_states(2, i) = desired_trajectory[idx].theta;
+            desired_states(3, i) = 0.0;
+            desired_states(4, i) = 0.0;
+            desired_states(5, i) = 0.0;
+        }
+    }
+    else
+    {
+        for (int i = 0; i <= trajectory_planner->getHorizon(); ++i)
+        {
+            desired_states(0, i) = desired_trajectory[startIndex + i].x;
+            desired_states(1, i) = desired_trajectory[startIndex + i].y;
+            desired_states(2, i) = desired_trajectory[startIndex + i].theta;
+            desired_states(3, i) = 0.0;
+            desired_states(4, i) = 0.0;
+            desired_states(5, i) = 0.0;
+        }
+    }
+    return currentIndex;
+}
+void Controller::visualizePredictedTrajectory(const std::vector<double> &predicted_x)
+{
+    if (predicted_x.empty() || predicted_x.size() < 3)
+    {
+        return;
+    }
+    visualization_msgs::msg::MarkerArray marker_array;
+    visualization_msgs::msg::Marker path_line_strip;
+    path_line_strip.header.frame_id = "map";
+    path_line_strip.header.stamp = this->now();
+    path_line_strip.ns = "original_path";
+    path_line_strip.id = 0;
+    path_line_strip.type = visualization_msgs::msg::Marker::LINE_STRIP;
+    path_line_strip.action = visualization_msgs::msg::Marker::ADD;
+    path_line_strip.pose.orientation.w = 1.0;
+    path_line_strip.scale.x = 0.02; 
+    path_line_strip.color.r = 1.0;
+    path_line_strip.color.g = 1.0;
+    path_line_strip.color.b = 0.0;
+    path_line_strip.color.a = 0.8;
+    for (const auto &point : waypoints)
+    {
+        geometry_msgs::msg::Point p;
+        p.x = point.x;
+        p.y = point.y;
+        p.z = 0.05;
+        path_line_strip.points.push_back(p);
+    }
+    marker_array.markers.push_back(path_line_strip);
+    for (size_t i = 0; i + 2 < predicted_x.size(); i += 18) 
+    {
+        visualization_msgs::msg::Marker pose_marker;
+        pose_marker.header.frame_id = "map";
+        pose_marker.header.stamp = this->now();
+        pose_marker.ns = "predicted_poses";
+        pose_marker.id = static_cast<int>(i / 6);
+        pose_marker.type = visualization_msgs::msg::Marker::ARROW;
+        pose_marker.action = visualization_msgs::msg::Marker::ADD;
+        pose_marker.pose.position.x = predicted_x[i];
+        pose_marker.pose.position.y = predicted_x[i + 1];
+        pose_marker.pose.position.z = 0.1;
+        tf2::Quaternion q;
+        q.setRPY(0, 0, predicted_x[i + 2]);
+        pose_marker.pose.orientation.x = q.x();
+        pose_marker.pose.orientation.y = q.y();
+        pose_marker.pose.orientation.z = q.z();
+        pose_marker.pose.orientation.w = q.w();
+        pose_marker.scale.x = 0.2; 
+        pose_marker.scale.y = 0.05; 
+        pose_marker.scale.z = 0.05; 
+        pose_marker.color.b = 1.0;
+        pose_marker.color.a = 0.7;
+        marker_array.markers.push_back(pose_marker);
+    }
+    prediction_viz_pub->publish(marker_array);
+}
+std::vector<Eigen::Vector3d> Controller::interpolateVelocities(const std::vector<double> &predicted_u)
+{
+    std::vector<Eigen::Vector3d> interpolated_velocities;
+    int interpolation_factor = static_cast<int>(MPC_dt / PID_dt);
+    if (predicted_u.empty() || predicted_u.size() < 3)
+    {
+        RCLCPP_ERROR(rclcpp::get_logger("Motion_Controller"), "Not enough inputs for interpolation!");
+        return interpolated_velocities;
+    }
+    int available_mpc_steps = std::min(
+        MPC_PredictionHorizon,
+        static_cast<int>(predicted_u.size() / 3) - 1
+    );
+    for (int step = 0; step < available_mpc_steps; ++step)
+    {
+        Eigen::Vector3d current_vel(
+            predicted_u[step * 3 + 0],
+            predicted_u[step * 3 + 1],
+            predicted_u[step * 3 + 2]
+        );
+        Eigen::Vector3d next_vel(
+            predicted_u[(step + 1) * 3 + 0],
+            predicted_u[(step + 1) * 3 + 1],
+            predicted_u[(step + 1) * 3 + 2]
+        );
+        for (int i = 0; i < interpolation_factor; ++i)
+        {
+            double alpha = static_cast<double>(i) / interpolation_factor;
+            Eigen::Vector3d interpolated = current_vel + alpha * (next_vel - current_vel);
+            interpolated_velocities.push_back(interpolated);
+        }
+    }
+    if (available_mpc_steps > 0)
+    {
+        interpolated_velocities.push_back(Eigen::Vector3d(
+            predicted_u[available_mpc_steps * 3 + 0],
+            predicted_u[available_mpc_steps * 3 + 1],
+            predicted_u[available_mpc_steps * 3 + 2]));
+    }
+    return interpolated_velocities;
+}
+void Controller::systemIdentificationLoop()
+{
+    PID PID_Vx(0.05,0,0,PID_dt,u_max_x);
+    PID PID_Vy(0.05,0,0,PID_dt,u_max_y);
+    PID PID_w(0.04,0,0,PID_dt,w_max);
+    rclcpp::Rate rate(1.0 / PID_dt);
+    float Vx_des, Vy_des, w_des;
+    int loop_ctr=0;
+    bool flag = false;
+    while (rclcpp::ok())
+    {
+        if (loop_ctr > 500){
+            break;
+        }
+        if (loop_ctr % 100 == 0){
+            if (flag == false){
+                Vx_des=1;
+                Vy_des=0;
+                w_des=0;
+                flag = true;
+            }
+            else{
+                Vx_des=-1;
+                Vy_des=0;
+                w_des=0;
+                flag = false;
+            } 
+        }
+        update_wheel_speeds(Vx_des, Vy_des, w_des);
+        logStates({Vx_des, Vy_des, w_des},{px_meas,py_meas,theta_meas,vx_meas,vy_meas,wz_meas});
+        loop_ctr++;
+        rclcpp::spin_some(this->get_node_base_interface());
+        rate.sleep();
+    }
+    saveLogFile();
+}
+void Controller::startControlLoop()
+{
+    PID PID_Vx(0.5,0,0.4,PID_dt,u_max_x);
+    PID PID_Vy(0.5,0,0.4,PID_dt,u_max_y);
+    PID PID_w(0.4,0,0.2,PID_dt,w_max);
+    double endTime = desired_trajectory.back().time;
+    Eigen::MatrixXd desired_states(6, trajectory_planner->getHorizon() + 1);
+    std::vector<double> predicted_u;
+    std::vector<double> predicted_x;
+    rclcpp::Rate rate(1 / Controller_dt);
+    size_t Loop_Ctr = 0;
+    std::cout << std::endl << GREEN_TEXT << "Motion control has started!" << RESET_COLOR << std::endl;
+    while (rclcpp::ok())
+    {
+        rclcpp::Time current_time = this->now();
+        Eigen::VectorXd current_state(6);
+        current_state << px_meas, py_meas, theta_meas, vx_meas, vy_meas, wz_meas;
+        if (Loop_Ctr % (static_cast<int>(MPC_ControlHorizon * MPC_dt / PID_dt)) == 0)
+        {
+            size_t currentIndex = selectNearestPoint(desired_states);
+            bool success = trajectory_planner->optimize(current_state, desired_states);
+            if (success)
+            {
+                predicted_u = trajectory_planner->getPredictU();
+                predicted_x = trajectory_planner->getPredictX();
+                interpolated_velocities = interpolateVelocities(predicted_u);
+                visualizePredictedTrajectory(predicted_x);
+            }
+            else
+            {
+                RCLCPP_ERROR(rclcpp::get_logger("Motion_Controller"), "MPC optimization failed!");
+                update_wheel_speeds(0.0, 0.0, 0.0);
+            }
+            Loop_Ctr=0;
+        }
+        if (!interpolated_velocities.empty() && Loop_Ctr < interpolated_velocities.size()) {
+            float Vx_ref = PID_Vx.update(interpolated_velocities[Loop_Ctr][0] - vx_meas);
+            float Vy_ref = PID_Vy.update(interpolated_velocities[Loop_Ctr][1] - vy_meas);
+            float w_ref = PID_w.update(interpolated_velocities[Loop_Ctr][2] - wz_meas);
+            update_wheel_speeds(Vx_ref, Vy_ref, w_ref);
+        } else {
+            RCLCPP_WARN(this->get_logger(), "No valid interpolated velocities available or Loop_Ctr out of bounds (%zu / %zu)", 
+                    Loop_Ctr, interpolated_velocities.size());
+            update_wheel_speeds(0.0, 0.0, 0.0);
+        }
+        Loop_Ctr++;
+        rclcpp::spin_some(this->get_node_base_interface());
+        rate.sleep();
+    }
+}
+bool Controller::readWaypoints(const std::string &filePath, std::vector<Point> &waypoints)
+{
+    waypoints.clear();
+    std::ifstream file(filePath);
+    if (!file.is_open())
+    {
+        RCLCPP_ERROR(rclcpp::get_logger("Motion_Controller"), "Could not open waypoint file!");
+        return false;
+    }
+    std::string line;
+    bool headerProcessed = false;
+    while (std::getline(file, line))
+    {
+        if (!headerProcessed)
+        {
+            headerProcessed = true;
+            std::stringstream headerStream(line);
+            std::string firstColumn;
+            if (std::getline(headerStream, firstColumn, ','))
+            {
+                if (firstColumn == "time")
+                {
+                    RCLCPP_ERROR(rclcpp::get_logger("Motion_Controller"), "This is a trajectory file, not a path file!");
+                    file.close();
+                    return false;
+                }
+                else if (firstColumn != "X")
+                {
+                    RCLCPP_ERROR(rclcpp::get_logger("Motion_Controller"), "Invalid path file structure. The column headers should be in the [X, Y , Angle] order!");
+                    file.close();
+                    return false;
+                }
+                continue;
+            }
+        }
+        std::stringstream ss(line);
+        std::string cell;
+        double val1, val2, val3;
+        if (!std::getline(ss, cell, ','))
+        {
+            std::cerr << "Error: Failed to read X position!" << std::endl;
+            continue;
+        }
+        try
+        {
+            val1 = std::stod(cell);
+        }
+        catch (const std::exception &e)
+        {
+            std::cerr << "Error converting '" << cell << "' to double: " << e.what() << std::endl;
+            continue;
+        }
+        if (!std::getline(ss, cell, ','))
+        {
+            std::cerr << "Error: Failed to read Y position!" << std::endl;
+            continue;
+        }
+        try
+        {
+            val2 = std::stod(cell);
+        }
+        catch (const std::exception &e)
+        {
+            std::cerr << "Error converting '" << cell << "' to double: " << e.what() << std::endl;
+            continue;
+        }
+        if (!std::getline(ss, cell))
+        {
+            std::cerr << "Error: Failed to read the rotation angle!" << std::endl;
+            continue;
+        }
+        try
+        {
+            val3 = std::stod(cell);
+        }
+        catch (const std::exception &e)
+        {
+            std::cerr << "Error converting '" << cell << "' to double: " << e.what() << std::endl;
+            continue;
+        }
+        waypoints.push_back({val1, val2, val3});
+    }
+    file.close();
+    std::cout << "Successfully read " << waypoints.size() << " rows from CSV file." << std::endl;
+    return true;
+}
+void Controller::printWaypoints(const std::vector<Point> &waypoints)
+{
+    std::cout << std::string(50, '-') << std::endl;
+    std::cout << std::setw(6) << "Index" << " | "
+              << std::setw(15) << "p_x (m)" << " | "
+              << std::setw(15) << "p_y (m)" << " | "
+              << std::setw(15) << "theta (rad)" << std::endl;
+    std::cout << std::string(50, '-') << std::endl;
+    std::cout << std::fixed << std::setprecision(4);
+    for (size_t i = 0; i < waypoints.size(); ++i)
+    {
+        std::cout << std::setw(6) << i << " | "
+                  << std::setw(15) << waypoints[i].x << " | "
+                  << std::setw(15) << waypoints[i].y << " | "
+                  << std::setw(15) << waypoints[i].theta << std::endl;
+    }
+    std::cout << std::string(50, '-') << std::endl;
+    std::cout << "Total entries: " << waypoints.size() << std::endl;
+}
+std::vector<TrajectoryPoint> Controller::generateTrajectory(const std::vector<Point> &waypoints, double linearSpeed)
+{
+    if (waypoints.size() < 2)
+    {
+        std::cerr << "Error: At least two waypoints are required for trajectory generation." << std::endl;
+        return {};
+    }
+    std::vector<TrajectoryPoint> trajectory;
+    trajectory.push_back({waypoints[0].x, waypoints[0].y, waypoints[0].theta, 0.0});
+    double cumulativeTime = 0.0;
+    double totalDistance = 0.0;
+    for (size_t i = 1; i < waypoints.size(); ++i)
+    {
+        double dx = waypoints[i].x - waypoints[i - 1].x;
+        double dy = waypoints[i].y - waypoints[i - 1].y;
+        double segmentDistance = std::sqrt(dx * dx + dy * dy);
+        double segmentTime = segmentDistance / linearSpeed;
+        cumulativeTime += segmentTime;
+        totalDistance += segmentDistance;
+        trajectory.push_back({waypoints[i].x,
+                              waypoints[i].y,
+                              waypoints[i].theta,
+                              cumulativeTime});
+    }
+    std::cout << "Trajectory generated with " << trajectory.size() << " points." << std::endl;
+    std::cout << "Total distance: " << totalDistance << " meters." << std::endl;
+    std::cout << "Total time: " << cumulativeTime << " seconds." << std::endl;
+    return trajectory;
+}
+std::vector<TrajectoryPoint> Controller::interpolateTrajectory(
+    const std::vector<TrajectoryPoint> &trajectory,
+    double timeStep)
+{
+    if (trajectory.empty())
+    {
+        return {};
+    }
+    std::vector<TrajectoryPoint> interpolatedTrajectory;
+    double startTime = trajectory.front().time;
+    double endTime = trajectory.back().time;
+    for (double t = startTime; t <= endTime; t += timeStep)
+    {
+        auto it = std::lower_bound(
+            trajectory.begin(),
+            trajectory.end(),
+            t,
+            [](const TrajectoryPoint &point, double time)
+            {
+                return point.time < time;
+            });
+        if (it == trajectory.begin())
+        {
+            interpolatedTrajectory.push_back(trajectory.front());
+            continue;
+        }
+        if (it == trajectory.end())
+        {
+            interpolatedTrajectory.push_back(trajectory.back());
+            continue;
+        }
+        const TrajectoryPoint &p2 = *it;
+        const TrajectoryPoint &p1 = *(it - 1);
+        double alpha = (t - p1.time) / (p2.time - p1.time);
+        TrajectoryPoint interpolated;
+        interpolated.x = p1.x + alpha * (p2.x - p1.x);
+        interpolated.y = p1.y + alpha * (p2.y - p1.y);
+        double angleDiff = p2.theta - p1.theta;
+        if (angleDiff > M_PI)
+            angleDiff -= 2 * M_PI;
+        if (angleDiff < -M_PI)
+            angleDiff += 2 * M_PI;
+        interpolated.theta = p1.theta + alpha * angleDiff;
+        interpolated.time = t;
+        interpolatedTrajectory.push_back(interpolated);
+    }
+    return interpolatedTrajectory;
+}
+void Controller::writeTrajectoryToCSV(const std::vector<TrajectoryPoint> &trajectory, const std::string &trajectory_path)
+{
+    std::ofstream file(trajectory_path);
+    if (!file.is_open())
+    {
+        RCLCPP_ERROR(rclcpp::get_logger("Motion_Controller"), "Could not open trajectory file!");
+        return;
+    }
+    file << "time,x,y,theta\n";
+    for (const auto &point : trajectory)
+    {
+        file << point.time << ","
+             << point.x << ","
+             << point.y << ","
+             << point.theta << "\n";
+    }
+    file.close();
+    std::cout << "Trajectory written to " << trajectory_path << std::endl;
+}
+int main(int argc, char **argv)
+{
+    rclcpp::init(argc, argv);
+    auto node = std::make_shared<Controller>();
+    node->startControlLoop();
+    rclcpp::shutdown();
+    return 0;
+}

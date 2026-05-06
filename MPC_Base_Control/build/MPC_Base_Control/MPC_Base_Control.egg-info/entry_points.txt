@@ -1,0 +1,2 @@
+[console_scripts]
+mpc_node = MPC_Base_Control.mpc_node:main

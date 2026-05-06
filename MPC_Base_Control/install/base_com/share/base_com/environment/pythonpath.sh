@@ -1,0 +1,1 @@
+/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/base_com/ament_cmake_environment_hooks/pythonpath.sh

@@ -1,0 +1,9 @@
+source;share/MPC_Base_Control/hook/pythonpath.ps1
+source;share/MPC_Base_Control/hook/pythonpath.dsv
+source;share/MPC_Base_Control/hook/pythonpath.sh
+source;share/MPC_Base_Control/hook/ament_prefix_path.ps1
+source;share/MPC_Base_Control/hook/ament_prefix_path.dsv
+source;share/MPC_Base_Control/hook/ament_prefix_path.sh
+source;../../build/MPC_Base_Control/share/MPC_Base_Control/hook/pythonpath_develop.ps1
+source;../../build/MPC_Base_Control/share/MPC_Base_Control/hook/pythonpath_develop.dsv
+source;../../build/MPC_Base_Control/share/MPC_Base_Control/hook/pythonpath_develop.sh

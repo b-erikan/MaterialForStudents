@@ -1,0 +1,251 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-583a8158c366ad936237.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "base_com__py",
+					"jsonFile" : "directory-base_com__py-92feca626e48bf9e9bef.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com/base_com__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "base_com",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_base_com_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_base_com_egg-b725385e629fc501a7a6.json",
+					"name" : "ament_cmake_python_build_base_com_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_base_com::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_base_com-f619df2b41cbab310f90.json",
+					"name" : "ament_cmake_python_copy_base_com",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_com::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_com-dab724cff47c8597ee3a.json",
+					"name" : "base_com",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_com__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_com__cpp-1fd45d2c10c30bb6b416.json",
+					"name" : "base_com__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "base_com__py::@c31d3d009c6d56ce8aa5",
+					"jsonFile" : "target-base_com__py-78070623da5422d5a5e3.json",
+					"name" : "base_com__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_com__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_com__rosidl_generator_c-a4b70e838c1f9fc61d32.json",
+					"name" : "base_com__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_com__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_com__rosidl_generator_py-9ff19e35c9327d59f4ec.json",
+					"name" : "base_com__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_com__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_com__rosidl_generator_type_description-267bc3ef43cc337d6888.json",
+					"name" : "base_com__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_com__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_com__rosidl_typesupport_c-e21f0286855b2e2b5c57.json",
+					"name" : "base_com__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_com__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_com__rosidl_typesupport_cpp-5d42f397332eda42ee97.json",
+					"name" : "base_com__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_com__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_com__rosidl_typesupport_fastrtps_c-f3437c93e641aaacae18.json",
+					"name" : "base_com__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_com__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_com__rosidl_typesupport_fastrtps_cpp-46625461e8595a32d3ff.json",
+					"name" : "base_com__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_com__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_com__rosidl_typesupport_introspection_c-d7995141eef4bb3f2210.json",
+					"name" : "base_com__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_com__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_com__rosidl_typesupport_introspection_cpp-a783a84b76c8ea80b4ad.json",
+					"name" : "base_com__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_com_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_com_s__rosidl_typesupport_c-cdba5743d4647212908d.json",
+					"name" : "base_com_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_com_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_com_s__rosidl_typesupport_fastrtps_c-700f6d41a1198303599f.json",
+					"name" : "base_com_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_com_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_com_s__rosidl_typesupport_introspection_c-ebbf4bce6bd6afd6876f.json",
+					"name" : "base_com_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_com_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_com_uninstall-cbdf5ed7d1262ca1db07.json",
+					"name" : "base_com_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "start_com::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-start_com-12e042eff14a18e9bc2b.json",
+					"name" : "start_com",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-7a09e6a3f20b07117544.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com",
+		"source" : "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/base_com"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

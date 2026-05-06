@@ -1,0 +1,26 @@
+[1.241s] Invoking command in '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control/build --no-deps symlink_data
+[1.690s] running develop
+[2.003s] running egg_info
+[2.003s] creating MPC_Base_Control.egg-info
+[2.039s] writing MPC_Base_Control.egg-info/PKG-INFO
+[2.040s] writing dependency_links to MPC_Base_Control.egg-info/dependency_links.txt
+[2.040s] writing entry points to MPC_Base_Control.egg-info/entry_points.txt
+[2.040s] writing requirements to MPC_Base_Control.egg-info/requires.txt
+[2.040s] writing top-level names to MPC_Base_Control.egg-info/top_level.txt
+[2.040s] writing manifest file 'MPC_Base_Control.egg-info/SOURCES.txt'
+[2.099s] reading manifest file 'MPC_Base_Control.egg-info/SOURCES.txt'
+[2.099s] writing manifest file 'MPC_Base_Control.egg-info/SOURCES.txt'
+[2.133s] running build_ext
+[2.133s] Creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/lib/python3.12/site-packages/MPC-Base-Control.egg-link (link to .)
+[2.134s] Installing mpc_node script to /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/lib/MPC_Base_Control
+[2.134s] 
+[2.135s] Installed /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control
+[2.135s] running symlink_data
+[2.135s] creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share
+[2.135s] creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/ament_index
+[2.136s] creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/ament_index/resource_index
+[2.136s] creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/ament_index/resource_index/packages
+[2.136s] symbolically linking /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control/resource/MPC_Base_Control -> /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/ament_index/resource_index/packages
+[2.136s] creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/MPC_Base_Control
+[2.136s] symbolically linking /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control/package.xml -> /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/MPC_Base_Control
+[2.188s] Invoked command in '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control/build --no-deps symlink_data

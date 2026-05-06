@@ -1,0 +1,7 @@
+{
+  "package_name": "xsens_srvs",
+  "non_idl_tuples": [
+    "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/xsens_mtw_driver_ros2/interfaces/xsens_srvs:srv/StartRecording.srv",
+    "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/xsens_mtw_driver_ros2/interfaces/xsens_srvs:srv/Trigger.srv"
+  ]
+}

@@ -1,0 +1,9 @@
+setup.py
+xsens_srvs/__init__.py
+xsens_srvs.egg-info/PKG-INFO
+xsens_srvs.egg-info/SOURCES.txt
+xsens_srvs.egg-info/dependency_links.txt
+xsens_srvs.egg-info/top_level.txt
+xsens_srvs/srv/__init__.py
+xsens_srvs/srv/_start_recording.py
+xsens_srvs/srv/_trigger.py

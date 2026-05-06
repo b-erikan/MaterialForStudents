@@ -1,0 +1,443 @@
+[0.000000] (-) TimerEvent: {}
+[0.000449] (MPC_Base_Control) JobQueued: {'identifier': 'MPC_Base_Control', 'dependencies': OrderedDict()}
+[0.000485] (base_com) JobQueued: {'identifier': 'base_com', 'dependencies': OrderedDict()}
+[0.000508] (MPC_Base_Control) JobStarted: {'identifier': 'MPC_Base_Control'}
+[0.015740] (base_com) JobStarted: {'identifier': 'base_com'}
+[0.099463] (-) TimerEvent: {}
+[0.199781] (-) TimerEvent: {}
+[0.300077] (-) TimerEvent: {}
+[0.356534] (base_com) JobProgress: {'identifier': 'base_com', 'progress': 'cmake'}
+[0.357137] (base_com) Command: {'cmd': ['/usr/bin/cmake', '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/src/base_com', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com'], 'cwd': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/base_com', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'lrs-rptu', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/lrs-rptu', 'OLDPWD': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/src/MPC_Package/MPC_Base_Control', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '3929', 'IM_CONFIG_CHECK_ENV': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'lrs-rptu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'lrs-rptu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/MobileArm:@/tmp/.ICE-unix/3480,unix/MobileArm:/tmp/.ICE-unix/3480', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/ee6a22a1_f816_472d_8f8c_1a72a0af012f', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RQKUO3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.137', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/base_com', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages:/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control:/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.400189] (-) TimerEvent: {}
+[0.441345] (base_com) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.500314] (-) TimerEvent: {}
+[0.531311] (base_com) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.553263] (base_com) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.600416] (-) TimerEvent: {}
+[0.680600] (base_com) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.694246] (base_com) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.694588] (base_com) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.695105] (base_com) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.700506] (-) TimerEvent: {}
+[0.708445] (base_com) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.800611] (-) TimerEvent: {}
+[0.851952] (base_com) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.868698] (base_com) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.869104] (base_com) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.869705] (base_com) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.873531] (base_com) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.900747] (-) TimerEvent: {}
+[1.000988] (-) TimerEvent: {}
+[1.076490] (base_com) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.101105] (-) TimerEvent: {}
+[1.180815] (base_com) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.201248] (-) TimerEvent: {}
+[1.232404] (base_com) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[1.239534] (MPC_Base_Control) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control/build', '--no-deps', 'symlink_data'], 'cwd': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'lrs-rptu', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/lrs-rptu', 'OLDPWD': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/src/MPC_Package/MPC_Base_Control', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '3929', 'IM_CONFIG_CHECK_ENV': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'lrs-rptu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'lrs-rptu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/MobileArm:@/tmp/.ICE-unix/3480,unix/MobileArm:/tmp/.ICE-unix/3480', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/ee6a22a1_f816_472d_8f8c_1a72a0af012f', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RQKUO3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.137', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/lib/python3.12/site-packages:/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages:/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control:/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[1.284964] (base_com) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[1.301375] (-) TimerEvent: {}
+[1.303857] (base_com) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[1.333593] (base_com) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.364486] (base_com) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.401497] (-) TimerEvent: {}
+[1.469437] (base_com) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[1.473020] (base_com) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.501605] (-) TimerEvent: {}
+[1.579786] (base_com) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[1.601728] (-) TimerEvent: {}
+[1.604891] (base_com) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[1.642181] (base_com) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.689888] (MPC_Base_Control) StdoutLine: {'line': b'running develop\n'}
+[1.701817] (-) TimerEvent: {}
+[1.777271] (base_com) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[1.801918] (-) TimerEvent: {}
+[1.872605] (base_com) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[1.892595] (base_com) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[1.902018] (-) TimerEvent: {}
+[2.002313] (-) TimerEvent: {}
+[2.002866] (MPC_Base_Control) StdoutLine: {'line': b'running egg_info\n'}
+[2.003198] (MPC_Base_Control) StdoutLine: {'line': b'creating MPC_Base_Control.egg-info\n'}
+[2.039758] (MPC_Base_Control) StdoutLine: {'line': b'writing MPC_Base_Control.egg-info/PKG-INFO\n'}
+[2.040065] (MPC_Base_Control) StdoutLine: {'line': b'writing dependency_links to MPC_Base_Control.egg-info/dependency_links.txt\n'}
+[2.040267] (MPC_Base_Control) StdoutLine: {'line': b'writing entry points to MPC_Base_Control.egg-info/entry_points.txt\n'}
+[2.040474] (MPC_Base_Control) StdoutLine: {'line': b'writing requirements to MPC_Base_Control.egg-info/requires.txt\n'}
+[2.040705] (MPC_Base_Control) StdoutLine: {'line': b'writing top-level names to MPC_Base_Control.egg-info/top_level.txt\n'}
+[2.040861] (MPC_Base_Control) StdoutLine: {'line': b"writing manifest file 'MPC_Base_Control.egg-info/SOURCES.txt'\n"}
+[2.098838] (MPC_Base_Control) StdoutLine: {'line': b"reading manifest file 'MPC_Base_Control.egg-info/SOURCES.txt'\n"}
+[2.099478] (MPC_Base_Control) StdoutLine: {'line': b"writing manifest file 'MPC_Base_Control.egg-info/SOURCES.txt'\n"}
+[2.102408] (-) TimerEvent: {}
+[2.133321] (MPC_Base_Control) StdoutLine: {'line': b'running build_ext\n'}
+[2.133751] (MPC_Base_Control) StdoutLine: {'line': b'Creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/lib/python3.12/site-packages/MPC-Base-Control.egg-link (link to .)\n'}
+[2.134307] (MPC_Base_Control) StdoutLine: {'line': b'Installing mpc_node script to /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/lib/MPC_Base_Control\n'}
+[2.134633] (MPC_Base_Control) StdoutLine: {'line': b'\n'}
+[2.134915] (MPC_Base_Control) StdoutLine: {'line': b'Installed /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control\n'}
+[2.135234] (MPC_Base_Control) StdoutLine: {'line': b'running symlink_data\n'}
+[2.135452] (MPC_Base_Control) StdoutLine: {'line': b'creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share\n'}
+[2.135724] (MPC_Base_Control) StdoutLine: {'line': b'creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/ament_index\n'}
+[2.135996] (MPC_Base_Control) StdoutLine: {'line': b'creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/ament_index/resource_index\n'}
+[2.136169] (MPC_Base_Control) StdoutLine: {'line': b'creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/ament_index/resource_index/packages\n'}
+[2.136328] (MPC_Base_Control) StdoutLine: {'line': b'symbolically linking /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control/resource/MPC_Base_Control -> /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/ament_index/resource_index/packages\n'}
+[2.136486] (MPC_Base_Control) StdoutLine: {'line': b'creating /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/MPC_Base_Control\n'}
+[2.136667] (MPC_Base_Control) StdoutLine: {'line': b'symbolically linking /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control/package.xml -> /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/share/MPC_Base_Control\n'}
+[2.187679] (MPC_Base_Control) CommandEnded: {'returncode': 0}
+[2.205886] (-) TimerEvent: {}
+[2.225941] (MPC_Base_Control) JobEnded: {'identifier': 'MPC_Base_Control', 'rc': 0}
+[2.305975] (-) TimerEvent: {}
+[2.409027] (-) TimerEvent: {}
+[2.509436] (-) TimerEvent: {}
+[2.611318] (-) TimerEvent: {}
+[2.711774] (-) TimerEvent: {}
+[2.812763] (-) TimerEvent: {}
+[2.913176] (-) TimerEvent: {}
+[2.924261] (base_com) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[3.014637] (-) TimerEvent: {}
+[3.115770] (-) TimerEvent: {}
+[3.219898] (-) TimerEvent: {}
+[3.320192] (-) TimerEvent: {}
+[3.420453] (-) TimerEvent: {}
+[3.520782] (-) TimerEvent: {}
+[3.622583] (-) TimerEvent: {}
+[3.723301] (-) TimerEvent: {}
+[3.825999] (-) TimerEvent: {}
+[3.926315] (-) TimerEvent: {}
+[4.026773] (-) TimerEvent: {}
+[4.127355] (-) TimerEvent: {}
+[4.228782] (-) TimerEvent: {}
+[4.289056] (base_com) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.328894] (-) TimerEvent: {}
+[4.429285] (-) TimerEvent: {}
+[4.529795] (-) TimerEvent: {}
+[4.630062] (-) TimerEvent: {}
+[4.680046] (base_com) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.683494] (base_com) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[4.730179] (-) TimerEvent: {}
+[4.830427] (-) TimerEvent: {}
+[4.838684] (base_com) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[4.930533] (-) TimerEvent: {}
+[5.030781] (-) TimerEvent: {}
+[5.131039] (-) TimerEvent: {}
+[5.231290] (-) TimerEvent: {}
+[5.331554] (-) TimerEvent: {}
+[5.387808] (base_com) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[5.431670] (-) TimerEvent: {}
+[5.480348] (base_com) StdoutLine: {'line': b'-- Configuring done (5.1s)\n'}
+[5.531881] (-) TimerEvent: {}
+[5.565967] (base_com) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[5.590763] (base_com) StdoutLine: {'line': b'-- Build files have been written to: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/base_com\n'}
+[5.629484] (base_com) CommandEnded: {'returncode': 0}
+[5.633214] (base_com) JobProgress: {'identifier': 'base_com', 'progress': 'build'}
+[5.633297] (-) TimerEvent: {}
+[5.633569] (base_com) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/base_com', '--', '-j8', '-l8'], 'cwd': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/base_com', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'lrs-rptu', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/lrs-rptu', 'OLDPWD': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/src/MPC_Package/MPC_Base_Control', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '3929', 'IM_CONFIG_CHECK_ENV': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'lrs-rptu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'lrs-rptu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/MobileArm:@/tmp/.ICE-unix/3480,unix/MobileArm:/tmp/.ICE-unix/3480', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/ee6a22a1_f816_472d_8f8c_1a72a0af012f', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RQKUO3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.137', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/base_com', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages:/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control:/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[5.733498] (-) TimerEvent: {}
+[5.738838] (base_com) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[5.756414] (base_com) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_symlink_base_com\n'}
+[5.833632] (-) TimerEvent: {}
+[5.933951] (-) TimerEvent: {}
+[6.034846] (-) TimerEvent: {}
+[6.077281] (base_com) StdoutLine: {'line': b'[  2%] Built target base_com__rosidl_generator_type_description\n'}
+[6.092551] (base_com) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[6.108948] (base_com) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[6.135010] (-) TimerEvent: {}
+[6.159107] (base_com) StdoutLine: {'line': b'running egg_info\n'}
+[6.160297] (base_com) StdoutLine: {'line': b'creating base_com.egg-info\n'}
+[6.186098] (base_com) StdoutLine: {'line': b'writing base_com.egg-info/PKG-INFO\n'}
+[6.186418] (base_com) StdoutLine: {'line': b'writing dependency_links to base_com.egg-info/dependency_links.txt\n'}
+[6.186667] (base_com) StdoutLine: {'line': b'writing top-level names to base_com.egg-info/top_level.txt\n'}
+[6.186936] (base_com) StdoutLine: {'line': b"writing manifest file 'base_com.egg-info/SOURCES.txt'\n"}
+[6.235080] (-) TimerEvent: {}
+[6.261119] (base_com) StdoutLine: {'line': b"reading manifest file 'base_com.egg-info/SOURCES.txt'\n"}
+[6.261776] (base_com) StdoutLine: {'line': b"writing manifest file 'base_com.egg-info/SOURCES.txt'\n"}
+[6.291771] (base_com) StdoutLine: {'line': b'[  8%] Built target ament_cmake_python_build_base_com_egg\n'}
+[6.335194] (-) TimerEvent: {}
+[6.383160] (base_com) StdoutLine: {'line': b'[  8%] Built target base_com__cpp\n'}
+[6.408466] (base_com) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/base_com__rosidl_generator_c.dir/rosidl_generator_c/base_com/msg/detail/base_wheel_vel__functions.c.o\x1b[0m\n'}
+[6.408776] (base_com) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/base_com__rosidl_generator_c.dir/rosidl_generator_c/base_com/msg/detail/base_wheel_vel__description.c.o\x1b[0m\n'}
+[6.408981] (base_com) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/base_com__rosidl_generator_c.dir/rosidl_generator_c/base_com/msg/detail/base_wheel_vel__type_support.c.o\x1b[0m\n'}
+[6.435355] (-) TimerEvent: {}
+[6.485826] (base_com) StdoutLine: {'line': b'[ 19%] \x1b[32m\x1b[1mLinking C shared library libbase_com__rosidl_generator_c.so\x1b[0m\n'}
+[6.535587] (-) TimerEvent: {}
+[6.561625] (base_com) StdoutLine: {'line': b'[ 19%] Built target base_com__rosidl_generator_c\n'}
+[6.587822] (base_com) StdoutLine: {'line': b'[ 22%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.592790] (base_com) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.594185] (base_com) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.597183] (base_com) StdoutLine: {'line': b'[ 30%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.598114] (base_com) StdoutLine: {'line': b'[ 36%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[6.598566] (base_com) StdoutLine: {'line': b'[ 36%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[6.635681] (-) TimerEvent: {}
+[6.736780] (-) TimerEvent: {}
+[6.837302] (-) TimerEvent: {}
+[6.937802] (-) TimerEvent: {}
+[7.011613] (base_com) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/base_com__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/base_com/msg/base_wheel_vel__type_support.cpp.o\x1b[0m\n'}
+[7.037933] (-) TimerEvent: {}
+[7.109390] (base_com) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/base_com__rosidl_typesupport_c.dir/rosidl_typesupport_c/base_com/msg/base_wheel_vel__type_support.cpp.o\x1b[0m\n'}
+[7.138055] (-) TimerEvent: {}
+[7.176941] (base_com) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding C object CMakeFiles/base_com__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/base_com/msg/detail/base_wheel_vel__type_support.c.o\x1b[0m\n'}
+[7.180239] (base_com) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/base_com__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/base_com/msg/detail/dds_fastrtps/base_wheel_vel__type_support.cpp.o\x1b[0m\n'}
+[7.190002] (base_com) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/base_com__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/base_com/msg/detail/base_wheel_vel__type_support_c.cpp.o\x1b[0m\n'}
+[7.190309] (base_com) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/base_com__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/base_com/msg/detail/base_wheel_vel__type_support.cpp.o\x1b[0m\n'}
+[7.212929] (base_com) StdoutLine: {'line': b'[ 55%] \x1b[32m\x1b[1mLinking CXX shared library libbase_com__rosidl_typesupport_c.so\x1b[0m\n'}
+[7.238266] (-) TimerEvent: {}
+[7.268440] (base_com) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking C shared library libbase_com__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[7.311833] (base_com) StdoutLine: {'line': b'[ 58%] Built target base_com__rosidl_typesupport_c\n'}
+[7.335106] (base_com) StdoutLine: {'line': b'[ 58%] Built target base_com__rosidl_typesupport_introspection_c\n'}
+[7.338350] (-) TimerEvent: {}
+[7.438777] (-) TimerEvent: {}
+[7.528262] (base_com) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library libbase_com__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[7.538865] (-) TimerEvent: {}
+[7.579193] (base_com) StdoutLine: {'line': b'[ 61%] Built target base_com__rosidl_typesupport_cpp\n'}
+[7.603930] (base_com) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/start_com.dir/src/start_com.cpp.o\x1b[0m\n'}
+[7.636745] (base_com) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX shared library libbase_com__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[7.638958] (-) TimerEvent: {}
+[7.692357] (base_com) StdoutLine: {'line': b'[ 66%] Built target base_com__rosidl_typesupport_introspection_cpp\n'}
+[7.739096] (-) TimerEvent: {}
+[7.808226] (base_com) StdoutLine: {'line': b'[ 69%] \x1b[32m\x1b[1mLinking CXX shared library libbase_com__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[7.839228] (-) TimerEvent: {}
+[7.840346] (base_com) StdoutLine: {'line': b'[ 72%] \x1b[32m\x1b[1mLinking CXX shared library libbase_com__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[7.893349] (base_com) StdoutLine: {'line': b'[ 72%] Built target base_com__rosidl_typesupport_fastrtps_c\n'}
+[7.918547] (base_com) StdoutLine: {'line': b'[ 72%] Built target base_com__rosidl_typesupport_fastrtps_cpp\n'}
+[7.939347] (-) TimerEvent: {}
+[7.949810] (base_com) StdoutLine: {'line': b'[ 72%] Built target base_com\n'}
+[7.987964] (base_com) StdoutLine: {'line': b'[ 75%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[8.039464] (-) TimerEvent: {}
+[8.139889] (-) TimerEvent: {}
+[8.240258] (-) TimerEvent: {}
+[8.340550] (-) TimerEvent: {}
+[8.371592] (base_com) StdoutLine: {'line': b'[ 75%] Built target base_com__py\n'}
+[8.395465] (base_com) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object CMakeFiles/base_com__rosidl_generator_py.dir/rosidl_generator_py/base_com/msg/_base_wheel_vel_s.c.o\x1b[0m\n'}
+[8.440735] (-) TimerEvent: {}
+[8.535937] (base_com) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking C shared library libbase_com__rosidl_generator_py.so\x1b[0m\n'}
+[8.540902] (-) TimerEvent: {}
+[8.584077] (base_com) StdoutLine: {'line': b'[ 80%] Built target base_com__rosidl_generator_py\n'}
+[8.607728] (base_com) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/base_com_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/base_com/_base_com_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[8.608021] (base_com) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/base_com_s__rosidl_typesupport_c.dir/rosidl_generator_py/base_com/_base_com_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[8.608217] (base_com) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/base_com_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/base_com/_base_com_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[8.640984] (-) TimerEvent: {}
+[8.730565] (base_com) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/base_com/base_com_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[8.730914] (base_com) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/base_com/base_com_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[8.739535] (base_com) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/base_com/base_com_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[8.741078] (-) TimerEvent: {}
+[8.767876] (base_com) StdoutLine: {'line': b'[ 97%] Built target base_com_s__rosidl_typesupport_introspection_c\n'}
+[8.768162] (base_com) StdoutLine: {'line': b'[ 97%] Built target base_com_s__rosidl_typesupport_c\n'}
+[8.783485] (base_com) StdoutLine: {'line': b'[ 97%] Built target base_com_s__rosidl_typesupport_fastrtps_c\n'}
+[8.841206] (-) TimerEvent: {}
+[8.941499] (-) TimerEvent: {}
+[9.041776] (-) TimerEvent: {}
+[9.142114] (-) TimerEvent: {}
+[9.242553] (-) TimerEvent: {}
+[9.342921] (-) TimerEvent: {}
+[9.443378] (-) TimerEvent: {}
+[9.544770] (-) TimerEvent: {}
+[9.645172] (-) TimerEvent: {}
+[9.745542] (-) TimerEvent: {}
+[9.845840] (-) TimerEvent: {}
+[9.946120] (-) TimerEvent: {}
+[10.046425] (-) TimerEvent: {}
+[10.146725] (-) TimerEvent: {}
+[10.247774] (-) TimerEvent: {}
+[10.348635] (-) TimerEvent: {}
+[10.449830] (-) TimerEvent: {}
+[10.550417] (-) TimerEvent: {}
+[10.650841] (-) TimerEvent: {}
+[10.751127] (-) TimerEvent: {}
+[10.851453] (-) TimerEvent: {}
+[10.952788] (-) TimerEvent: {}
+[11.053768] (-) TimerEvent: {}
+[11.154112] (-) TimerEvent: {}
+[11.254554] (-) TimerEvent: {}
+[11.355789] (-) TimerEvent: {}
+[11.456143] (-) TimerEvent: {}
+[11.556757] (-) TimerEvent: {}
+[11.657110] (-) TimerEvent: {}
+[11.757435] (-) TimerEvent: {}
+[11.857779] (-) TimerEvent: {}
+[11.958061] (-) TimerEvent: {}
+[12.058341] (-) TimerEvent: {}
+[12.158616] (-) TimerEvent: {}
+[12.258967] (-) TimerEvent: {}
+[12.359781] (-) TimerEvent: {}
+[12.460154] (-) TimerEvent: {}
+[12.560481] (-) TimerEvent: {}
+[12.660775] (-) TimerEvent: {}
+[12.761056] (-) TimerEvent: {}
+[12.861329] (-) TimerEvent: {}
+[12.961627] (-) TimerEvent: {}
+[13.061953] (-) TimerEvent: {}
+[13.162214] (-) TimerEvent: {}
+[13.262847] (-) TimerEvent: {}
+[13.363755] (-) TimerEvent: {}
+[13.464128] (-) TimerEvent: {}
+[13.564515] (-) TimerEvent: {}
+[13.664818] (-) TimerEvent: {}
+[13.765147] (-) TimerEvent: {}
+[13.865449] (-) TimerEvent: {}
+[13.965756] (-) TimerEvent: {}
+[14.066038] (-) TimerEvent: {}
+[14.166377] (-) TimerEvent: {}
+[14.266751] (-) TimerEvent: {}
+[14.367032] (-) TimerEvent: {}
+[14.467307] (-) TimerEvent: {}
+[14.567608] (-) TimerEvent: {}
+[14.667910] (-) TimerEvent: {}
+[14.768227] (-) TimerEvent: {}
+[14.868496] (-) TimerEvent: {}
+[14.968797] (-) TimerEvent: {}
+[15.069044] (-) TimerEvent: {}
+[15.169347] (-) TimerEvent: {}
+[15.270903] (-) TimerEvent: {}
+[15.371271] (-) TimerEvent: {}
+[15.471560] (-) TimerEvent: {}
+[15.571870] (-) TimerEvent: {}
+[15.672161] (-) TimerEvent: {}
+[15.772439] (-) TimerEvent: {}
+[15.872737] (-) TimerEvent: {}
+[15.973115] (-) TimerEvent: {}
+[16.073643] (-) TimerEvent: {}
+[16.174157] (-) TimerEvent: {}
+[16.274773] (-) TimerEvent: {}
+[16.375216] (-) TimerEvent: {}
+[16.475587] (-) TimerEvent: {}
+[16.575913] (-) TimerEvent: {}
+[16.676198] (-) TimerEvent: {}
+[16.776474] (-) TimerEvent: {}
+[16.876787] (-) TimerEvent: {}
+[16.977170] (-) TimerEvent: {}
+[17.077599] (-) TimerEvent: {}
+[17.177926] (-) TimerEvent: {}
+[17.278208] (-) TimerEvent: {}
+[17.378502] (-) TimerEvent: {}
+[17.478812] (-) TimerEvent: {}
+[17.579093] (-) TimerEvent: {}
+[17.680771] (-) TimerEvent: {}
+[17.782766] (-) TimerEvent: {}
+[17.867602] (base_com) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable start_com\x1b[0m\n'}
+[17.883849] (-) TimerEvent: {}
+[17.984826] (-) TimerEvent: {}
+[18.085404] (-) TimerEvent: {}
+[18.186006] (-) TimerEvent: {}
+[18.286390] (-) TimerEvent: {}
+[18.386743] (-) TimerEvent: {}
+[18.394500] (base_com) StdoutLine: {'line': b'[100%] Built target start_com\n'}
+[18.414202] (base_com) CommandEnded: {'returncode': 0}
+[18.414865] (base_com) JobProgress: {'identifier': 'base_com', 'progress': 'install'}
+[18.426019] (base_com) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/base_com'], 'cwd': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/base_com', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'lrs-rptu', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/lrs-rptu', 'OLDPWD': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/src/MPC_Package/MPC_Base_Control', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '3929', 'IM_CONFIG_CHECK_ENV': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'lrs-rptu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'lrs-rptu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/MobileArm:@/tmp/.ICE-unix/3480,unix/MobileArm:/tmp/.ICE-unix/3480', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/ee6a22a1_f816_472d_8f8c_1a72a0af012f', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RQKUO3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.137', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/base_com', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages:/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/MPC_Base_Control:/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/MPC_Base_Control/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[18.435429] (base_com) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[18.436106] (base_com) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[18.436605] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/ament_index/resource_index/rosidl_interfaces/base_com\n'}
+[18.446803] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/msg/BaseWheelVel.json\n'}
+[18.457418] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/base_wheel_vel.h\n'}
+[18.467282] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__functions.h\n'}
+[18.477077] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__struct.h\n'}
+[18.486749] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__type_support.h\n'}
+[18.486921] (-) TimerEvent: {}
+[18.500395] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/rosidl_generator_c__visibility_control.h\n'}
+[18.514318] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/environment/library_path.sh\n'}
+[18.525308] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/environment/library_path.dsv\n'}
+[18.535428] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__rosidl_typesupport_fastrtps_c.h\n'}
+[18.544866] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[18.555159] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/base_wheel_vel.hpp\n'}
+[18.565008] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__builder.hpp\n'}
+[18.574670] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__struct.hpp\n'}
+[18.584564] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__traits.hpp\n'}
+[18.587035] (-) TimerEvent: {}
+[18.596807] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__type_support.hpp\n'}
+[18.612367] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[18.623278] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.633143] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[18.643005] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__rosidl_typesupport_introspection_c.h\n'}
+[18.653221] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[18.663259] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.673224] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/environment/pythonpath.sh\n'}
+[18.682943] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/environment/pythonpath.dsv\n'}
+[18.687147] (-) TimerEvent: {}
+[18.695091] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com-0.0.1-py3.12.egg-info/PKG-INFO\n'}
+[18.710489] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com-0.0.1-py3.12.egg-info/SOURCES.txt\n'}
+[18.721248] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com-0.0.1-py3.12.egg-info/dependency_links.txt\n'}
+[18.731253] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com-0.0.1-py3.12.egg-info/top_level.txt\n'}
+[18.742014] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/__init__.py\n'}
+[18.752768] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/_base_com_s.ep.rosidl_typesupport_c.c\n'}
+[18.769241] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/_base_com_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[18.780297] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/_base_com_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[18.787241] (-) TimerEvent: {}
+[18.791657] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/base_com_s__rosidl_typesupport_c.so\n'}
+[18.807064] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/base_com_s__rosidl_typesupport_fastrtps_c.so\n'}
+[18.818957] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/base_com_s__rosidl_typesupport_introspection_c.so\n'}
+[18.828910] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/msg/__init__.py\n'}
+[18.839420] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/msg/_base_wheel_vel.py\n'}
+[18.856509] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/msg/_base_wheel_vel_s.c\n'}
+[18.871395] (base_com) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/base_com_s__rosidl_typesupport_fastrtps_c.so\n'}
+[18.871949] (base_com) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/base_com_s__rosidl_typesupport_introspection_c.so\n'}
+[18.872352] (base_com) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/base_com_s__rosidl_typesupport_c.so\n'}
+[18.872798] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/msg/BaseWheelVel.idl\n'}
+[18.887562] (-) TimerEvent: {}
+[18.889769] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/msg/BaseWheelVel.msg\n'}
+[18.912339] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/base_com/start_com\n'}
+[18.927744] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/base_com/base_keyboard_control.py\n'}
+[18.943197] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/launch/start_odometry.launch.py\n'}
+[18.956855] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/ament_index/resource_index/package_run_dependencies/base_com\n'}
+[18.969330] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/ament_index/resource_index/parent_prefix_path/base_com\n'}
+[18.983841] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/environment/ament_prefix_path.sh\n'}
+[18.988313] (-) TimerEvent: {}
+[19.001315] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/environment/ament_prefix_path.dsv\n'}
+[19.016438] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/environment/path.sh\n'}
+[19.040886] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/environment/path.dsv\n'}
+[19.055076] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/local_setup.bash\n'}
+[19.070021] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/local_setup.sh\n'}
+[19.085382] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/local_setup.zsh\n'}
+[19.088427] (-) TimerEvent: {}
+[19.105172] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/local_setup.dsv\n'}
+[19.120756] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/package.dsv\n'}
+[19.136668] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/ament_index/resource_index/packages/base_com\n'}
+[19.152310] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/rosidl_cmake-extras.cmake\n'}
+[19.164529] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[19.177487] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[19.188563] (-) TimerEvent: {}
+[19.194017] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[19.209983] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[19.226434] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[19.238355] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[19.248592] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/base_comConfig.cmake\n'}
+[19.258552] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/base_comConfig-version.cmake\n'}
+[19.268623] (base_com) StdoutLine: {'line': b'-- Symlinking: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/package.xml\n'}
+[19.278598] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/libbase_com__rosidl_generator_c.so\n'}
+[19.279394] (base_com) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/libbase_com__rosidl_generator_c.so" to ""\n'}
+[19.279627] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/libbase_com__rosidl_typesupport_fastrtps_c.so\n'}
+[19.280221] (base_com) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/libbase_com__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[19.280443] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/libbase_com__rosidl_typesupport_fastrtps_cpp.so\n'}
+[19.281026] (base_com) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/libbase_com__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[19.281240] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/libbase_com__rosidl_typesupport_introspection_c.so\n'}
+[19.281637] (base_com) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/libbase_com__rosidl_typesupport_introspection_c.so" to ""\n'}
+[19.281881] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/libbase_com__rosidl_typesupport_c.so\n'}
+[19.282338] (base_com) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/libbase_com__rosidl_typesupport_c.so" to ""\n'}
+[19.282546] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/libbase_com__rosidl_typesupport_introspection_cpp.so\n'}
+[19.283074] (base_com) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/libbase_com__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[19.283291] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/libbase_com__rosidl_typesupport_cpp.so\n'}
+[19.283721] (base_com) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/libbase_com__rosidl_typesupport_cpp.so" to ""\n'}
+[19.288664] (-) TimerEvent: {}
+[19.346208] (base_com) StdoutLine: {'line': b"Listing '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com'...\n"}
+[19.346458] (base_com) StdoutLine: {'line': b"Compiling '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/__init__.py'...\n"}
+[19.346599] (base_com) StdoutLine: {'line': b"Listing '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/msg'...\n"}
+[19.346783] (base_com) StdoutLine: {'line': b"Compiling '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/msg/__init__.py'...\n"}
+[19.346918] (base_com) StdoutLine: {'line': b"Compiling '/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/python3.12/site-packages/base_com/msg/_base_wheel_vel.py'...\n"}
+[19.353559] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/libbase_com__rosidl_generator_py.so\n'}
+[19.354544] (base_com) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/lib/libbase_com__rosidl_generator_py.so" to ""\n'}
+[19.354741] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/export_base_com__rosidl_generator_cExport.cmake\n'}
+[19.355028] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/export_base_com__rosidl_generator_cExport-noconfig.cmake\n'}
+[19.355369] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/export_base_com__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[19.355649] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/export_base_com__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[19.356011] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/export_base_com__rosidl_generator_cppExport.cmake\n'}
+[19.356353] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/export_base_com__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[19.356582] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/export_base_com__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[19.356906] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/base_com__rosidl_typesupport_introspection_cExport.cmake\n'}
+[19.357255] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/base_com__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[19.357575] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/base_com__rosidl_typesupport_cExport.cmake\n'}
+[19.357948] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/base_com__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[19.358314] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/base_com__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[19.358609] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/base_com__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[19.358986] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/base_com__rosidl_typesupport_cppExport.cmake\n'}
+[19.359302] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/base_com__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[19.359616] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/export_base_com__rosidl_generator_pyExport.cmake\n'}
+[19.359981] (base_com) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/install/base_com/share/base_com/cmake/export_base_com__rosidl_generator_pyExport-noconfig.cmake\n'}
+[19.364377] (base_com) CommandEnded: {'returncode': 0}
+[19.389438] (-) TimerEvent: {}
+[19.400553] (base_com) JobEnded: {'identifier': 'base_com', 'rc': 0}
+[19.402129] (-) EventReactorShutdown: {}

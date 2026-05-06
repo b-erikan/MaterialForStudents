@@ -1,0 +1,155 @@
+[0.030s] Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com -- -j8 -l8
+[0.175s] [  0%] Built target ament_cmake_python_copy_base_com
+[0.188s] [  2%] Built target base_com__rosidl_generator_type_description
+[0.257s] [  5%] Built target base_com__cpp
+[0.317s] [ 19%] Built target base_com__rosidl_generator_c
+[0.453s] [ 27%] Built target base_com__rosidl_typesupport_cpp
+[0.476s] [ 36%] Built target base_com__rosidl_typesupport_introspection_c
+[0.480s] [ 44%] Built target base_com__rosidl_typesupport_c
+[0.503s] [ 52%] Built target base_com__rosidl_typesupport_introspection_cpp
+[0.516s] [ 61%] Built target base_com__rosidl_typesupport_fastrtps_c
+[0.561s] [ 69%] Built target base_com__rosidl_typesupport_fastrtps_cpp
+[0.628s] [ 72%] [32mBuilding CXX object CMakeFiles/start_com.dir/src/start_com.cpp.o[0m
+[0.629s] [ 72%] Built target base_com
+[0.686s] [ 75%] Built target base_com__py
+[0.760s] [ 80%] Built target base_com__rosidl_generator_py
+[0.879s] [ 86%] Built target base_com_s__rosidl_typesupport_fastrtps_c
+[0.943s] [ 94%] Built target base_com_s__rosidl_typesupport_c
+[0.945s] [ 97%] Built target base_com_s__rosidl_typesupport_introspection_c
+[1.136s] running egg_info
+[1.184s] writing base_com.egg-info/PKG-INFO
+[1.185s] writing dependency_links to base_com.egg-info/dependency_links.txt
+[1.185s] writing top-level names to base_com.egg-info/top_level.txt
+[1.444s] reading manifest file 'base_com.egg-info/SOURCES.txt'
+[1.445s] writing manifest file 'base_com.egg-info/SOURCES.txt'
+[1.474s] [ 97%] Built target ament_cmake_python_build_base_com_egg
+[14.828s] [100%] [32m[1mLinking CXX executable start_com[0m
+[15.332s] [100%] Built target start_com
+[15.348s] Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com -- -j8 -l8
+[15.350s] Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com
+[15.363s] -- Install configuration: ""
+[15.363s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/ament_index/resource_index/rosidl_interfaces/base_com
+[15.363s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/msg/BaseWheelVel.json
+[15.364s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com
+[15.364s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg
+[15.364s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/rosidl_generator_c__visibility_control.h
+[15.364s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/base_wheel_vel.h
+[15.364s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail
+[15.364s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__description.c
+[15.364s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__functions.c
+[15.365s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__functions.h
+[15.365s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__type_support.c
+[15.365s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__type_support.h
+[15.365s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__struct.h
+[15.365s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/environment/library_path.sh
+[15.366s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/environment/library_path.dsv
+[15.366s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/libbase_com__rosidl_generator_c.so
+[15.366s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com
+[15.366s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg
+[15.367s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail
+[15.367s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__rosidl_typesupport_fastrtps_c.h
+[15.367s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[15.367s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/libbase_com__rosidl_typesupport_fastrtps_c.so
+[15.368s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com
+[15.368s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg
+[15.368s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail
+[15.368s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__builder.hpp
+[15.368s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__struct.hpp
+[15.369s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__traits.hpp
+[15.369s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__type_support.hpp
+[15.369s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/rosidl_generator_cpp__visibility_control.hpp
+[15.369s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/base_wheel_vel.hpp
+[15.370s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com
+[15.370s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg
+[15.370s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[15.370s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail
+[15.370s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/dds_fastrtps
+[15.371s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__rosidl_typesupport_fastrtps_cpp.hpp
+[15.371s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/libbase_com__rosidl_typesupport_fastrtps_cpp.so
+[15.371s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com
+[15.371s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg
+[15.371s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail
+[15.372s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__type_support.c
+[15.372s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__rosidl_typesupport_introspection_c.h
+[15.372s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[15.372s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/libbase_com__rosidl_typesupport_introspection_c.so
+[15.373s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/libbase_com__rosidl_typesupport_c.so
+[15.373s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com
+[15.373s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg
+[15.373s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail
+[15.373s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__rosidl_typesupport_introspection_cpp.hpp
+[15.373s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/include/base_com/base_com/msg/detail/base_wheel_vel__type_support.cpp
+[15.374s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/libbase_com__rosidl_typesupport_introspection_cpp.so
+[15.374s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/libbase_com__rosidl_typesupport_cpp.so
+[15.374s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/environment/pythonpath.sh
+[15.374s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/environment/pythonpath.dsv
+[15.374s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com-0.0.1-py3.12.egg-info
+[15.374s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com-0.0.1-py3.12.egg-info/top_level.txt
+[15.375s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com-0.0.1-py3.12.egg-info/PKG-INFO
+[15.375s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com-0.0.1-py3.12.egg-info/SOURCES.txt
+[15.375s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com-0.0.1-py3.12.egg-info/dependency_links.txt
+[15.375s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com
+[15.375s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com/base_com_s__rosidl_typesupport_fastrtps_c.so
+[15.375s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com/_base_com_s.ep.rosidl_typesupport_fastrtps_c.c
+[15.376s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com/base_com_s__rosidl_typesupport_c.so
+[15.376s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com/__init__.py
+[15.376s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com/_base_com_s.ep.rosidl_typesupport_introspection_c.c
+[15.376s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com/base_com_s__rosidl_typesupport_introspection_c.so
+[15.376s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com/_base_com_s.ep.rosidl_typesupport_c.c
+[15.376s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com/msg
+[15.377s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com/msg/__init__.py
+[15.377s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com/msg/_base_wheel_vel_s.c
+[15.377s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com/msg/_base_wheel_vel.py
+[15.436s] Listing '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com'...
+[15.436s] Listing '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com/msg'...
+[15.450s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com/base_com_s__rosidl_typesupport_fastrtps_c.so
+[15.451s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com/base_com_s__rosidl_typesupport_introspection_c.so
+[15.451s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages/base_com/base_com_s__rosidl_typesupport_c.so
+[15.452s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/libbase_com__rosidl_generator_py.so
+[15.452s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/msg/BaseWheelVel.idl
+[15.452s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/msg/BaseWheelVel.msg
+[15.453s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/base_com/start_com
+[15.460s] -- Set non-toolchain portion of runtime path of "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/base_com/start_com" to ""
+[15.460s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/base_com/base_keyboard_control.py
+[15.460s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/launch
+[15.461s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/launch/start_odometry.launch.py
+[15.461s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/ament_index/resource_index/package_run_dependencies/base_com
+[15.461s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/ament_index/resource_index/parent_prefix_path/base_com
+[15.461s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/environment/ament_prefix_path.sh
+[15.462s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/environment/ament_prefix_path.dsv
+[15.462s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/environment/path.sh
+[15.462s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/environment/path.dsv
+[15.462s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/local_setup.bash
+[15.463s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/local_setup.sh
+[15.463s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/local_setup.zsh
+[15.463s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/local_setup.dsv
+[15.464s] -- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/package.dsv
+[15.464s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/ament_index/resource_index/packages/base_com
+[15.464s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/export_base_com__rosidl_generator_cExport.cmake
+[15.464s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/export_base_com__rosidl_generator_cExport-noconfig.cmake
+[15.465s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/export_base_com__rosidl_typesupport_fastrtps_cExport.cmake
+[15.465s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/export_base_com__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[15.465s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/export_base_com__rosidl_generator_cppExport.cmake
+[15.466s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/export_base_com__rosidl_typesupport_fastrtps_cppExport.cmake
+[15.466s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/export_base_com__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[15.466s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/base_com__rosidl_typesupport_introspection_cExport.cmake
+[15.466s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/base_com__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[15.466s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/base_com__rosidl_typesupport_cExport.cmake
+[15.467s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/base_com__rosidl_typesupport_cExport-noconfig.cmake
+[15.467s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/base_com__rosidl_typesupport_introspection_cppExport.cmake
+[15.467s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/base_com__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[15.467s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/base_com__rosidl_typesupport_cppExport.cmake
+[15.467s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/base_com__rosidl_typesupport_cppExport-noconfig.cmake
+[15.468s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/export_base_com__rosidl_generator_pyExport.cmake
+[15.468s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/export_base_com__rosidl_generator_pyExport-noconfig.cmake
+[15.468s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/rosidl_cmake-extras.cmake
+[15.468s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/ament_cmake_export_include_directories-extras.cmake
+[15.469s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/ament_cmake_export_libraries-extras.cmake
+[15.469s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/ament_cmake_export_targets-extras.cmake
+[15.469s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[15.470s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/ament_cmake_export_dependencies-extras.cmake
+[15.471s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[15.471s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/base_comConfig.cmake
+[15.471s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake/base_comConfig-version.cmake
+[15.472s] -- Up-to-date: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/package.xml
+[15.472s] Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com

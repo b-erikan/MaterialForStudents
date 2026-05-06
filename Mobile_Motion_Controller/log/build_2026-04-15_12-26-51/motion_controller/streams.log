@@ -1,0 +1,238 @@
+[0.019s] Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller': AMENT_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller -- -j8 -l8
+[0.051s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.411s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.449s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.462s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.481s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.504s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.606s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.608s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.702s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.799s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.820s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.842s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.885s] -- Found visualization_msgs: 5.3.6 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[0.965s] -- Found base_com: 0.0.1 (/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/share/base_com/cmake)
+[0.984s] -- Found tf2: 0.36.19 (/opt/ros/jazzy/share/tf2/cmake)
+[0.992s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.125s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.126s] -- Configured cppcheck include dirs: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include
+[1.126s] -- Configured cppcheck exclude dirs and/or files: 
+[1.126s] -- Added test 'lint_cmake' to check CMake code style
+[1.128s] -- Added test 'uncrustify' to check C / C++ code style
+[1.128s] -- Configured uncrustify additional arguments: 
+[1.128s] -- Added test 'xmllint' to check XML markup files
+[1.129s] -- Configuring done (1.1s)
+[1.148s] -- Generating done (0.0s)
+[1.154s] -- Build files have been written to: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller
+[1.198s] [ 50%] [32mBuilding CXX object CMakeFiles/motion_control_start.dir/src/motion_control.cpp.o[0m
+[5.993s] In file included from [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:1[m[K:
+[5.993s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:91:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ does not name a type
+[5.993s]    91 |     [01;31m[Kros[m[K::NodeHandle nh;
+[5.993s]       |     [01;31m[K^~~[m[K
+[5.995s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:92:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ does not name a type
+[5.995s]    92 |     [01;31m[Kros[m[K::Subscriber PosFeedbackSub;
+[5.995s]       |     [01;31m[K^~~[m[K
+[5.997s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:93:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ does not name a type
+[5.997s]    93 |     [01;31m[Kros[m[K::Publisher VelCmdPub;
+[5.997s]       |     [01;31m[K^~~[m[K
+[5.999s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:94:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ does not name a type
+[5.999s]    94 |     [01;31m[Kros[m[K::Publisher prediction_viz_pub;
+[5.999s]       |     [01;31m[K^~~[m[K
+[6.026s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:119:77:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[6.026s]   119 | id stateEstimatorCallback(const nav_msgs::msg::Odometry::SharedPtr msg[01;31m[K)[m[K
+[6.026s]       |                                                                       [01;31m[K^[m[K
+[6.026s]       |                                                                        [32m[K;[m[K
+[6.030s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:[m[K In constructor ‘[01m[KController::[01;32m[KController[m[K()[m[K’:
+[6.030s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:118:45:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ at end of input
+[6.030s]   118 |     Controller() : Node("motion_controller")[01;31m[K;[m[K
+[6.030s]       |                                             [01;31m[K^[m[K
+[6.445s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kbool MPC::[01;32m[Koptimize[m[K(Eigen::VectorXd, Eigen::MatrixXd)[m[K’:
+[6.445s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:125:9:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_ERROR[m[K’ was not declared in this scope
+[6.445s]   125 |         [01;31m[KROS_ERROR[m[K("Current states vector must be exactly 6 elements long!");
+[6.445s]       |         [01;31m[K^~~~~~~~~[m[K
+[6.455s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:138:9:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_ERROR[m[K’ was not declared in this scope
+[6.455s]   138 |         [01;31m[KROS_ERROR[m[K("Desired states matrix must be 6x(N+1)!");
+[6.456s]       |         [01;31m[K^~~~~~~~~[m[K
+[6.462s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:[m[K In constructor ‘[01m[KPID::[01;32m[KPID[m[K(float, float, float, float, float)[m[K’:
+[6.463s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:81:11:[m[K [01;35m[Kwarning: [m[K‘[01m[KPID::dt_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.463s]    81 |     float [01;35m[Kdt_[m[K; // Time step
+[6.463s]       |           [01;35m[K^~~[m[K
+[6.463s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:78:26:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kfloat PID::max_output_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.464s]    78 |     float kp_, ki_, kd_, [01;35m[Kmax_output_[m[K;
+[6.464s]       |                          [01;35m[K^~~~~~~~~~~[m[K
+[6.464s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:240:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.464s]   240 | [01;35m[KPID[m[K::PID(float kp, float ki, float kd, float dt, float max_output)
+[6.464s]       | [01;35m[K^~~[m[K
+[6.464s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K At global scope:
+[6.465s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:276:1:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[KController::[01;32m[KController[m[K()[m[K’
+[6.465s]   276 | [01;31m[KController[m[K::Controller() : vx_meas(0.0), vy_meas(0.0), wz_meas(0.0), px_meas(0.0), py_meas(0.0), theta_meas(0.0)
+[6.465s]       | [01;31m[K^~~~~~~~~~[m[K
+[6.465s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:118:5:[m[K [01;36m[Knote: [m[K‘[01m[KController::[01;32m[KController[m[K()[m[K’ previously defined here
+[6.465s]   118 |     [01;36m[KController[m[K() : Node("motion_controller");
+[6.465s]       |     [01;36m[K^~~~~~~~~~[m[K
+[6.476s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KsaveLogFile[m[K()[m[K’:
+[6.476s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:331:13:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_ERROR[m[K’ was not declared in this scope
+[6.476s]   331 |             [01;31m[KROS_ERROR[m[K("Could not open log file: %s", log_filename.c_str());
+[6.476s]       |             [01;31m[K^~~~~~~~~[m[K
+[6.486s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:334:9:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_WARN[m[K’ was not declared in this scope
+[6.486s]   334 |         [01;31m[KROS_WARN[m[K("No data to save to log file");
+[6.487s]       |         [01;31m[K^~~~~~~~[m[K
+[6.498s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KlogStates[m[K(const std::vector<float>&, const std::vector<float>&)[m[K’:
+[6.498s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:344:9:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_WARN[m[K’ was not declared in this scope
+[6.498s]   344 |         [01;31m[KROS_WARN[m[K("Invalid vector sizes: reference=%zu (expect 3), states=%zu (expect 6)",
+[6.498s]       |         [01;31m[K^~~~~~~~[m[K
+[6.506s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K stateEstimatorCallback[m[K(nav_msgs::msg::Odometry_<std::allocator<void> >::SharedPtr)[m[K’:
+[6.506s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:368:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kpx_meas[m[K’ was not declared in this scope
+[6.506s]   368 |     [01;31m[Kpx_meas[m[K = msg->pose.pose.position.x;
+[6.507s]       |     [01;31m[K^~~~~~~[m[K
+[6.512s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:369:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kpy_meas[m[K’ was not declared in this scope
+[6.512s]   369 |     [01;31m[Kpy_meas[m[K = msg->pose.pose.position.y;
+[6.513s]       |     [01;31m[K^~~~~~~[m[K
+[6.520s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:376:5:[m[K [01;31m[Kerror: [m[K‘[01m[Ktheta_meas[m[K’ was not declared in this scope
+[6.520s]   376 |     [01;31m[Ktheta_meas[m[K = std::atan2(2 * (w_tmp * z_tmp + x_tmp * y_tmp), 1 - 2 * (y_tmp * y_tmp + z_tmp * z_tmp));
+[6.520s]       |     [01;31m[K^~~~~~~~~~[m[K
+[6.526s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:378:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kvx_meas[m[K’ was not declared in this scope
+[6.526s]   378 |     [01;31m[Kvx_meas[m[K = msg->twist.twist.linear.x;
+[6.526s]       |     [01;31m[K^~~~~~~[m[K
+[6.532s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:379:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kvy_meas[m[K’ was not declared in this scope
+[6.532s]   379 |     [01;31m[Kvy_meas[m[K = msg->twist.twist.linear.y;
+[6.532s]       |     [01;31m[K^~~~~~~[m[K
+[6.537s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:380:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kwz_meas[m[K’ was not declared in this scope
+[6.537s]   380 |     [01;31m[Kwz_meas[m[K = msg->twist.twist.angular.z;
+[6.537s]       |     [01;31m[K^~~~~~~[m[K
+[6.548s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[Kupdate_wheel_speeds[m[K(float, float, float)[m[K’:
+[6.548s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:406:9:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_ERROR[m[K’ was not declared in this scope
+[6.548s]   406 |         [01;31m[KROS_ERROR[m[K("Wheel speed limit exceeded!!\n\n Front Left Wheel: %.2f\n Front Right Wheel: %.2f\n Rear Left Wheel:%.2f\n Rear Right Wheel: %.2f\n", w1, w2, w3, w4);
+[6.548s]       |         [01;31m[K^~~~~~~~~[m[K
+[6.558s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:421:5:[m[K [01;31m[Kerror: [m[K‘[01m[KVelCmdPub[m[K’ was not declared in this scope
+[6.558s]   421 |     [01;31m[KVelCmdPub[m[K.publish(wheel_speed_command);
+[6.559s]       |     [01;31m[K^~~~~~~~~[m[K
+[6.559s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:394:51:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kw_max_sqr[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.559s]   394 |     const float Lx = 0.65, Ly = 0.65, Rw = 0.125, [01;35m[Kw_max_sqr[m[K = 400;
+[6.559s]       |                                                   [01;35m[K^~~~~~~~~[m[K
+[6.563s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KvisualizePredictedTrajectory[m[K(const std::vector<double, std::allocator<double> >&)[m[K’:
+[6.564s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:507:25:[m[K [01;31m[Kerror: [m[K‘[01m[KMarkerArray[m[K’ is not a member of ‘[01m[Kvisualization_msgs[m[K’; did you mean ‘[01m[Kvisualization_msgs::msg::MarkerArray[m[K’?
+[6.564s]   507 |     visualization_msgs::[01;31m[KMarkerArray[m[K marker_array;
+[6.564s]       |                         [01;31m[K^~~~~~~~~~~[m[K
+[6.565s] In file included from [01m[K/opt/ros/jazzy/include/visualization_msgs/visualization_msgs/msg/marker_array.hpp:7[m[K,
+[6.565s]                  from [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:22[m[K:
+[6.565s] [01m[K/opt/ros/jazzy/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__struct.hpp:122:7:[m[K [01;36m[Knote: [m[K‘[01m[Kvisualization_msgs::msg::MarkerArray[m[K’ declared here
+[6.565s]   122 | using [01;36m[KMarkerArray[m[K =
+[6.565s]       |       [01;36m[K^~~~~~~~~~~[m[K
+[6.566s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:509:25:[m[K [01;31m[Kerror: [m[K‘[01m[KMarker[m[K’ is not a member of ‘[01m[Kvisualization_msgs[m[K’; did you mean ‘[01m[Kvisualization_msgs::msg::Marker[m[K’?
+[6.566s]   509 |     visualization_msgs::[01;31m[KMarker[m[K path_line_strip;
+[6.566s]       |                         [01;31m[K^~~~~~[m[K
+[6.566s] In file included from [01m[K/opt/ros/jazzy/include/visualization_msgs/visualization_msgs/msg/marker.hpp:7[m[K,
+[6.566s]                  from [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:21[m[K:
+[6.566s] [01m[K/opt/ros/jazzy/include/visualization_msgs/visualization_msgs/msg/detail/marker__struct.hpp:441:7:[m[K [01;36m[Knote: [m[K‘[01m[Kvisualization_msgs::msg::Marker[m[K’ declared here
+[6.566s]   441 | using [01;36m[KMarker[m[K =
+[6.566s]       |       [01;36m[K^~~~~~[m[K
+[6.580s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:510:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kpath_line_strip[m[K’ was not declared in this scope
+[6.580s]   510 |     [01;31m[Kpath_line_strip[m[K.header.frame_id = "map";
+[6.581s]       |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+[6.581s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:511:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ has not been declared
+[6.581s]   511 |     path_line_strip.header.stamp = [01;31m[Kros[m[K::Time::now();
+[6.581s]       |                                    [01;31m[K^~~[m[K
+[6.581s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:514:48:[m[K [01;31m[Kerror: [m[K‘[01m[Kvisualization_msgs::Marker[m[K’ has not been declared
+[6.581s]   514 |     path_line_strip.type = visualization_msgs::[01;31m[KMarker[m[K::LINE_STRIP;
+[6.581s]       |                                                [01;31m[K^~~~~~[m[K
+[6.581s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:515:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kvisualization_msgs::Marker[m[K’ has not been declared
+[6.581s]   515 |     path_line_strip.action = visualization_msgs::[01;31m[KMarker[m[K::ADD;
+[6.581s]       |                                                  [01;31m[K^~~~~~[m[K
+[6.582s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:526:24:[m[K [01;31m[Kerror: [m[K‘[01m[KPoint[m[K’ is not a member of ‘[01m[Kgeometry_msgs[m[K’
+[6.583s]   526 |         geometry_msgs::[01;31m[KPoint[m[K p;
+[6.583s]       |                        [01;31m[K^~~~~[m[K
+[6.583s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:526:24:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[6.583s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:32:8:[m[K [01;36m[Knote: [m[K  ‘[01m[KPoint[m[K’
+[6.583s]    32 | struct [01;36m[KPoint[m[K {
+[6.583s]       |        [01;36m[K^~~~~[m[K
+[6.583s] In file included from [01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/pose__struct.hpp:24[m[K,
+[6.583s]                  from [01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__struct.hpp:24[m[K,
+[6.583s]                  from [01m[K/opt/ros/jazzy/include/nav_msgs/nav_msgs/msg/detail/odometry__struct.hpp:26[m[K,
+[6.583s]                  from [01m[K/opt/ros/jazzy/include/nav_msgs/nav_msgs/msg/odometry.hpp:7[m[K,
+[6.583s]                  from [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:20[m[K:
+[6.583s] [01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/point__struct.hpp:154:7:[m[K [01;36m[Knote: [m[K  ‘[01m[Kgeometry_msgs::msg::Point[m[K’
+[6.584s]   154 | using [01;36m[KPoint[m[K =
+[6.584s]       |       [01;36m[K^~~~~[m[K
+[6.591s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:527:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kp[m[K’ was not declared in this scope
+[6.591s]   527 |         [01;31m[Kp[m[K.x = point.x;
+[6.592s]       |         [01;31m[K^[m[K
+[6.607s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:533:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kmarker_array[m[K’ was not declared in this scope
+[6.607s]   533 |     [01;31m[Kmarker_array[m[K.markers.push_back(path_line_strip);
+[6.607s]       |     [01;31m[K^~~~~~~~~~~~[m[K
+[6.608s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:538:29:[m[K [01;31m[Kerror: [m[K‘[01m[KMarker[m[K’ is not a member of ‘[01m[Kvisualization_msgs[m[K’; did you mean ‘[01m[Kvisualization_msgs::msg::Marker[m[K’?
+[6.608s]   538 |         visualization_msgs::[01;31m[KMarker[m[K pose_marker;
+[6.608s]       |                             [01;31m[K^~~~~~[m[K
+[6.609s] [01m[K/opt/ros/jazzy/include/visualization_msgs/visualization_msgs/msg/detail/marker__struct.hpp:441:7:[m[K [01;36m[Knote: [m[K‘[01m[Kvisualization_msgs::msg::Marker[m[K’ declared here
+[6.609s]   441 | using [01;36m[KMarker[m[K =
+[6.609s]       |       [01;36m[K^~~~~~[m[K
+[6.623s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:539:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kpose_marker[m[K’ was not declared in this scope
+[6.623s]   539 |         [01;31m[Kpose_marker[m[K.header.frame_id = "map";
+[6.624s]       |         [01;31m[K^~~~~~~~~~~[m[K
+[6.624s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:540:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ has not been declared
+[6.624s]   540 |         pose_marker.header.stamp = [01;31m[Kros[m[K::Time::now();
+[6.624s]       |                                    [01;31m[K^~~[m[K
+[6.624s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:543:48:[m[K [01;31m[Kerror: [m[K‘[01m[Kvisualization_msgs::Marker[m[K’ has not been declared
+[6.624s]   543 |         pose_marker.type = visualization_msgs::[01;31m[KMarker[m[K::ARROW;
+[6.625s]       |                                                [01;31m[K^~~~~~[m[K
+[6.625s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:544:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kvisualization_msgs::Marker[m[K’ has not been declared
+[6.625s]   544 |         pose_marker.action = visualization_msgs::[01;31m[KMarker[m[K::ADD;
+[6.625s]       |                                                  [01;31m[K^~~~~~[m[K
+[6.644s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:572:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kprediction_viz_pub[m[K’ was not declared in this scope
+[6.644s]   572 |     [01;31m[Kprediction_viz_pub[m[K.publish(marker_array);
+[6.644s]       |     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.657s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> > Controller::[01;32m[KinterpolateVelocities[m[K(const std::vector<double, std::allocator<double> >&)[m[K’:
+[6.657s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:585:9:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_ERROR[m[K’ was not declared in this scope
+[6.658s]   585 |         [01;31m[KROS_ERROR[m[K("Not enough inputs for interpolation!");
+[6.658s]       |         [01;31m[K^~~~~~~~~[m[K
+[6.731s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KsystemIdentificationLoop[m[K()[m[K’:
+[6.731s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:674:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ has not been declared
+[6.731s]   674 |         [01;31m[Kros[m[K::spinOnce();
+[6.731s]       |         [01;31m[K^~~[m[K
+[6.732s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KstartControlLoop[m[K()[m[K’:
+[6.732s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:702:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ has not been declared
+[6.732s]   702 |     [01;31m[Kros[m[K::Rate rate(1 / Controller_dt);
+[6.732s]       |     [01;31m[K^~~[m[K
+[6.733s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:706:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ has not been declared
+[6.733s]   706 |     while ([01;31m[Kros[m[K::ok())
+[6.733s]       |            [01;31m[K^~~[m[K
+[6.734s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:708:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ has not been declared
+[6.734s]   708 |         [01;31m[Kros[m[K::Time current_time = ros::Time::now();
+[6.734s]       |         [01;31m[K^~~[m[K
+[6.748s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:734:17:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_ERROR[m[K’ was not declared in this scope
+[6.748s]   734 |                 [01;31m[KROS_ERROR[m[K("MPC optimization failed!");
+[6.748s]       |                 [01;31m[K^~~~~~~~~[m[K
+[6.748s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:716:20:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KcurrentIndex[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.749s]   716 |             size_t [01;35m[KcurrentIndex[m[K = selectNearestPoint(desired_states);
+[6.749s]       |                    [01;35m[K^~~~~~~~~~~~[m[K
+[6.761s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:757:13:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_WARN[m[K’ was not declared in this scope
+[6.761s]   757 |             [01;31m[KROS_WARN[m[K("No valid interpolated velocities available or Loop_Ctr out of bounds (%zu / %zu)",
+[6.761s]       |             [01;31m[K^~~~~~~~[m[K
+[6.762s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:765:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ has not been declared
+[6.762s]   765 |         [01;31m[Kros[m[K::spinOnce();
+[6.762s]       |         [01;31m[K^~~[m[K
+[6.771s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:766:9:[m[K [01;31m[Kerror: [m[K‘[01m[Krate[m[K’ was not declared in this scope
+[6.771s]   766 |         [01;31m[Krate[m[K.sleep();
+[6.772s]       |         [01;31m[K^~~~[m[K
+[6.772s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:691:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KendTime[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.772s]   691 |     double [01;35m[KendTime[m[K = desired_trajectory.back().time;
+[6.772s]       |            [01;35m[K^~~~~~~[m[K
+[6.785s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kbool Controller::[01;32m[KreadWaypoints[m[K(const std::string&, std::vector<Point>&)[m[K’:
+[6.786s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:780:9:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_ERROR[m[K’ was not declared in this scope
+[6.786s]   780 |         [01;31m[KROS_ERROR[m[K("Could not open waypoint file!");
+[6.786s]       |         [01;31m[K^~~~~~~~~[m[K
+[6.801s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:802:21:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_ERROR[m[K’ was not declared in this scope
+[6.802s]   802 |                     [01;31m[KROS_ERROR[m[K("This is a trajectory file, not a path file!");
+[6.802s]       |                     [01;31m[K^~~~~~~~~[m[K
+[6.816s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:809:21:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_ERROR[m[K’ was not declared in this scope
+[6.816s]   809 |                     [01;31m[KROS_ERROR[m[K("Invalid path file structure. The column headers should be in the [X, Y , Angle] order!");
+[6.816s]       |                     [01;31m[K^~~~~~~~~[m[K
+[6.852s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KwriteTrajectoryToCSV[m[K(const std::vector<TrajectoryPoint>&, const std::string&)[m[K’:
+[6.852s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:1027:9:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_ERROR[m[K’ was not declared in this scope
+[6.852s]  1027 |         [01;31m[KROS_ERROR[m[K("Could not open trajectory file!");
+[6.852s]       |         [01;31m[K^~~~~~~~~[m[K
+[8.119s] gmake[2]: *** [CMakeFiles/motion_control_start.dir/build.make:76: CMakeFiles/motion_control_start.dir/src/motion_control.cpp.o] Error 1
+[8.119s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/motion_control_start.dir/all] Error 2
+[8.120s] gmake: *** [Makefile:146: all] Error 2
+[8.122s] Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller' returned '2': AMENT_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller -- -j8 -l8

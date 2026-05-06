@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "base_com__py",
+		"source" : "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com/base_com__py"
+	}
+}

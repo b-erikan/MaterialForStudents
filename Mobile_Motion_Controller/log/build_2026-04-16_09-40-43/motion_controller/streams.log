@@ -1,0 +1,85 @@
+[0.043s] Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller': AMENT_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller -- -j8 -l8
+[0.202s] [ 50%] [32mBuilding CXX object CMakeFiles/motion_control_start.dir/src/motion_control.cpp.o[0m
+[5.179s] In file included from [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:1[m[K:
+[5.179s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:[m[K In constructor ‘[01m[KPID::[01;32m[KPID[m[K(float, float, float, float, float)[m[K’:
+[5.179s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:94:35:[m[K [01;35m[Kwarning: [m[K‘[01m[KPID::prev_output_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.179s]    94 |     float prev_error_, integral_, [01;35m[Kprev_output_[m[K, derivative_;
+[5.179s]       |                                   [01;35m[K^~~~~~~~~~~~[m[K
+[5.179s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:92:11:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kfloat PID::dt_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.179s]    92 |     float [01;35m[Kdt_[m[K;          // dt_ comes before max_output_
+[5.179s]       |           [01;35m[K^~~[m[K
+[5.179s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:212:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.179s]   212 | [01;35m[KPID[m[K::PID(float kp, float ki, float kd, float dt, float max_output)
+[5.179s]       | [01;35m[K^~~[m[K
+[5.193s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K At global scope:
+[5.193s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:262:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid Controller::[01;32m[KlogStates[m[K(const std::vector<float>&, const std::vector<float>&, const std::vector<double, std::allocator<double> >&, const std::vector<double, std::allocator<double> >&)[m[K’
+[5.193s]   262 | void [01;31m[KController[m[K::logStates(const std::vector<float> &cmd_vel,
+[5.193s]       |      [01;31m[K^~~~~~~~~~[m[K
+[5.193s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:177:10:[m[K [01;36m[Knote: [m[Kcandidate is: ‘[01m[Kvoid Controller::[01;32m[KlogStates[m[K(const std::vector<float>&, const std::vector<float>&)[m[K’
+[5.193s]   177 |     void [01;36m[KlogStates[m[K(const std::vector<float>& reference,
+[5.193s]       |          [01;36m[K^~~~~~~~~[m[K
+[5.193s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:103:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass Controller[m[K’ defined here
+[5.193s]   103 | class [01;36m[KController[m[K : public rclcpp::Node
+[5.193s]       |       [01;36m[K^~~~~~~~~~[m[K
+[5.213s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KsaveLogFile[m[K()[m[K’:
+[5.213s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:319:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_history[m[K’ was not declared in this scope; did you mean ‘[01m[Kref_history[m[K’?
+[5.213s]   319 |         for (auto v : [01;31m[Kcmd_history[m[K[idx])    file << "," << v;
+[5.213s]       |                       [01;31m[K^~~~~~~~~~~[m[K
+[5.213s]       |                       [32m[Kref_history[m[K
+[5.224s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:321:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kpred_x_history[m[K’ was not declared in this scope; did you mean ‘[01m[Kref_history[m[K’?
+[5.225s]   321 |         if (idx < [01;31m[Kpred_x_history[m[K.size())
+[5.225s]       |                   [01;31m[K^~~~~~~~~~~~~~[m[K
+[5.225s]       |                   [32m[Kref_history[m[K
+[5.236s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:326:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kpred_u_history[m[K’ was not declared in this scope; did you mean ‘[01m[Kref_history[m[K’?
+[5.236s]   326 |         if (idx < [01;31m[Kpred_u_history[m[K.size())
+[5.236s]       |                   [01;31m[K^~~~~~~~~~~~~~[m[K
+[5.236s]       |                   [32m[Kref_history[m[K
+[5.244s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KvisualizePredictedTrajectory[m[K(const std::vector<double, std::allocator<double> >&)[m[K’:
+[5.244s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:466:57:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kvisualization_msgs::msg::Marker_<std::allocator<void> >::_color_type[m[K’ {aka ‘[01m[Kstd_msgs::msg::ColorRGBA_<std::allocator<void> >[m[K’} and ‘[01m[K<brace-enclosed initializer list>[m[K’)
+[5.245s]   466 |         m.color                = {1.0f, 1.0f, 0.0f, 0.8f[01;31m[K}[m[K;
+[5.245s]       |                                                         [01;31m[K^[m[K
+[5.245s] In file included from [01m[K/opt/ros/jazzy/include/visualization_msgs/visualization_msgs/msg/detail/marker__struct.hpp:31[m[K,
+[5.245s]                  from [01m[K/opt/ros/jazzy/include/visualization_msgs/visualization_msgs/msg/marker.hpp:7[m[K,
+[5.245s]                  from [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:27[m[K:
+[5.245s] [01m[K/opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/color_rgba__struct.hpp:36:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::msg::ColorRGBA_<std::allocator<void> >& std_msgs::msg::ColorRGBA_<std::allocator<void> >::[01;32m[Koperator=[m[K(const std_msgs::msg::ColorRGBA_<std::allocator<void> >&)[m[K’
+[5.246s]    36 | struct [01;36m[KColorRGBA_[m[K
+[5.246s]       |        [01;36m[K^~~~~~~~~~[m[K
+[5.246s] [01m[K/opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/color_rgba__struct.hpp:36:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kconst std_msgs::msg::ColorRGBA_<std::allocator<void> >&[m[K’
+[5.246s] [01m[K/opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/color_rgba__struct.hpp:36:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr std_msgs::msg::ColorRGBA_<std::allocator<void> >& std_msgs::msg::ColorRGBA_<std::allocator<void> >::[01;32m[Koperator=[m[K(std_msgs::msg::ColorRGBA_<std::allocator<void> >&&)[m[K’
+[5.246s] [01m[K/opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/color_rgba__struct.hpp:36:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kstd_msgs::msg::ColorRGBA_<std::allocator<void> >&&[m[K’
+[5.247s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:491:59:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Kgeometry_msgs::msg::Pose_<std::allocator<void> >::_orientation_type[m[K’ {aka ‘[01m[Kgeometry_msgs::msg::Quaternion_<std::allocator<void> >[m[K’} and ‘[01m[K<brace-enclosed initializer list>[m[K’)
+[5.247s]   491 |         m.pose.orientation   = {q.x(), q.y(), q.z(), q.w()[01;31m[K}[m[K;  // NOTE: using initializer for clarity
+[5.247s]       |                                                           [01;31m[K^[m[K
+[5.247s] In file included from [01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/pose__struct.hpp:26[m[K,
+[5.247s]                  from [01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__struct.hpp:24[m[K,
+[5.247s]                  from [01m[K/opt/ros/jazzy/include/nav_msgs/nav_msgs/msg/detail/odometry__struct.hpp:26[m[K,
+[5.247s]                  from [01m[K/opt/ros/jazzy/include/nav_msgs/nav_msgs/msg/odometry.hpp:7[m[K,
+[5.247s]                  from [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:26[m[K:
+[5.248s] [01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__struct.hpp:36:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr geometry_msgs::msg::Quaternion_<std::allocator<void> >& geometry_msgs::msg::Quaternion_<std::allocator<void> >::[01;32m[Koperator=[m[K(const geometry_msgs::msg::Quaternion_<std::allocator<void> >&)[m[K’
+[5.248s]    36 | struct [01;36m[KQuaternion_[m[K
+[5.248s]       |        [01;36m[K^~~~~~~~~~~[m[K
+[5.248s] [01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__struct.hpp:36:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kconst geometry_msgs::msg::Quaternion_<std::allocator<void> >&[m[K’
+[5.248s] [01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__struct.hpp:36:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr geometry_msgs::msg::Quaternion_<std::allocator<void> >& geometry_msgs::msg::Quaternion_<std::allocator<void> >::[01;32m[Koperator=[m[K(geometry_msgs::msg::Quaternion_<std::allocator<void> >&&)[m[K’
+[5.248s] [01m[K/opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__struct.hpp:36:8:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kgeometry_msgs::msg::Quaternion_<std::allocator<void> >&&[m[K’
+[5.303s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KstartControlLoop[m[K()[m[K’:
+[5.303s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:609:18:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::logStates(<brace-enclosed initializer list>, <brace-enclosed initializer list>, std::vector<double, std::allocator<double> >&, std::vector<double, std::allocator<double> >&)[m[K’
+[5.303s]   609 |         [01;31m[KlogStates([m[K
+[5.303s]       |         [01;31m[K~~~~~~~~~^[m[K
+[5.303s]   610 | [01;31m[K            {cmd_vx, cmd_vy, cmd_wz},[m[K
+[5.303s]       |             [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.304s]   611 | [01;31m[K            {px_meas, py_meas, theta_meas, vx_meas, vy_meas, wz_meas},[m[K
+[5.304s]       |             [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.304s]   612 | [01;31m[K            predicted_x,[m[K
+[5.304s]       |             [01;31m[K~~~~~~~~~~~~[m[K
+[5.304s]   613 | [01;31m[K            predicted_u[m[K
+[5.304s]       |             [01;31m[K~~~~~~~~~~~[m[K
+[5.304s]   614 | [01;31m[K        )[m[K;
+[5.304s]       |         [01;31m[K~[m[K         
+[5.305s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:177:10:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid Controller::[01;32m[KlogStates[m[K(const std::vector<float>&, const std::vector<float>&)[m[K’
+[5.305s]   177 |     void [01;36m[KlogStates[m[K(const std::vector<float>& reference,
+[5.305s]       |          [01;36m[K^~~~~~~~~[m[K
+[5.305s] [01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/include/motion_controller/motion_control.h:177:10:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 4 provided
+[8.188s] gmake[2]: *** [CMakeFiles/motion_control_start.dir/build.make:76: CMakeFiles/motion_control_start.dir/src/motion_control.cpp.o] Error 1
+[8.188s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/motion_control_start.dir/all] Error 2
+[8.188s] gmake: *** [Makefile:146: all] Error 2
+[8.191s] Invoked command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller' returned '2': AMENT_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/motion_controller -- -j8 -l8

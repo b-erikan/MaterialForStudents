@@ -1,0 +1,883 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/motion_control_start.dir/src/motion_control.cpp.o[0m
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:7:1:[m[K [01;31m[Kerror: [m[K‘[01m[KMPC[m[K’ does not name a type
+    7 | [01;31m[KMPC[m[K::MPC(int N, float dt, float u_max_x, float u_max_y, float w_max)
+      | [01;31m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:26:1:[m[K [01;31m[Kerror: [m[K‘[01m[KMPC[m[K’ does not name a type
+   26 | [01;31m[KMPC[m[K::~MPC() {}
+      | [01;31m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:28:6:[m[K [01;31m[Kerror: [m[K‘[01m[KMPC[m[K’ has not been declared
+   28 | void [01;31m[KMPC[m[K::setWeights(std::vector<double> weights)
+      |      [01;31m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:28:6:[m[K [01;31m[Kerror: [m[Kvariable or field ‘[01m[KsetWeights[m[K’ declared void
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:28:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ is not a member of ‘[01m[Kstd[m[K’
+   28 | void MPC::setWeights(std::[01;31m[Kvector[m[K<double> weights)
+      |                           [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:2:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::vector[m[K’ is defined in header ‘[01m[K<vector>[m[K’; did you forget to ‘[01m[K#include <vector>[m[K’?
+    1 | #include "motion_controller/motion_control.h"
+  +++ |+[32m[K#include <vector>[m[K
+    2 | 
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:28:34:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kdouble[m[K’
+   28 | void MPC::setWeights(std::vector<[01;31m[Kdouble[m[K> weights)
+      |                                  [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:44:1:[m[K [01;31m[Kerror: [m[K‘[01m[KFunction[m[K’ does not name a type; did you mean ‘[01m[Kunion[m[K’?
+   44 | [01;31m[KFunction[m[K MPC::setSystemModel()
+      | [01;31m[K^~~~~~~~[m[K
+      | [32m[Kunion[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:81:6:[m[K [01;31m[Kerror: [m[K‘[01m[KMPC[m[K’ has not been declared
+   81 | bool [01;31m[KMPC[m[K::optimize(Eigen::VectorXd current_states, Eigen::MatrixXd desired_states)
+      |      [01;31m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:81:20:[m[K [01;31m[Kerror: [m[K‘[01m[KEigen[m[K’ has not been declared
+   81 | bool MPC::optimize([01;31m[KEigen[m[K::VectorXd current_states, Eigen::MatrixXd desired_states)
+      |                    [01;31m[K^~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:81:52:[m[K [01;31m[Kerror: [m[K‘[01m[KEigen[m[K’ has not been declared
+   81 | bool MPC::optimize(Eigen::VectorXd current_states, [01;31m[KEigen[m[K::MatrixXd desired_states)
+      |                                                    [01;31m[K^~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:81:82:[m[K [01;31m[Kerror: [m[Kexpression list treated as compound expression in initializer [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   81 | bool MPC::optimize(Eigen::VectorXd current_states, Eigen::MatrixXd desired_states[01;31m[K)[m[K
+      |                                                                                  [01;31m[K^[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:174:6:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ in namespace ‘[01m[Kstd[m[K’ does not name a template type
+  174 | std::[01;31m[Kvector[m[K<double> MPC::getPredictU()
+      |      [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:174:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::vector[m[K’ is defined in header ‘[01m[K<vector>[m[K’; did you forget to ‘[01m[K#include <vector>[m[K’?
+  174 | [01;36m[Kstd[m[K::vector<double> MPC::getPredictU()
+      | [01;36m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:187:6:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ in namespace ‘[01m[Kstd[m[K’ does not name a template type
+  187 | std::[01;31m[Kvector[m[K<double> MPC::getPredictX()
+      |      [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:187:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::vector[m[K’ is defined in header ‘[01m[K<vector>[m[K’; did you forget to ‘[01m[K#include <vector>[m[K’?
+  187 | [01;36m[Kstd[m[K::vector<double> MPC::getPredictX()
+      | [01;36m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:203:5:[m[K [01;31m[Kerror: [m[K‘[01m[KMPC[m[K’ has not been declared
+  203 | int [01;31m[KMPC[m[K::getHorizon()
+      |     [01;31m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In function ‘[01m[Kint[01;32m[K getHorizon[m[K()[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:205:12:[m[K [01;31m[Kerror: [m[K‘[01m[KN_[m[K’ was not declared in this scope
+  205 |     return [01;31m[KN_[m[K;
+      |            [01;31m[K^~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K At global scope:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:212:1:[m[K [01;31m[Kerror: [m[K‘[01m[KPID[m[K’ does not name a type
+  212 | [01;31m[KPID[m[K::PID(float kp, float ki, float kd, float dt, float max_output)
+      | [01;31m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:217:7:[m[K [01;31m[Kerror: [m[K‘[01m[KPID[m[K’ has not been declared
+  217 | float [01;31m[KPID[m[K::update(float error)
+      |       [01;31m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In function ‘[01m[Kfloat[01;32m[K update[m[K(float)[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:219:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kintegral_[m[K’ was not declared in this scope
+  219 |     [01;31m[Kintegral_[m[K    += error * dt_;
+      |     [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:219:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kdt_[m[K’ was not declared in this scope
+  219 |     integral_    += error * [01;31m[Kdt_[m[K;
+      |                             [01;31m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:220:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kderivative_[m[K’ was not declared in this scope
+  220 |     [01;31m[Kderivative_[m[K   = (error - prev_error_) / dt_;
+      |     [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:220:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kprev_error_[m[K’ was not declared in this scope
+  220 |     derivative_   = (error - [01;31m[Kprev_error_[m[K) / dt_;
+      |                              [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:221:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kkp_[m[K’ was not declared in this scope
+  221 |     float output  = [01;31m[Kkp_[m[K * error + ki_ * integral_ + kd_ * derivative_;
+      |                     [01;31m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:221:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kki_[m[K’ was not declared in this scope
+  221 |     float output  = kp_ * error + [01;31m[Kki_[m[K * integral_ + kd_ * derivative_;
+      |                                   [01;31m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:221:53:[m[K [01;31m[Kerror: [m[K‘[01m[Kkd_[m[K’ was not declared in this scope
+  221 |     float output  = kp_ * error + ki_ * integral_ + [01;31m[Kkd_[m[K * derivative_;
+      |                                                     [01;31m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:223:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kprev_output_[m[K’ was not declared in this scope
+  223 |     [01;31m[Kprev_output_[m[K  = output;
+      |     [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:224:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kclamp[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  224 |     return std::[01;31m[Kclamp[m[K(output, -max_output_, max_output_);
+      |                 [01;31m[K^~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:224:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kmax_output_[m[K’ was not declared in this scope
+  224 |     return std::clamp(output, -[01;31m[Kmax_output_[m[K, max_output_);
+      |                                [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K At global scope:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:231:1:[m[K [01;31m[Kerror: [m[K‘[01m[KController[m[K’ does not name a type
+  231 | [01;31m[KController[m[K::Controller()
+      | [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:262:6:[m[K [01;31m[Kerror: [m[K‘[01m[KController[m[K’ has not been declared
+  262 | void [01;31m[KController[m[K::logStates(const std::vector<float> &cmd_vel,
+      |      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:262:39:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ in namespace ‘[01m[Kstd[m[K’ does not name a template type
+  262 | void Controller::logStates(const std::[01;31m[Kvector[m[K<float> &cmd_vel,
+      |                                       [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:262:34:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::vector[m[K’ is defined in header ‘[01m[K<vector>[m[K’; did you forget to ‘[01m[K#include <vector>[m[K’?
+  262 | void Controller::logStates(const [01;36m[Kstd[m[K::vector<float> &cmd_vel,
+      |                                  [01;36m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:262:45:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’ before ‘[01m[K<[m[K’ token
+  262 | void Controller::logStates(const std::vector[01;31m[K<[m[Kfloat> &cmd_vel,
+      |                                             [01;31m[K^[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K logStates[m[K(int)[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:267:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_vel[m[K’ was not declared in this scope
+  267 |     if ([01;31m[Kcmd_vel[m[K.size() != 3 || meas_states.size() != 6)
+      |         [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:267:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kmeas_states[m[K’ was not declared in this scope
+  267 |     if (cmd_vel.size() != 3 || [01;31m[Kmeas_states[m[K.size() != 6)
+      |                                [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:269:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  269 |         RCLCPP_WARN([01;31m[Kthis[m[K->get_logger(),
+      |                     [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:269:9:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCPP_WARN[m[K’ was not declared in this scope
+  269 |         [01;31m[KRCLCPP_WARN[m[K(this->get_logger(),
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:274:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_history[m[K’ was not declared in this scope
+  274 |     [01;31m[Kcmd_history[m[K.push_back(cmd_vel);
+      |     [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:274:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_vel[m[K’ was not declared in this scope
+  274 |     cmd_history.push_back([01;31m[Kcmd_vel[m[K);
+      |                           [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:275:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kstate_history[m[K’ was not declared in this scope
+  275 |     [01;31m[Kstate_history[m[K.push_back(meas_states);
+      |     [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:275:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kmeas_states[m[K’ was not declared in this scope
+  275 |     state_history.push_back([01;31m[Kmeas_states[m[K);
+      |                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:276:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kpred_x_history[m[K’ was not declared in this scope
+  276 |     [01;31m[Kpred_x_history[m[K.push_back(predicted_x);
+      |     [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:276:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kpredicted_x[m[K’ was not declared in this scope
+  276 |     pred_x_history.push_back([01;31m[Kpredicted_x[m[K);
+      |                              [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:277:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kpred_u_history[m[K’ was not declared in this scope
+  277 |     [01;31m[Kpred_u_history[m[K.push_back(predicted_u);
+      |     [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:277:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kpredicted_u[m[K’ was not declared in this scope
+  277 |     pred_u_history.push_back([01;31m[Kpredicted_u[m[K);
+      |                              [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K At global scope:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:280:6:[m[K [01;31m[Kerror: [m[K‘[01m[KController[m[K’ has not been declared
+  280 | void [01;31m[KController[m[K::saveLogFile()
+      |      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K saveLogFile[m[K()[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:282:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kstate_history[m[K’ was not declared in this scope
+  282 |     if ([01;31m[Kstate_history[m[K.empty())
+      |         [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:284:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  284 |         RCLCPP_WARN([01;31m[Kthis[m[K->get_logger(), "No data to save to log file");
+      |                     [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:284:9:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCPP_WARN[m[K’ was not declared in this scope
+  284 |         [01;31m[KRCLCPP_WARN[m[K(this->get_logger(), "No data to save to log file");
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:288:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kofstream[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  288 |     std::[01;31m[Kofstream[m[K file(log_filename);
+      |          [01;31m[K^~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:2:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::ofstream[m[K’ is defined in header ‘[01m[K<fstream>[m[K’; did you forget to ‘[01m[K#include <fstream>[m[K’?
+    1 | #include "motion_controller/motion_control.h"
+  +++ |+[32m[K#include <fstream>[m[K
+    2 | 
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:289:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kfile[m[K’ was not declared in this scope
+  289 |     if (![01;31m[Kfile[m[K.is_open())
+      |          [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:291:22:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ has not been declared
+  291 |         RCLCPP_ERROR([01;31m[Krclcpp[m[K::get_logger("MPC"),
+      |                      [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:292:53:[m[K [01;31m[Kerror: [m[K‘[01m[Klog_filename[m[K’ was not declared in this scope
+  292 |                      "Could not open log file: %s", [01;31m[Klog_filename[m[K.c_str());
+      |                                                     [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:291:9:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCPP_ERROR[m[K’ was not declared in this scope
+  291 |         [01;31m[KRCLCPP_ERROR[m[K(rclcpp::get_logger("MPC"),
+      |         [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:297:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kfile[m[K’ was not declared in this scope
+  297 |     [01;31m[Kfile[m[K << "idx,"
+      |     [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:302:13:[m[K [01;31m[Kerror: [m[K‘[01m[Ktrajectory_planner[m[K’ was not declared in this scope
+  302 |     int N = [01;31m[Ktrajectory_planner[m[K->getHorizon();
+      |             [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:314:10:[m[K [01;31m[Kerror: [m[K‘[01m[Ksize_t[m[K’ was not declared in this scope
+  314 |     for ([01;31m[Ksize_t[m[K idx = 0; idx < state_history.size(); ++idx)
+      |          [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:2:1:[m[K [01;36m[Knote: [m[K‘[01m[Ksize_t[m[K’ is defined in header ‘[01m[K<cstddef>[m[K’; did you forget to ‘[01m[K#include <cstddef>[m[K’?
+    1 | #include "motion_controller/motion_control.h"
+  +++ |+[32m[K#include <cstddef>[m[K
+    2 | 
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:314:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kidx[m[K’ was not declared in this scope
+  314 |     for (size_t idx = 0; [01;31m[Kidx[m[K < state_history.size(); ++idx)
+      |                          [01;31m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:314:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kstate_history[m[K’ was not declared in this scope
+  314 |     for (size_t idx = 0; idx < [01;31m[Kstate_history[m[K.size(); ++idx)
+      |                                [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:319:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_history[m[K’ was not declared in this scope
+  319 |         for (auto v : [01;31m[Kcmd_history[m[K[idx])    file << "," << v;
+      |                       [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:321:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kpred_x_history[m[K’ was not declared in this scope
+  321 |         if (idx < [01;31m[Kpred_x_history[m[K.size())
+      |                   [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:326:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kpred_u_history[m[K’ was not declared in this scope
+  326 |         if (idx < [01;31m[Kpred_u_history[m[K.size())
+      |                   [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:335:17:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  335 |     RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(), "Log saved to %s (%zu entries)",
+      |                 [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:336:17:[m[K [01;31m[Kerror: [m[K‘[01m[Klog_filename[m[K’ was not declared in this scope
+  336 |                 [01;31m[Klog_filename[m[K.c_str(), state_history.size());
+      |                 [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:336:39:[m[K [01;31m[Kerror: [m[K‘[01m[Kstate_history[m[K’ was not declared in this scope
+  336 |                 log_filename.c_str(), [01;31m[Kstate_history[m[K.size());
+      |                                       [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:335:5:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCPP_INFO[m[K’ was not declared in this scope
+  335 |     [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "Log saved to %s (%zu entries)",
+      |     [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K At global scope:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:341:6:[m[K [01;31m[Kerror: [m[K‘[01m[KController[m[K’ has not been declared
+  341 | void [01;31m[KController[m[K::stateEstimatorCallback(
+      |      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:342:11:[m[K [01;31m[Kerror: [m[K‘[01m[Knav_msgs[m[K’ does not name a type
+  342 |     const [01;31m[Knav_msgs[m[K::msg::Odometry::SharedPtr msg)
+      |           [01;31m[K^~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:342:24:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K::[m[K’ token
+  342 |     const nav_msgs::msg[01;31m[K::[m[KOdometry::SharedPtr msg)
+      |                        [01;31m[K^~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:342:24:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K::[m[K’ token
+  342 |     const nav_msgs::msg[01;31m[K:[m[K[32m[K:[m[KOdometry::SharedPtr msg)
+      |                        [01;31m[K^[m[K[32m[K~[m[K
+      |                        [32m[K)[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:341:40:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  341 | void Controller::stateEstimatorCallback[01;36m[K([m[K
+      |                                        [01;36m[K^[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:342:24:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[K::[m[K’ token
+  342 |     const nav_msgs::msg[01;31m[K::[m[KOdometry::SharedPtr msg)
+      |                        [01;31m[K^~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:356:6:[m[K [01;31m[Kerror: [m[K‘[01m[KController[m[K’ has not been declared
+  356 | void [01;31m[KController[m[K::update_wheel_speeds(float vx, float vy, float wz)
+      |      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K update_wheel_speeds[m[K(float, float, float)[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:358:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kbase_com[m[K’ has not been declared
+  358 |     [01;31m[Kbase_com[m[K::msg::BaseWheelVel wheel_speed_command;
+      |     [01;31m[K^~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:366:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kfabs[m[K’ was not declared in this scope
+  366 |     float max_curr = fmax(fmax([01;31m[Kfabs[m[K(w1), fabs(w2)), fmax(fabs(w3), fabs(w4)));
+      |                                [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:366:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kfmax[m[K’ was not declared in this scope
+  366 |     float max_curr = fmax([01;31m[Kfmax[m[K(fabs(w1), fabs(w2)), fmax(fabs(w3), fabs(w4)));
+      |                           [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:366:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kfmax[m[K’ was not declared in this scope
+  366 |     float max_curr = [01;31m[Kfmax[m[K(fmax(fabs(w1), fabs(w2)), fmax(fabs(w3), fabs(w4)));
+      |                      [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:367:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kmax_wheel_speed[m[K’ was not declared in this scope; did you mean ‘[01m[Kupdate_wheel_speeds[m[K’?
+  367 |     if (max_curr > [01;31m[Kmax_wheel_speed[m[K)
+      |                    [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                    [32m[Kupdate_wheel_speeds[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:369:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  369 |         RCLCPP_WARN([01;31m[Kthis[m[K->get_logger(),
+      |                     [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:369:9:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCPP_WARN[m[K’ was not declared in this scope
+  369 |         [01;31m[KRCLCPP_WARN[m[K(this->get_logger(),
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:375:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheel_speed_command[m[K’ was not declared in this scope
+  375 |     [01;31m[Kwheel_speed_command[m[K.w1 = w1;
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:379:5:[m[K [01;31m[Kerror: [m[K‘[01m[KVelCmdPub[m[K’ was not declared in this scope
+  379 |     [01;31m[KVelCmdPub[m[K->publish(wheel_speed_command);
+      |     [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K At global scope:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:384:1:[m[K [01;31m[Kerror: [m[K‘[01m[Ksize_t[m[K’ does not name a type
+  384 | [01;31m[Ksize_t[m[K Controller::selectNearestPoint(Eigen::MatrixXd &desired_states)
+      | [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:384:1:[m[K [01;36m[Knote: [m[K‘[01m[Ksize_t[m[K’ is defined in header ‘[01m[K<cstddef>[m[K’; did you forget to ‘[01m[K#include <cstddef>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:448:6:[m[K [01;31m[Kerror: [m[K‘[01m[KController[m[K’ has not been declared
+  448 | void [01;31m[KController[m[K::visualizePredictedTrajectory(const std::vector<double> &predicted_x)
+      |      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:448:58:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ in namespace ‘[01m[Kstd[m[K’ does not name a template type
+  448 | void Controller::visualizePredictedTrajectory(const std::[01;31m[Kvector[m[K<double> &predicted_x)
+      |                                                          [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:448:53:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::vector[m[K’ is defined in header ‘[01m[K<vector>[m[K’; did you forget to ‘[01m[K#include <vector>[m[K’?
+  448 | void Controller::visualizePredictedTrajectory(const [01;36m[Kstd[m[K::vector<double> &predicted_x)
+      |                                                     [01;36m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:448:64:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’ before ‘[01m[K<[m[K’ token
+  448 | void Controller::visualizePredictedTrajectory(const std::vector[01;31m[K<[m[Kdouble> &predicted_x)
+      |                                                                [01;31m[K^[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K visualizePredictedTrajectory[m[K(int)[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:450:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kpredicted_x[m[K’ was not declared in this scope
+  450 |     if ([01;31m[Kpredicted_x[m[K.size() < 3)
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:453:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kvisualization_msgs[m[K’ has not been declared
+  453 |     [01;31m[Kvisualization_msgs[m[K::msg::MarkerArray marker_array;
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:457:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kvisualization_msgs[m[K’ has not been declared
+  457 |         [01;31m[Kvisualization_msgs[m[K::msg::Marker m;
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:458:9:[m[K [01;31m[Kerror: [m[K‘[01m[Km[m[K’ was not declared in this scope
+  458 |         [01;31m[Km[m[K.header.frame_id      = "map";
+      |         [01;31m[K^[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:459:34:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  459 |         m.header.stamp         = [01;31m[Kthis[m[K->now();
+      |                                  [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:462:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kvisualization_msgs[m[K’ has not been declared
+  462 |         m.type                 = [01;31m[Kvisualization_msgs[m[K::msg::Marker::LINE_STRIP;
+      |                                  [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:463:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kvisualization_msgs[m[K’ has not been declared
+  463 |         m.action               = [01;31m[Kvisualization_msgs[m[K::msg::Marker::ADD;
+      |                                  [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:467:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kwaypoints[m[K’ was not declared in this scope
+  467 |         for (const auto &pt : [01;31m[Kwaypoints[m[K)
+      |                               [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:469:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kgeometry_msgs[m[K’ has not been declared
+  469 |             [01;31m[Kgeometry_msgs[m[K::msg::Point p;
+      |             [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:470:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kp[m[K’ was not declared in this scope
+  470 |             [01;31m[Kp[m[K.x = pt.x;  p.y = pt.y;  p.z = 0.05;
+      |             [01;31m[K^[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:473:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kmarker_array[m[K’ was not declared in this scope
+  473 |         [01;31m[Kmarker_array[m[K.markers.push_back(m);
+      |         [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:477:10:[m[K [01;31m[Kerror: [m[K‘[01m[Ksize_t[m[K’ was not declared in this scope
+  477 |     for ([01;31m[Ksize_t[m[K i = 0; i + 5 < predicted_x.size(); i += 18)
+      |          [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:477:10:[m[K [01;36m[Knote: [m[K‘[01m[Ksize_t[m[K’ is defined in header ‘[01m[K<cstddef>[m[K’; did you forget to ‘[01m[K#include <cstddef>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:477:24:[m[K [01;31m[Kerror: [m[K‘[01m[Ki[m[K’ was not declared in this scope
+  477 |     for (size_t i = 0; [01;31m[Ki[m[K + 5 < predicted_x.size(); i += 18)
+      |                        [01;31m[K^[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:477:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kpredicted_x[m[K’ was not declared in this scope
+  477 |     for (size_t i = 0; i + 5 < [01;31m[Kpredicted_x[m[K.size(); i += 18)
+      |                                [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:479:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kvisualization_msgs[m[K’ has not been declared
+  479 |         [01;31m[Kvisualization_msgs[m[K::msg::Marker m;
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:480:9:[m[K [01;31m[Kerror: [m[K‘[01m[Km[m[K’ was not declared in this scope
+  480 |         [01;31m[Km[m[K.header.frame_id    = "map";
+      |         [01;31m[K^[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:481:32:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  481 |         m.header.stamp       = [01;31m[Kthis[m[K->now();
+      |                                [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:484:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kvisualization_msgs[m[K’ has not been declared
+  484 |         m.type               = [01;31m[Kvisualization_msgs[m[K::msg::Marker::ARROW;
+      |                                [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:485:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kvisualization_msgs[m[K’ has not been declared
+  485 |         m.action             = [01;31m[Kvisualization_msgs[m[K::msg::Marker::ADD;
+      |                                [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:489:9:[m[K [01;31m[Kerror: [m[K‘[01m[Ktf2[m[K’ has not been declared
+  489 |         [01;31m[Ktf2[m[K::Quaternion q;
+      |         [01;31m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:490:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kq[m[K’ was not declared in this scope
+  490 |         [01;31m[Kq[m[K.setRPY(0, 0, predicted_x[i + 2]);
+      |         [01;31m[K^[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:498:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kmarker_array[m[K’ was not declared in this scope
+  498 |         [01;31m[Kmarker_array[m[K.markers.push_back(m);
+      |         [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:501:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kprediction_viz_pub[m[K’ was not declared in this scope
+  501 |     [01;31m[Kprediction_viz_pub[m[K->publish(marker_array);
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:501:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kmarker_array[m[K’ was not declared in this scope
+  501 |     prediction_viz_pub->publish([01;31m[Kmarker_array[m[K);
+      |                                 [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K At global scope:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:506:6:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ in namespace ‘[01m[Kstd[m[K’ does not name a template type
+  506 | std::[01;31m[Kvector[m[K<Eigen::Vector3d> Controller::interpolateVelocities(
+      |      [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:506:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::vector[m[K’ is defined in header ‘[01m[K<vector>[m[K’; did you forget to ‘[01m[K#include <vector>[m[K’?
+  506 | [01;36m[Kstd[m[K::vector<Eigen::Vector3d> Controller::interpolateVelocities(
+      | [01;36m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:545:6:[m[K [01;31m[Kerror: [m[K‘[01m[KController[m[K’ has not been declared
+  545 | void [01;31m[KController[m[K::startControlLoop()
+      |      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K startControlLoop[m[K()[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:547:5:[m[K [01;31m[Kerror: [m[K‘[01m[KPID[m[K’ was not declared in this scope
+  547 |     [01;31m[KPID[m[K PID_Vx(0.5, 0, 0.4, PID_dt, u_max_x);
+      |     [01;31m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:548:8:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[KPID_Vy[m[K’
+  548 |     PID[01;31m[K [m[K[32m[KPID_Vy[m[K(0.5, 0, 0.4, PID_dt, u_max_y);
+      |        [01;31m[K^[m[K[32m[K~~~~~~[m[K
+      |        [32m[K;[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:549:8:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[KPID_w[m[K’
+  549 |     PID[01;31m[K [m[K[32m[KPID_w[m[K (0.4, 0, 0.2, PID_dt, w_max);
+      |        [01;31m[K^[m[K[32m[K~~~~~[m[K
+      |        [32m[K;[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:551:5:[m[K [01;31m[Kerror: [m[K‘[01m[KEigen[m[K’ has not been declared
+  551 |     [01;31m[KEigen[m[K::MatrixXd desired_states(6, trajectory_planner->getHorizon() + 1);
+      |     [01;31m[K^~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:552:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  552 |     std::[01;31m[Kvector[m[K<double> predicted_u;
+      |          [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:552:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::vector[m[K’ is defined in header ‘[01m[K<vector>[m[K’; did you forget to ‘[01m[K#include <vector>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:552:17:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kdouble[m[K’
+  552 |     std::vector<[01;31m[Kdouble[m[K> predicted_u;
+      |                 [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:553:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  553 |     std::[01;31m[Kvector[m[K<double> predicted_x;
+      |          [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:553:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::vector[m[K’ is defined in header ‘[01m[K<vector>[m[K’; did you forget to ‘[01m[K#include <vector>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:553:17:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kdouble[m[K’
+  553 |     std::vector<[01;31m[Kdouble[m[K> predicted_x;
+      |                 [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:557:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kround[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  557 |         std::[01;31m[Kround[m[K(MPC_ControlHorizon * MPC_dt / PID_dt));
+      |              [01;31m[K^~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:557:20:[m[K [01;31m[Kerror: [m[K‘[01m[KMPC_ControlHorizon[m[K’ was not declared in this scope
+  557 |         std::round([01;31m[KMPC_ControlHorizon[m[K * MPC_dt / PID_dt));
+      |                    [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:557:41:[m[K [01;31m[Kerror: [m[K‘[01m[KMPC_dt[m[K’ was not declared in this scope
+  557 |         std::round(MPC_ControlHorizon * [01;31m[KMPC_dt[m[K / PID_dt));
+      |                                         [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:557:50:[m[K [01;31m[Kerror: [m[K‘[01m[KPID_dt[m[K’ was not declared in this scope
+  557 |         std::round(MPC_ControlHorizon * MPC_dt / [01;31m[KPID_dt[m[K));
+      |                                                  [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:559:5:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ has not been declared
+  559 |     [01;31m[Krclcpp[m[K::Rate rate(1.0 / PID_dt);
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:560:5:[m[K [01;31m[Kerror: [m[K‘[01m[Ksize_t[m[K’ was not declared in this scope
+  560 |     [01;31m[Ksize_t[m[K loop_ctr = 0;
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:560:5:[m[K [01;36m[Knote: [m[K‘[01m[Ksize_t[m[K’ is defined in header ‘[01m[K<cstddef>[m[K’; did you forget to ‘[01m[K#include <cstddef>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:562:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kcout[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  562 |     std::[01;31m[Kcout[m[K << "\n" << GREEN_TEXT << "Motion control has started!" << RESET_COLOR << "\n";
+      |          [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:2:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::cout[m[K’ is defined in header ‘[01m[K<iostream>[m[K’; did you forget to ‘[01m[K#include <iostream>[m[K’?
+    1 | #include "motion_controller/motion_control.h"
+  +++ |+[32m[K#include <iostream>[m[K
+    2 | 
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:562:26:[m[K [01;31m[Kerror: [m[K‘[01m[KGREEN_TEXT[m[K’ was not declared in this scope
+  562 |     std::cout << "\n" << [01;31m[KGREEN_TEXT[m[K << "Motion control has started!" << RESET_COLOR << "\n";
+      |                          [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:562:73:[m[K [01;31m[Kerror: [m[K‘[01m[KRESET_COLOR[m[K’ was not declared in this scope
+  562 |     std::cout << "\n" << GREEN_TEXT << "Motion control has started!" << [01;31m[KRESET_COLOR[m[K << "\n";
+      |                                                                         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:564:12:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ has not been declared
+  564 |     while ([01;31m[Krclcpp[m[K::ok())
+      |            [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:567:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kloop_ctr[m[K’ was not declared in this scope
+  567 |         if ([01;31m[Kloop_ctr[m[K % mpc_period == 0)
+      |             [01;31m[K^~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:569:13:[m[K [01;31m[Kerror: [m[K‘[01m[KEigen[m[K’ has not been declared
+  569 |             [01;31m[KEigen[m[K::VectorXd current_state(6);
+      |             [01;31m[K^~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:570:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_state[m[K’ was not declared in this scope
+  570 |             [01;31m[Kcurrent_state[m[K << px_meas, py_meas, theta_meas,
+      |             [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:570:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kpx_meas[m[K’ was not declared in this scope
+  570 |             current_state << [01;31m[Kpx_meas[m[K, py_meas, theta_meas,
+      |                              [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:570:39:[m[K [01;31m[Kerror: [m[K‘[01m[Kpy_meas[m[K’ was not declared in this scope
+  570 |             current_state << px_meas, [01;31m[Kpy_meas[m[K, theta_meas,
+      |                                       [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:570:48:[m[K [01;31m[Kerror: [m[K‘[01m[Ktheta_meas[m[K’ was not declared in this scope
+  570 |             current_state << px_meas, py_meas, [01;31m[Ktheta_meas[m[K,
+      |                                                [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:571:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kvx_meas[m[K’ was not declared in this scope
+  571 |                              [01;31m[Kvx_meas[m[K, vy_meas, wz_meas;
+      |                              [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:571:39:[m[K [01;31m[Kerror: [m[K‘[01m[Kvy_meas[m[K’ was not declared in this scope
+  571 |                              vx_meas, [01;31m[Kvy_meas[m[K, wz_meas;
+      |                                       [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:571:48:[m[K [01;31m[Kerror: [m[K‘[01m[Kwz_meas[m[K’ was not declared in this scope
+  571 |                              vx_meas, vy_meas, [01;31m[Kwz_meas[m[K;
+      |                                                [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:573:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kdesired_states[m[K’ was not declared in this scope
+  573 |             selectNearestPoint([01;31m[Kdesired_states[m[K);
+      |                                [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:573:13:[m[K [01;31m[Kerror: [m[K‘[01m[KselectNearestPoint[m[K’ was not declared in this scope
+  573 |             [01;31m[KselectNearestPoint[m[K(desired_states);
+      |             [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:575:17:[m[K [01;31m[Kerror: [m[K‘[01m[Ktrajectory_planner[m[K’ was not declared in this scope
+  575 |             if ([01;31m[Ktrajectory_planner[m[K->optimize(current_state, desired_states))
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:577:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kpredicted_u[m[K’ was not declared in this scope
+  577 |                 [01;31m[Kpredicted_u[m[K = trajectory_planner->getPredictU();
+      |                 [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:578:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kpredicted_x[m[K’ was not declared in this scope
+  578 |                 [01;31m[Kpredicted_x[m[K = trajectory_planner->getPredictX();
+      |                 [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:579:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kinterpolated_velocities[m[K’ was not declared in this scope
+  579 |                 [01;31m[Kinterpolated_velocities[m[K = interpolateVelocities(predicted_u);
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:579:43:[m[K [01;31m[Kerror: [m[K‘[01m[KinterpolateVelocities[m[K’ was not declared in this scope
+  579 |                 interpolated_velocities = [01;31m[KinterpolateVelocities[m[K(predicted_u);
+      |                                           [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:584:30:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ has not been declared
+  584 |                 RCLCPP_ERROR([01;31m[Krclcpp[m[K::get_logger("Motion_Controller"),
+      |                              [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:584:17:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCPP_ERROR[m[K’ was not declared in this scope
+  584 |                 [01;31m[KRCLCPP_ERROR[m[K(rclcpp::get_logger("Motion_Controller"),
+      |                 [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:591:15:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kpid_idx[m[K’
+  591 |         size_t[01;31m[K [m[K[32m[Kpid_idx[m[K = loop_ctr % mpc_period;   // index within the current MPC window
+      |               [01;31m[K^[m[K[32m[K~~~~~~~[m[K
+      |               [32m[K;[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:594:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kinterpolated_velocities[m[K’ was not declared in this scope
+  594 |         if (![01;31m[Kinterpolated_velocities[m[K.empty() && pid_idx < interpolated_velocities.size())
+      |              [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:594:49:[m[K [01;31m[Kerror: [m[K‘[01m[Kpid_idx[m[K’ was not declared in this scope
+  594 |         if (!interpolated_velocities.empty() && [01;31m[Kpid_idx[m[K < interpolated_velocities.size())
+      |                                                 [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:596:23:[m[K [01;31m[Kerror: [m[K‘[01m[KPID_Vx[m[K’ was not declared in this scope
+  596 |             cmd_vx  = [01;31m[KPID_Vx[m[K.update(static_cast<float>(interpolated_velocities[pid_idx][0]) - vx_meas);
+      |                       [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:596:95:[m[K [01;31m[Kerror: [m[K‘[01m[Kvx_meas[m[K’ was not declared in this scope
+  596 |             cmd_vx  = PID_Vx.update(static_cast<float>(interpolated_velocities[pid_idx][0]) - [01;31m[Kvx_meas[m[K);
+      |                                                                                               [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:597:23:[m[K [01;31m[Kerror: [m[K‘[01m[KPID_Vy[m[K’ was not declared in this scope
+  597 |             cmd_vy  = [01;31m[KPID_Vy[m[K.update(static_cast<float>(interpolated_velocities[pid_idx][1]) - vy_meas);
+      |                       [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:597:95:[m[K [01;31m[Kerror: [m[K‘[01m[Kvy_meas[m[K’ was not declared in this scope
+  597 |             cmd_vy  = PID_Vy.update(static_cast<float>(interpolated_velocities[pid_idx][1]) - [01;31m[Kvy_meas[m[K);
+      |                                                                                               [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:598:23:[m[K [01;31m[Kerror: [m[K‘[01m[KPID_w[m[K’ was not declared in this scope
+  598 |             cmd_wz  = [01;31m[KPID_w[m[K .update(static_cast<float>(interpolated_velocities[pid_idx][2]) - wz_meas);
+      |                       [01;31m[K^~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:598:95:[m[K [01;31m[Kerror: [m[K‘[01m[Kwz_meas[m[K’ was not declared in this scope
+  598 |             cmd_wz  = PID_w .update(static_cast<float>(interpolated_velocities[pid_idx][2]) - [01;31m[Kwz_meas[m[K);
+      |                                                                                               [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:602:34:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  602 |             RCLCPP_WARN_THROTTLE([01;31m[Kthis[m[K->get_logger(), *this->get_clock(), 1000,
+      |                                  [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:602:55:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  602 |             RCLCPP_WARN_THROTTLE(this->get_logger(), *[01;31m[Kthis[m[K->get_clock(), 1000,
+      |                                                       [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:602:13:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCPP_WARN_THROTTLE[m[K’ was not declared in this scope
+  602 |             [01;31m[KRCLCPP_WARN_THROTTLE[m[K(this->get_logger(), *this->get_clock(), 1000,
+      |             [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:611:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kpx_meas[m[K’ was not declared in this scope
+  611 |             {[01;31m[Kpx_meas[m[K, py_meas, theta_meas, vx_meas, vy_meas, wz_meas},
+      |              [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:611:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kpy_meas[m[K’ was not declared in this scope
+  611 |             {px_meas, [01;31m[Kpy_meas[m[K, theta_meas, vx_meas, vy_meas, wz_meas},
+      |                       [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:611:32:[m[K [01;31m[Kerror: [m[K‘[01m[Ktheta_meas[m[K’ was not declared in this scope
+  611 |             {px_meas, py_meas, [01;31m[Ktheta_meas[m[K, vx_meas, vy_meas, wz_meas},
+      |                                [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:611:44:[m[K [01;31m[Kerror: [m[K‘[01m[Kvx_meas[m[K’ was not declared in this scope
+  611 |             {px_meas, py_meas, theta_meas, [01;31m[Kvx_meas[m[K, vy_meas, wz_meas},
+      |                                            [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:611:53:[m[K [01;31m[Kerror: [m[K‘[01m[Kvy_meas[m[K’ was not declared in this scope
+  611 |             {px_meas, py_meas, theta_meas, vx_meas, [01;31m[Kvy_meas[m[K, wz_meas},
+      |                                                     [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:611:62:[m[K [01;31m[Kerror: [m[K‘[01m[Kwz_meas[m[K’ was not declared in this scope
+  611 |             {px_meas, py_meas, theta_meas, vx_meas, vy_meas, [01;31m[Kwz_meas[m[K},
+      |                                                              [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:612:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kpredicted_x[m[K’ was not declared in this scope
+  612 |             [01;31m[Kpredicted_x[m[K,
+      |             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:613:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kpredicted_u[m[K’ was not declared in this scope
+  613 |             [01;31m[Kpredicted_u[m[K
+      |             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:616:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kloop_ctr[m[K’ was not declared in this scope
+  616 |         ++[01;31m[Kloop_ctr[m[K;
+      |           [01;31m[K^~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:617:9:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ has not been declared
+  617 |         [01;31m[Krclcpp[m[K::spin_some(this->get_node_base_interface());
+      |         [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:617:27:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+  617 |         rclcpp::spin_some([01;31m[Kthis[m[K->get_node_base_interface());
+      |                           [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:618:9:[m[K [01;31m[Kerror: [m[K‘[01m[Krate[m[K’ was not declared in this scope
+  618 |         [01;31m[Krate[m[K.sleep();
+      |         [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K At global scope:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:626:6:[m[K [01;31m[Kerror: [m[K‘[01m[KController[m[K’ has not been declared
+  626 | bool [01;31m[KController[m[K::readWaypoints(const std::string &filePath,
+      |      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:626:43:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kstd[m[K’ does not name a type
+  626 | bool Controller::readWaypoints(const std::[01;31m[Kstring[m[K &filePath,
+      |                                           [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:2:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::string[m[K’ is defined in header ‘[01m[K<string>[m[K’; did you forget to ‘[01m[K#include <string>[m[K’?
+    1 | #include "motion_controller/motion_control.h"
+  +++ |+[32m[K#include <string>[m[K
+    2 | 
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:627:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd::vector[m[K’ has not been declared
+  627 |                                [01;31m[Kstd[m[K::vector<Point> &waypoints)
+      |                                [01;31m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:627:43:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’ before ‘[01m[K<[m[K’ token
+  627 |                                std::vector[01;31m[K<[m[KPoint> &waypoints)
+      |                                           [01;31m[K^[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In function ‘[01m[Kbool[01;32m[K readWaypoints[m[K(const int&, int)[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:629:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kwaypoints[m[K’ was not declared in this scope; did you mean ‘[01m[KreadWaypoints[m[K’?
+  629 |     [01;31m[Kwaypoints[m[K.clear();
+      |     [01;31m[K^~~~~~~~~[m[K
+      |     [32m[KreadWaypoints[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:630:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kifstream[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  630 |     std::[01;31m[Kifstream[m[K file(filePath);
+      |          [01;31m[K^~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:630:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::ifstream[m[K’ is defined in header ‘[01m[K<fstream>[m[K’; did you forget to ‘[01m[K#include <fstream>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:631:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kfile[m[K’ was not declared in this scope
+  631 |     if (![01;31m[Kfile[m[K.is_open())
+      |          [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:633:22:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ has not been declared
+  633 |         RCLCPP_ERROR([01;31m[Krclcpp[m[K::get_logger("Motion_Controller"),
+      |                      [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:633:9:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCPP_ERROR[m[K’ was not declared in this scope
+  633 |         [01;31m[KRCLCPP_ERROR[m[K(rclcpp::get_logger("Motion_Controller"),
+      |         [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:638:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  638 |     std::[01;31m[Kstring[m[K line;
+      |          [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:638:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::string[m[K’ is defined in header ‘[01m[K<string>[m[K’; did you forget to ‘[01m[K#include <string>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:640:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kgetline[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  640 |     while (std::[01;31m[Kgetline[m[K(file, line))
+      |                 [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:640:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kfile[m[K’ was not declared in this scope
+  640 |     while (std::getline([01;31m[Kfile[m[K, line))
+      |                         [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:640:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kline[m[K’ was not declared in this scope
+  640 |     while (std::getline(file, [01;31m[Kline[m[K))
+      |                               [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:645:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kstringstream[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  645 |             std::[01;31m[Kstringstream[m[K hs(line);
+      |                  [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:2:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::stringstream[m[K’ is defined in header ‘[01m[K<sstream>[m[K’; did you forget to ‘[01m[K#include <sstream>[m[K’?
+    1 | #include "motion_controller/motion_control.h"
+  +++ |+[32m[K#include <sstream>[m[K
+    2 | 
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:646:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  646 |             std::[01;31m[Kstring[m[K first;
+      |                  [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:646:18:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::string[m[K’ is defined in header ‘[01m[K<string>[m[K’; did you forget to ‘[01m[K#include <string>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:647:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kgetline[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  647 |             if (std::[01;31m[Kgetline[m[K(hs, first, ','))
+      |                      [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:647:30:[m[K [01;31m[Kerror: [m[K‘[01m[Khs[m[K’ was not declared in this scope
+  647 |             if (std::getline([01;31m[Khs[m[K, first, ','))
+      |                              [01;31m[K^~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:647:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kfirst[m[K’ was not declared in this scope
+  647 |             if (std::getline(hs, [01;31m[Kfirst[m[K, ','))
+      |                                  [01;31m[K^~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:651:34:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ has not been declared
+  651 |                     RCLCPP_ERROR([01;31m[Krclcpp[m[K::get_logger("Motion_Controller"),
+      |                                  [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:651:21:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCPP_ERROR[m[K’ was not declared in this scope
+  651 |                     [01;31m[KRCLCPP_ERROR[m[K(rclcpp::get_logger("Motion_Controller"),
+      |                     [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:657:34:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ has not been declared
+  657 |                     RCLCPP_ERROR([01;31m[Krclcpp[m[K::get_logger("Motion_Controller"),
+      |                                  [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:657:21:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCPP_ERROR[m[K’ was not declared in this scope
+  657 |                     [01;31m[KRCLCPP_ERROR[m[K(rclcpp::get_logger("Motion_Controller"),
+      |                     [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:665:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kstringstream[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  665 |         std::[01;31m[Kstringstream[m[K ss(line);
+      |              [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:665:14:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::stringstream[m[K’ is defined in header ‘[01m[K<sstream>[m[K’; did you forget to ‘[01m[K#include <sstream>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:666:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  666 |         std::[01;31m[Kstring[m[K cell;
+      |              [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:666:14:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::string[m[K’ is defined in header ‘[01m[K<string>[m[K’; did you forget to ‘[01m[K#include <string>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In lambda function:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:669:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kgetline[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  669 |             if (!std::[01;31m[Kgetline[m[K(ss, cell, ','))  return false;
+      |                       [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:669:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kss[m[K’ was not declared in this scope
+  669 |             if (!std::getline([01;31m[Kss[m[K, cell, ','))  return false;
+      |                               [01;31m[K^~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:669:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kcell[m[K’ was not declared in this scope
+  669 |             if (!std::getline(ss, [01;31m[Kcell[m[K, ','))  return false;
+      |                                   [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:670:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kstod[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  670 |             try { val = std::[01;31m[Kstod[m[K(cell); }
+      |                              [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:670:30:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::stod[m[K’ is defined in header ‘[01m[K<string>[m[K’; did you forget to ‘[01m[K#include <string>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:670:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kcell[m[K’ was not declared in this scope
+  670 |             try { val = std::stod([01;31m[Kcell[m[K); }
+      |                                   [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In function ‘[01m[Kbool[01;32m[K readWaypoints[m[K(const int&, int)[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:676:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kgetline[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  676 |             std::[01;31m[Kgetline[m[K(ss, cell);
+      |                  [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:676:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kss[m[K’ was not declared in this scope
+  676 |             std::getline([01;31m[Kss[m[K, cell);
+      |                          [01;31m[K^~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:676:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kcell[m[K’ was not declared in this scope
+  676 |             std::getline(ss, [01;31m[Kcell[m[K);
+      |                              [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:680:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kgetline[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  680 |         if (!std::[01;31m[Kgetline[m[K(ss, cell))
+      |                   [01;31m[K^~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:680:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kss[m[K’ was not declared in this scope
+  680 |         if (!std::getline([01;31m[Kss[m[K, cell))
+      |                           [01;31m[K^~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:680:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kcell[m[K’ was not declared in this scope
+  680 |         if (!std::getline(ss, [01;31m[Kcell[m[K))
+      |                               [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:682:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kstod[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  682 |         try { v3 = std::[01;31m[Kstod[m[K(cell); }
+      |                         [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:682:25:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::stod[m[K’ is defined in header ‘[01m[K<string>[m[K’; did you forget to ‘[01m[K#include <string>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:682:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kcell[m[K’ was not declared in this scope
+  682 |         try { v3 = std::stod([01;31m[Kcell[m[K); }
+      |                              [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:688:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kfile[m[K’ was not declared in this scope
+  688 |     [01;31m[Kfile[m[K.close();
+      |     [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:689:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kcout[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  689 |     std::[01;31m[Kcout[m[K << "Successfully read " << waypoints.size()
+      |          [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:689:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::cout[m[K’ is defined in header ‘[01m[K<iostream>[m[K’; did you forget to ‘[01m[K#include <iostream>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:626:51:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KfilePath[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  626 | bool Controller::readWaypoints([01;35m[Kconst std::string &filePath[m[K,
+      |                                [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K At global scope:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:694:6:[m[K [01;31m[Kerror: [m[K‘[01m[KController[m[K’ has not been declared
+  694 | void [01;31m[KController[m[K::printWaypoints(const std::vector<Point> &waypoints)
+      |      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:694:44:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ in namespace ‘[01m[Kstd[m[K’ does not name a template type
+  694 | void Controller::printWaypoints(const std::[01;31m[Kvector[m[K<Point> &waypoints)
+      |                                            [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:694:39:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::vector[m[K’ is defined in header ‘[01m[K<vector>[m[K’; did you forget to ‘[01m[K#include <vector>[m[K’?
+  694 | void Controller::printWaypoints(const [01;36m[Kstd[m[K::vector<Point> &waypoints)
+      |                                       [01;36m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:694:50:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’ before ‘[01m[K<[m[K’ token
+  694 | void Controller::printWaypoints(const std::vector[01;31m[K<[m[KPoint> &waypoints)
+      |                                                  [01;31m[K^[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K printWaypoints[m[K(int)[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:696:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kcout[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  696 |     std::[01;31m[Kcout[m[K << std::string(58, '-') << "\n"
+      |          [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:696:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::cout[m[K’ is defined in header ‘[01m[K<iostream>[m[K’; did you forget to ‘[01m[K#include <iostream>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:696:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  696 |     std::cout << std::[01;31m[Kstring[m[K(58, '-') << "\n"
+      |                       [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:696:23:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::string[m[K’ is defined in header ‘[01m[K<string>[m[K’; did you forget to ‘[01m[K#include <string>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:697:23:[m[K [01;31m[Kerror: [m[K‘[01m[Ksetw[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  697 |               << std::[01;31m[Ksetw[m[K(6)  << "Index" << " | "
+      |                       [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:2:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::setw[m[K’ is defined in header ‘[01m[K<iomanip>[m[K’; did you forget to ‘[01m[K#include <iomanip>[m[K’?
+    1 | #include "motion_controller/motion_control.h"
+  +++ |+[32m[K#include <iomanip>[m[K
+    2 | 
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:698:23:[m[K [01;31m[Kerror: [m[K‘[01m[Ksetw[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  698 |               << std::[01;31m[Ksetw[m[K(15) << "p_x (m)"    << " | "
+      |                       [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:698:23:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::setw[m[K’ is defined in header ‘[01m[K<iomanip>[m[K’; did you forget to ‘[01m[K#include <iomanip>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:699:23:[m[K [01;31m[Kerror: [m[K‘[01m[Ksetw[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  699 |               << std::[01;31m[Ksetw[m[K(15) << "p_y (m)"    << " | "
+      |                       [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:699:23:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::setw[m[K’ is defined in header ‘[01m[K<iomanip>[m[K’; did you forget to ‘[01m[K#include <iomanip>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:700:23:[m[K [01;31m[Kerror: [m[K‘[01m[Ksetw[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  700 |               << std::[01;31m[Ksetw[m[K(15) << "theta (rad)" << "\n"
+      |                       [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:700:23:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::setw[m[K’ is defined in header ‘[01m[K<iomanip>[m[K’; did you forget to ‘[01m[K#include <iomanip>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:701:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  701 |               << std::[01;31m[Kstring[m[K(58, '-') << "\n";
+      |                       [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:701:23:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::string[m[K’ is defined in header ‘[01m[K<string>[m[K’; did you forget to ‘[01m[K#include <string>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:702:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kcout[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  702 |     std::[01;31m[Kcout[m[K << std::fixed << std::setprecision(4);
+      |          [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:702:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::cout[m[K’ is defined in header ‘[01m[K<iostream>[m[K’; did you forget to ‘[01m[K#include <iostream>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:702:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kfixed[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  702 |     std::cout << std::[01;31m[Kfixed[m[K << std::setprecision(4);
+      |                       [01;31m[K^~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:2:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::fixed[m[K’ is defined in header ‘[01m[K<ios>[m[K’; did you forget to ‘[01m[K#include <ios>[m[K’?
+    1 | #include "motion_controller/motion_control.h"
+  +++ |+[32m[K#include <ios>[m[K
+    2 | 
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:702:37:[m[K [01;31m[Kerror: [m[K‘[01m[Ksetprecision[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  702 |     std::cout << std::fixed << std::[01;31m[Ksetprecision[m[K(4);
+      |                                     [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:702:37:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::setprecision[m[K’ is defined in header ‘[01m[K<iomanip>[m[K’; did you forget to ‘[01m[K#include <iomanip>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:703:10:[m[K [01;31m[Kerror: [m[K‘[01m[Ksize_t[m[K’ was not declared in this scope
+  703 |     for ([01;31m[Ksize_t[m[K i = 0; i < waypoints.size(); ++i)
+      |          [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:703:10:[m[K [01;36m[Knote: [m[K‘[01m[Ksize_t[m[K’ is defined in header ‘[01m[K<cstddef>[m[K’; did you forget to ‘[01m[K#include <cstddef>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:703:24:[m[K [01;31m[Kerror: [m[K‘[01m[Ki[m[K’ was not declared in this scope
+  703 |     for (size_t i = 0; [01;31m[Ki[m[K < waypoints.size(); ++i)
+      |                        [01;31m[K^[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:703:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kwaypoints[m[K’ was not declared in this scope; did you mean ‘[01m[KreadWaypoints[m[K’?
+  703 |     for (size_t i = 0; i < [01;31m[Kwaypoints[m[K.size(); ++i)
+      |                            [01;31m[K^~~~~~~~~[m[K
+      |                            [32m[KreadWaypoints[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:704:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kcout[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  704 |         std::[01;31m[Kcout[m[K << std::setw(6) << i << " | "
+      |              [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:704:14:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::cout[m[K’ is defined in header ‘[01m[K<iostream>[m[K’; did you forget to ‘[01m[K#include <iostream>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:704:27:[m[K [01;31m[Kerror: [m[K‘[01m[Ksetw[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  704 |         std::cout << std::[01;31m[Ksetw[m[K(6) << i << " | "
+      |                           [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:704:27:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::setw[m[K’ is defined in header ‘[01m[K<iomanip>[m[K’; did you forget to ‘[01m[K#include <iomanip>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:705:27:[m[K [01;31m[Kerror: [m[K‘[01m[Ksetw[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  705 |                   << std::[01;31m[Ksetw[m[K(15) << waypoints[i].x << " | "
+      |                           [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:705:27:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::setw[m[K’ is defined in header ‘[01m[K<iomanip>[m[K’; did you forget to ‘[01m[K#include <iomanip>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:706:27:[m[K [01;31m[Kerror: [m[K‘[01m[Ksetw[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  706 |                   << std::[01;31m[Ksetw[m[K(15) << waypoints[i].y << " | "
+      |                           [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:706:27:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::setw[m[K’ is defined in header ‘[01m[K<iomanip>[m[K’; did you forget to ‘[01m[K#include <iomanip>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:707:27:[m[K [01;31m[Kerror: [m[K‘[01m[Ksetw[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  707 |                   << std::[01;31m[Ksetw[m[K(15) << waypoints[i].theta << "\n";
+      |                           [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:707:27:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::setw[m[K’ is defined in header ‘[01m[K<iomanip>[m[K’; did you forget to ‘[01m[K#include <iomanip>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:708:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kcout[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  708 |     std::[01;31m[Kcout[m[K << std::string(58, '-') << "\n"
+      |          [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:708:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::cout[m[K’ is defined in header ‘[01m[K<iostream>[m[K’; did you forget to ‘[01m[K#include <iostream>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:708:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  708 |     std::cout << std::[01;31m[Kstring[m[K(58, '-') << "\n"
+      |                       [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:708:23:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::string[m[K’ is defined in header ‘[01m[K<string>[m[K’; did you forget to ‘[01m[K#include <string>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:709:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kwaypoints[m[K’ was not declared in this scope; did you mean ‘[01m[KreadWaypoints[m[K’?
+  709 |               << "Total: " << [01;31m[Kwaypoints[m[K.size() << " entries\n";
+      |                               [01;31m[K^~~~~~~~~[m[K
+      |                               [32m[KreadWaypoints[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K At global scope:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:714:6:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ in namespace ‘[01m[Kstd[m[K’ does not name a template type
+  714 | std::[01;31m[Kvector[m[K<TrajectoryPoint> Controller::generateTrajectory(
+      |      [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:714:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::vector[m[K’ is defined in header ‘[01m[K<vector>[m[K’; did you forget to ‘[01m[K#include <vector>[m[K’?
+  714 | [01;36m[Kstd[m[K::vector<TrajectoryPoint> Controller::generateTrajectory(
+      | [01;36m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:742:6:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ in namespace ‘[01m[Kstd[m[K’ does not name a template type
+  742 | std::[01;31m[Kvector[m[K<TrajectoryPoint> Controller::interpolateTrajectory(
+      |      [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:742:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::vector[m[K’ is defined in header ‘[01m[K<vector>[m[K’; did you forget to ‘[01m[K#include <vector>[m[K’?
+  742 | [01;36m[Kstd[m[K::vector<TrajectoryPoint> Controller::interpolateTrajectory(
+      | [01;36m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:777:6:[m[K [01;31m[Kerror: [m[K‘[01m[KController[m[K’ has not been declared
+  777 | void [01;31m[KController[m[K::writeTrajectoryToCSV(const std::vector<TrajectoryPoint> &trajectory,
+      |      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:777:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ in namespace ‘[01m[Kstd[m[K’ does not name a template type
+  777 | void Controller::writeTrajectoryToCSV(const std::[01;31m[Kvector[m[K<TrajectoryPoint> &trajectory,
+      |                                                  [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:777:45:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::vector[m[K’ is defined in header ‘[01m[K<vector>[m[K’; did you forget to ‘[01m[K#include <vector>[m[K’?
+  777 | void Controller::writeTrajectoryToCSV(const [01;36m[Kstd[m[K::vector<TrajectoryPoint> &trajectory,
+      |                                             [01;36m[K^~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:777:56:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’ before ‘[01m[K<[m[K’ token
+  777 | void Controller::writeTrajectoryToCSV(const std::vector[01;31m[K<[m[KTrajectoryPoint> &trajectory,
+      |                                                        [01;31m[K^[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K writeTrajectoryToCSV[m[K(int)[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:780:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kofstream[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  780 |     std::[01;31m[Kofstream[m[K file(path);
+      |          [01;31m[K^~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:780:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::ofstream[m[K’ is defined in header ‘[01m[K<fstream>[m[K’; did you forget to ‘[01m[K#include <fstream>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:781:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kfile[m[K’ was not declared in this scope
+  781 |     if (![01;31m[Kfile[m[K.is_open())
+      |          [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:783:22:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ has not been declared
+  783 |         RCLCPP_ERROR([01;31m[Krclcpp[m[K::get_logger("Motion_Controller"),
+      |                      [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:783:9:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCPP_ERROR[m[K’ was not declared in this scope
+  783 |         [01;31m[KRCLCPP_ERROR[m[K(rclcpp::get_logger("Motion_Controller"),
+      |         [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:787:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kfile[m[K’ was not declared in this scope
+  787 |     [01;31m[Kfile[m[K << "time,x,y,theta\n";
+      |     [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:788:27:[m[K [01;31m[Kerror: [m[K‘[01m[Ktrajectory[m[K’ was not declared in this scope
+  788 |     for (const auto &pt : [01;31m[Ktrajectory[m[K)
+      |                           [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:791:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kcout[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  791 |     std::[01;31m[Kcout[m[K << "Trajectory written to " << path << "\n";
+      |          [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:791:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::cout[m[K’ is defined in header ‘[01m[K<iostream>[m[K’; did you forget to ‘[01m[K#include <iostream>[m[K’?
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:791:46:[m[K [01;31m[Kerror: [m[K‘[01m[Kpath[m[K’ was not declared in this scope
+  791 |     std::cout << "Trajectory written to " << [01;31m[Kpath[m[K << "\n";
+      |                                              [01;31m[K^~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:798:5:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ has not been declared
+  798 |     [01;31m[Krclcpp[m[K::init(argc, argv);
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:799:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kmake_shared[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  799 |     auto node = std::[01;31m[Kmake_shared[m[K<Controller>();
+      |                      [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:2:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::make_shared[m[K’ is defined in header ‘[01m[K<memory>[m[K’; did you forget to ‘[01m[K#include <memory>[m[K’?
+    1 | #include "motion_controller/motion_control.h"
+  +++ |+[32m[K#include <memory>[m[K
+    2 | 
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:799:34:[m[K [01;31m[Kerror: [m[K‘[01m[KController[m[K’ was not declared in this scope
+  799 |     auto node = std::make_shared<[01;31m[KController[m[K>();
+      |                                  [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:799:46:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+  799 |     auto node = std::make_shared<Controller>([01;31m[K)[m[K;
+      |                                              [01;31m[K^[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:801:5:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ has not been declared
+  801 |     [01;31m[Krclcpp[m[K::shutdown();
+      |     [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/motion_control_start.dir/build.make:76: CMakeFiles/motion_control_start.dir/src/motion_control.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/motion_control_start.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

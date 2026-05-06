@@ -1,0 +1,9 @@
+{
+  "package_name": "imu_msgs",
+  "non_idl_tuples": [
+    "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/xsens_mtw_driver_ros2/interfaces/imu_msgs:msg/IMUData.msg",
+    "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/xsens_mtw_driver_ros2/interfaces/imu_msgs:msg/IMUDataSingle.msg",
+    "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/xsens_mtw_driver_ros2/interfaces/imu_msgs:msg/IMUDataArray.msg",
+    "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/xsens_mtw_driver_ros2/interfaces/imu_msgs:msg/Quaternion.msg"
+  ]
+}

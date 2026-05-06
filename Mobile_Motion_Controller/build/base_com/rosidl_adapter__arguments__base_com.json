@@ -1,0 +1,6 @@
+{
+  "package_name": "base_com",
+  "non_idl_tuples": [
+    "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/base_com:msg/BaseWheelVel.msg"
+  ]
+}

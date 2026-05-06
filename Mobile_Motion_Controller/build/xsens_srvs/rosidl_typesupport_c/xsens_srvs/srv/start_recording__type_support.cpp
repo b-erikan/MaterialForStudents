@@ -1,0 +1,425 @@
+// generated from rosidl_typesupport_c/resource/idl__type_support.cpp.em
+// with input from xsens_srvs:srv/StartRecording.idl
+// generated code does not contain a copyright notice
+
+#include "cstddef"
+#include "rosidl_runtime_c/message_type_support_struct.h"
+#include "xsens_srvs/srv/detail/start_recording__struct.h"
+#include "xsens_srvs/srv/detail/start_recording__type_support.h"
+#include "xsens_srvs/srv/detail/start_recording__functions.h"
+#include "rosidl_typesupport_c/identifier.h"
+#include "rosidl_typesupport_c/message_type_support_dispatch.h"
+#include "rosidl_typesupport_c/type_support_map.h"
+#include "rosidl_typesupport_c/visibility_control.h"
+#include "rosidl_typesupport_interface/macros.h"
+
+namespace xsens_srvs
+{
+
+namespace srv
+{
+
+namespace rosidl_typesupport_c
+{
+
+typedef struct _StartRecording_Request_type_support_ids_t
+{
+  const char * typesupport_identifier[2];
+} _StartRecording_Request_type_support_ids_t;
+
+static const _StartRecording_Request_type_support_ids_t _StartRecording_Request_message_typesupport_ids = {
+  {
+    "rosidl_typesupport_fastrtps_c",  // ::rosidl_typesupport_fastrtps_c::typesupport_identifier,
+    "rosidl_typesupport_introspection_c",  // ::rosidl_typesupport_introspection_c::typesupport_identifier,
+  }
+};
+
+typedef struct _StartRecording_Request_type_support_symbol_names_t
+{
+  const char * symbol_name[2];
+} _StartRecording_Request_type_support_symbol_names_t;
+
+#define STRINGIFY_(s) #s
+#define STRINGIFY(s) STRINGIFY_(s)
+
+static const _StartRecording_Request_type_support_symbol_names_t _StartRecording_Request_message_typesupport_symbol_names = {
+  {
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, xsens_srvs, srv, StartRecording_Request)),
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_introspection_c, xsens_srvs, srv, StartRecording_Request)),
+  }
+};
+
+typedef struct _StartRecording_Request_type_support_data_t
+{
+  void * data[2];
+} _StartRecording_Request_type_support_data_t;
+
+static _StartRecording_Request_type_support_data_t _StartRecording_Request_message_typesupport_data = {
+  {
+    0,  // will store the shared library later
+    0,  // will store the shared library later
+  }
+};
+
+static const type_support_map_t _StartRecording_Request_message_typesupport_map = {
+  2,
+  "xsens_srvs",
+  &_StartRecording_Request_message_typesupport_ids.typesupport_identifier[0],
+  &_StartRecording_Request_message_typesupport_symbol_names.symbol_name[0],
+  &_StartRecording_Request_message_typesupport_data.data[0],
+};
+
+static const rosidl_message_type_support_t StartRecording_Request_message_type_support_handle = {
+  rosidl_typesupport_c__typesupport_identifier,
+  reinterpret_cast<const type_support_map_t *>(&_StartRecording_Request_message_typesupport_map),
+  rosidl_typesupport_c__get_message_typesupport_handle_function,
+  &xsens_srvs__srv__StartRecording_Request__get_type_hash,
+  &xsens_srvs__srv__StartRecording_Request__get_type_description,
+  &xsens_srvs__srv__StartRecording_Request__get_type_description_sources,
+};
+
+}  // namespace rosidl_typesupport_c
+
+}  // namespace srv
+
+}  // namespace xsens_srvs
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_c, xsens_srvs, srv, StartRecording_Request)() {
+  return &::xsens_srvs::srv::rosidl_typesupport_c::StartRecording_Request_message_type_support_handle;
+}
+
+#ifdef __cplusplus
+}
+#endif
+
+// already included above
+// #include "cstddef"
+// already included above
+// #include "rosidl_runtime_c/message_type_support_struct.h"
+// already included above
+// #include "xsens_srvs/srv/detail/start_recording__struct.h"
+// already included above
+// #include "xsens_srvs/srv/detail/start_recording__type_support.h"
+// already included above
+// #include "xsens_srvs/srv/detail/start_recording__functions.h"
+// already included above
+// #include "rosidl_typesupport_c/identifier.h"
+// already included above
+// #include "rosidl_typesupport_c/message_type_support_dispatch.h"
+// already included above
+// #include "rosidl_typesupport_c/type_support_map.h"
+// already included above
+// #include "rosidl_typesupport_c/visibility_control.h"
+// already included above
+// #include "rosidl_typesupport_interface/macros.h"
+
+namespace xsens_srvs
+{
+
+namespace srv
+{
+
+namespace rosidl_typesupport_c
+{
+
+typedef struct _StartRecording_Response_type_support_ids_t
+{
+  const char * typesupport_identifier[2];
+} _StartRecording_Response_type_support_ids_t;
+
+static const _StartRecording_Response_type_support_ids_t _StartRecording_Response_message_typesupport_ids = {
+  {
+    "rosidl_typesupport_fastrtps_c",  // ::rosidl_typesupport_fastrtps_c::typesupport_identifier,
+    "rosidl_typesupport_introspection_c",  // ::rosidl_typesupport_introspection_c::typesupport_identifier,
+  }
+};
+
+typedef struct _StartRecording_Response_type_support_symbol_names_t
+{
+  const char * symbol_name[2];
+} _StartRecording_Response_type_support_symbol_names_t;
+
+#define STRINGIFY_(s) #s
+#define STRINGIFY(s) STRINGIFY_(s)
+
+static const _StartRecording_Response_type_support_symbol_names_t _StartRecording_Response_message_typesupport_symbol_names = {
+  {
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, xsens_srvs, srv, StartRecording_Response)),
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_introspection_c, xsens_srvs, srv, StartRecording_Response)),
+  }
+};
+
+typedef struct _StartRecording_Response_type_support_data_t
+{
+  void * data[2];
+} _StartRecording_Response_type_support_data_t;
+
+static _StartRecording_Response_type_support_data_t _StartRecording_Response_message_typesupport_data = {
+  {
+    0,  // will store the shared library later
+    0,  // will store the shared library later
+  }
+};
+
+static const type_support_map_t _StartRecording_Response_message_typesupport_map = {
+  2,
+  "xsens_srvs",
+  &_StartRecording_Response_message_typesupport_ids.typesupport_identifier[0],
+  &_StartRecording_Response_message_typesupport_symbol_names.symbol_name[0],
+  &_StartRecording_Response_message_typesupport_data.data[0],
+};
+
+static const rosidl_message_type_support_t StartRecording_Response_message_type_support_handle = {
+  rosidl_typesupport_c__typesupport_identifier,
+  reinterpret_cast<const type_support_map_t *>(&_StartRecording_Response_message_typesupport_map),
+  rosidl_typesupport_c__get_message_typesupport_handle_function,
+  &xsens_srvs__srv__StartRecording_Response__get_type_hash,
+  &xsens_srvs__srv__StartRecording_Response__get_type_description,
+  &xsens_srvs__srv__StartRecording_Response__get_type_description_sources,
+};
+
+}  // namespace rosidl_typesupport_c
+
+}  // namespace srv
+
+}  // namespace xsens_srvs
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_c, xsens_srvs, srv, StartRecording_Response)() {
+  return &::xsens_srvs::srv::rosidl_typesupport_c::StartRecording_Response_message_type_support_handle;
+}
+
+#ifdef __cplusplus
+}
+#endif
+
+// already included above
+// #include "cstddef"
+// already included above
+// #include "rosidl_runtime_c/message_type_support_struct.h"
+// already included above
+// #include "xsens_srvs/srv/detail/start_recording__struct.h"
+// already included above
+// #include "xsens_srvs/srv/detail/start_recording__type_support.h"
+// already included above
+// #include "xsens_srvs/srv/detail/start_recording__functions.h"
+// already included above
+// #include "rosidl_typesupport_c/identifier.h"
+// already included above
+// #include "rosidl_typesupport_c/message_type_support_dispatch.h"
+// already included above
+// #include "rosidl_typesupport_c/type_support_map.h"
+// already included above
+// #include "rosidl_typesupport_c/visibility_control.h"
+// already included above
+// #include "rosidl_typesupport_interface/macros.h"
+
+namespace xsens_srvs
+{
+
+namespace srv
+{
+
+namespace rosidl_typesupport_c
+{
+
+typedef struct _StartRecording_Event_type_support_ids_t
+{
+  const char * typesupport_identifier[2];
+} _StartRecording_Event_type_support_ids_t;
+
+static const _StartRecording_Event_type_support_ids_t _StartRecording_Event_message_typesupport_ids = {
+  {
+    "rosidl_typesupport_fastrtps_c",  // ::rosidl_typesupport_fastrtps_c::typesupport_identifier,
+    "rosidl_typesupport_introspection_c",  // ::rosidl_typesupport_introspection_c::typesupport_identifier,
+  }
+};
+
+typedef struct _StartRecording_Event_type_support_symbol_names_t
+{
+  const char * symbol_name[2];
+} _StartRecording_Event_type_support_symbol_names_t;
+
+#define STRINGIFY_(s) #s
+#define STRINGIFY(s) STRINGIFY_(s)
+
+static const _StartRecording_Event_type_support_symbol_names_t _StartRecording_Event_message_typesupport_symbol_names = {
+  {
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, xsens_srvs, srv, StartRecording_Event)),
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_introspection_c, xsens_srvs, srv, StartRecording_Event)),
+  }
+};
+
+typedef struct _StartRecording_Event_type_support_data_t
+{
+  void * data[2];
+} _StartRecording_Event_type_support_data_t;
+
+static _StartRecording_Event_type_support_data_t _StartRecording_Event_message_typesupport_data = {
+  {
+    0,  // will store the shared library later
+    0,  // will store the shared library later
+  }
+};
+
+static const type_support_map_t _StartRecording_Event_message_typesupport_map = {
+  2,
+  "xsens_srvs",
+  &_StartRecording_Event_message_typesupport_ids.typesupport_identifier[0],
+  &_StartRecording_Event_message_typesupport_symbol_names.symbol_name[0],
+  &_StartRecording_Event_message_typesupport_data.data[0],
+};
+
+static const rosidl_message_type_support_t StartRecording_Event_message_type_support_handle = {
+  rosidl_typesupport_c__typesupport_identifier,
+  reinterpret_cast<const type_support_map_t *>(&_StartRecording_Event_message_typesupport_map),
+  rosidl_typesupport_c__get_message_typesupport_handle_function,
+  &xsens_srvs__srv__StartRecording_Event__get_type_hash,
+  &xsens_srvs__srv__StartRecording_Event__get_type_description,
+  &xsens_srvs__srv__StartRecording_Event__get_type_description_sources,
+};
+
+}  // namespace rosidl_typesupport_c
+
+}  // namespace srv
+
+}  // namespace xsens_srvs
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_c, xsens_srvs, srv, StartRecording_Event)() {
+  return &::xsens_srvs::srv::rosidl_typesupport_c::StartRecording_Event_message_type_support_handle;
+}
+
+#ifdef __cplusplus
+}
+#endif
+
+// already included above
+// #include "cstddef"
+#include "rosidl_runtime_c/service_type_support_struct.h"
+// already included above
+// #include "xsens_srvs/srv/detail/start_recording__type_support.h"
+// already included above
+// #include "rosidl_typesupport_c/identifier.h"
+#include "rosidl_typesupport_c/service_type_support_dispatch.h"
+// already included above
+// #include "rosidl_typesupport_c/type_support_map.h"
+// already included above
+// #include "rosidl_typesupport_interface/macros.h"
+#include "service_msgs/msg/service_event_info.h"
+#include "builtin_interfaces/msg/time.h"
+
+namespace xsens_srvs
+{
+
+namespace srv
+{
+
+namespace rosidl_typesupport_c
+{
+typedef struct _StartRecording_type_support_ids_t
+{
+  const char * typesupport_identifier[2];
+} _StartRecording_type_support_ids_t;
+
+static const _StartRecording_type_support_ids_t _StartRecording_service_typesupport_ids = {
+  {
+    "rosidl_typesupport_fastrtps_c",  // ::rosidl_typesupport_fastrtps_c::typesupport_identifier,
+    "rosidl_typesupport_introspection_c",  // ::rosidl_typesupport_introspection_c::typesupport_identifier,
+  }
+};
+
+typedef struct _StartRecording_type_support_symbol_names_t
+{
+  const char * symbol_name[2];
+} _StartRecording_type_support_symbol_names_t;
+
+#define STRINGIFY_(s) #s
+#define STRINGIFY(s) STRINGIFY_(s)
+
+static const _StartRecording_type_support_symbol_names_t _StartRecording_service_typesupport_symbol_names = {
+  {
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__SERVICE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, xsens_srvs, srv, StartRecording)),
+    STRINGIFY(ROSIDL_TYPESUPPORT_INTERFACE__SERVICE_SYMBOL_NAME(rosidl_typesupport_introspection_c, xsens_srvs, srv, StartRecording)),
+  }
+};
+
+typedef struct _StartRecording_type_support_data_t
+{
+  void * data[2];
+} _StartRecording_type_support_data_t;
+
+static _StartRecording_type_support_data_t _StartRecording_service_typesupport_data = {
+  {
+    0,  // will store the shared library later
+    0,  // will store the shared library later
+  }
+};
+
+static const type_support_map_t _StartRecording_service_typesupport_map = {
+  2,
+  "xsens_srvs",
+  &_StartRecording_service_typesupport_ids.typesupport_identifier[0],
+  &_StartRecording_service_typesupport_symbol_names.symbol_name[0],
+  &_StartRecording_service_typesupport_data.data[0],
+};
+
+static const rosidl_service_type_support_t StartRecording_service_type_support_handle = {
+  rosidl_typesupport_c__typesupport_identifier,
+  reinterpret_cast<const type_support_map_t *>(&_StartRecording_service_typesupport_map),
+  rosidl_typesupport_c__get_service_typesupport_handle_function,
+  &StartRecording_Request_message_type_support_handle,
+  &StartRecording_Response_message_type_support_handle,
+  &StartRecording_Event_message_type_support_handle,
+  ROSIDL_TYPESUPPORT_INTERFACE__SERVICE_CREATE_EVENT_MESSAGE_SYMBOL_NAME(
+    rosidl_typesupport_c,
+    xsens_srvs,
+    srv,
+    StartRecording
+  ),
+  ROSIDL_TYPESUPPORT_INTERFACE__SERVICE_DESTROY_EVENT_MESSAGE_SYMBOL_NAME(
+    rosidl_typesupport_c,
+    xsens_srvs,
+    srv,
+    StartRecording
+  ),
+  &xsens_srvs__srv__StartRecording__get_type_hash,
+  &xsens_srvs__srv__StartRecording__get_type_description,
+  &xsens_srvs__srv__StartRecording__get_type_description_sources,
+};
+
+}  // namespace rosidl_typesupport_c
+
+}  // namespace srv
+
+}  // namespace xsens_srvs
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+const rosidl_service_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__SERVICE_SYMBOL_NAME(rosidl_typesupport_c, xsens_srvs, srv, StartRecording)() {
+  return &::xsens_srvs::srv::rosidl_typesupport_c::StartRecording_service_type_support_handle;
+}
+
+#ifdef __cplusplus
+}
+#endif

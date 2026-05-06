@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "xsens_srvs/srv/StartRecording_Response",
+      "fields": [
+        {
+          "name": "hardware_status",
+          "type": {
+            "type_id": 2,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "xsens_srvs/srv/StartRecording_Response",
+      "hash_string": "RIHS01_42c59522a5f4e0632f3f09c831a8f8a1f012d409b766ad3923346d232b768b4b"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing odom_visualizer.egg-info/PKG-INFO
+writing dependency_links to odom_visualizer.egg-info/dependency_links.txt
+writing entry points to odom_visualizer.egg-info/entry_points.txt
+writing requirements to odom_visualizer.egg-info/requires.txt
+writing top-level names to odom_visualizer.egg-info/top_level.txt
+reading manifest file 'odom_visualizer.egg-info/SOURCES.txt'
+writing manifest file 'odom_visualizer.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom-visualizer.egg-link (link to .)
+Installing plotter script to /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/odom_visualizer
+
+Installed /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer
+running symlink_data
+symbolically linking /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/resource/odom_visualizer -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/share/ament_index/resource_index/packages
+symbolically linking /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/package.xml -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/share/odom_visualizer

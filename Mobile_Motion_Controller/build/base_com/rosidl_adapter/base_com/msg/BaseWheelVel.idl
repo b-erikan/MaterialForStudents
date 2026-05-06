@@ -1,0 +1,18 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from base_com/msg/BaseWheelVel.msg
+// generated code does not contain a copyright notice
+
+
+module base_com {
+  module msg {
+    struct BaseWheelVel {
+      float w1;
+
+      float w2;
+
+      float w3;
+
+      float w4;
+    };
+  };
+};

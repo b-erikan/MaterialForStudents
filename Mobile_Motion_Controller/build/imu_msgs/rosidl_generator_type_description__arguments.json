@@ -1,0 +1,15 @@
+{
+  "package_name": "imu_msgs",
+  "output_dir": "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/imu_msgs/rosidl_generator_type_description/imu_msgs",
+  "idl_tuples": [
+    "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/imu_msgs/rosidl_adapter/imu_msgs:msg/IMUData.idl",
+    "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/imu_msgs/rosidl_adapter/imu_msgs:msg/IMUDataSingle.idl",
+    "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/imu_msgs/rosidl_adapter/imu_msgs:msg/IMUDataArray.idl",
+    "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/imu_msgs/rosidl_adapter/imu_msgs:msg/Quaternion.idl"
+  ],
+  "include_paths": [
+    "geometry_msgs:/opt/ros/jazzy/share/geometry_msgs",
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

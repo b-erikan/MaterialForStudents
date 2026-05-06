@@ -1,0 +1,23 @@
+[  2%] Built target xsens_srvs__rosidl_generator_type_description
+[  2%] Built target ament_cmake_python_copy_xsens_srvs
+[  4%] Built target xsens_srvs__cpp
+[ 22%] Built target xsens_srvs__rosidl_generator_c
+[ 31%] Built target xsens_srvs__rosidl_typesupport_fastrtps_cpp
+[ 40%] Built target xsens_srvs__rosidl_typesupport_cpp
+[ 50%] Built target xsens_srvs__rosidl_typesupport_introspection_cpp
+[ 59%] Built target xsens_srvs__rosidl_typesupport_c
+[ 68%] Built target xsens_srvs__rosidl_typesupport_introspection_c
+[ 77%] Built target xsens_srvs__rosidl_typesupport_fastrtps_c
+[ 77%] Built target xsens_srvs
+[ 79%] Built target xsens_srvs__py
+[ 86%] Built target xsens_srvs__rosidl_generator_py
+[ 90%] Built target xsens_srvs_s__rosidl_typesupport_c
+[ 95%] Built target xsens_srvs_s__rosidl_typesupport_fastrtps_c
+[100%] Built target xsens_srvs_s__rosidl_typesupport_introspection_c
+running egg_info
+writing xsens_srvs.egg-info/PKG-INFO
+writing dependency_links to xsens_srvs.egg-info/dependency_links.txt
+writing top-level names to xsens_srvs.egg-info/top_level.txt
+reading manifest file 'xsens_srvs.egg-info/SOURCES.txt'
+writing manifest file 'xsens_srvs.egg-info/SOURCES.txt'
+[100%] Built target ament_cmake_python_build_xsens_srvs_egg

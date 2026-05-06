@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "xsens_srvs/srv/Trigger_Response",
+      "fields": [
+        {
+          "name": "hardware_status",
+          "type": {
+            "type_id": 2,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "xsens_srvs/srv/Trigger_Response",
+      "hash_string": "RIHS01_b383aecdaca1615e3731498c565608e6d0dc920b534a8610fd2e1fa8fcf1926b"
+    }
+  ]
+}

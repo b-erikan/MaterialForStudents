@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from xsens_srvs/srv/Trigger.srv
+// generated code does not contain a copyright notice
+
+
+module xsens_srvs {
+  module srv {
+    struct Trigger_Request {
+      uint8 structure_needs_at_least_one_member;
+    };
+    @verbatim (language="comment", text=
+      "ERROR=-2, NO_CONNECTION=-1, OK=0, READY=1, RECORDING=2")
+    struct Trigger_Response {
+      int8 hardware_status;
+    };
+  };
+};

@@ -1,0 +1,262 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found tf2_ros: 0.36.19 (/opt/ros/jazzy/share/tf2_ros/cmake)
+-- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)
+-- Found imu_msgs: 1.2.0 (/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/share/imu_msgs/cmake)
+-- Found xsens_srvs: 1.2.0 (/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/share/xsens_srvs/cmake)
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system 
+-- Found ament_cmake_gtest: 2.5.5 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+-- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (2.5s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_mtw_driver
+[  3%] [32mBuilding CXX object CMakeFiles/xsens_mtw_manager.dir/src/mastercallback.cpp.o[0m
+[  6%] [32mBuilding C object CMakeFiles/xsens_mtw_manager.dir/src/conio.c.o[0m
+[ 13%] [32mBuilding CXX object CMakeFiles/xsens_mtw_visualization.dir/src/xsens_mtw_visualization_node.cpp.o[0m
+[ 13%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/IMU_manager.dir/src/IMU_Manager.cpp.o[0m
+[ 17%] [32mBuilding CXX object CMakeFiles/xsens_mtw_visualization.dir/src/xsens_mtw_visualization.cpp.o[0m
+[ 24%] [32mBuilding C object CMakeFiles/run_adapter_test.dir/src/conio.c.o[0m
+[ 27%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[ 31%] [32mBuilding CXX object CMakeFiles/IMU_manager.dir/src/vqf.cpp.o[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/run_adapter_test.dir/src/mastercallback.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/IMU_manager.dir/src/mastercallback.cpp.o[0m
+[ 41%] [32mBuilding CXX object CMakeFiles/xsens_mtw_manager.dir/src/mtwcallback.cpp.o[0m
+[ 44%] [32mBuilding CXX object CMakeFiles/IMU_manager.dir/src/mtwcallback.cpp.o[0m
+[ 48%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[ 51%] [32mBuilding CXX object CMakeFiles/run_adapter_test.dir/src/mtwcallback.cpp.o[0m
+[ 51%] Built target gtest_main
+[ 55%] [32mBuilding CXX object CMakeFiles/run_adapter_test.dir/src/vqf.cpp.o[0m
+[ 58%] [32mBuilding CXX object CMakeFiles/xsens_mtw_manager.dir/src/vqf.cpp.o[0m
+[ 62%] [32mBuilding C object CMakeFiles/IMU_manager.dir/src/conio.c.o[0m
+[ 65%] [32mBuilding CXX object CMakeFiles/run_adapter_test.dir/src/xsens_mtw_manager_node.cpp.o[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/xsens_mtw_manager.dir/src/xsens_mtw_manager_node.cpp.o[0m
+[ 72%] [32mBuilding CXX object CMakeFiles/run_adapter_test.dir/src/xsens_mtw_manager.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/xsens_mtw_manager.dir/src/xsens_mtw_manager.cpp.o[0m
+[ 79%] [32m[1mLinking CXX static library libgtest.a[0m
+[ 79%] Built target gtest
+[ 82%] [32m[1mLinking CXX executable IMU_manager[0m
+[ 82%] Built target IMU_manager
+[ 86%] [32m[1mLinking CXX executable xsens_mtw_visualization[0m
+[ 89%] [32m[1mLinking CXX static library librun_adapter_test.a[0m
+[ 89%] Built target run_adapter_test
+[ 93%] [32mBuilding CXX object CMakeFiles/xsens_mtw_driver_manager_test.dir/tests/test_xsens_mtw_manager.cpp.o[0m
+[ 93%] Built target xsens_mtw_visualization
+[ 96%] [32m[1mLinking CXX executable xsens_mtw_manager[0m
+[ 96%] Built target xsens_mtw_manager
+[100%] [32m[1mLinking CXX executable xsens_mtw_driver_manager_test[0m
+[100%] Built target xsens_mtw_driver_manager_test
+-- Install configuration: ""
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/conio.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsmutex.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsubloxgnssplatform.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsoperationalmode.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsconnectivitystate.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsdevice.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsusbhubinfo.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsorientationmode.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsdeviceptr.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsdevicestate_enum.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsdeviceconfiguration.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xscoordinatesystem.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsdef.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsdeviceparameter.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsselftestresult.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xdaconfig.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xscallback.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsscanner.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsprotocoltype.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xdadll.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsfloatformat.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsprocessingflag.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsrejectreason.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsicccommand.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsiccrepmotionresult.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsdeviceref.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xscalibrateddatamode.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsdeviceptrarray.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsdevicestate.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xscallbackplainc.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsgnssplatform.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsaccesscontrolmode.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xserrormode.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsalignmentframe.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xscontrol.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xdainfo.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xsdeviceparameteridentifier.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xsensdeviceapi/xscontrollerconfig.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsglovedata.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xscanoutputconfiguration.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsexception.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xshandid.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xstime.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsstatusflag.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsoption.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsanalogindata.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsmalloc.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xscanbaudcode.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsxbusmessageid.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsfilepos.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsrange.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xssimpleversion.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xssdidata.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xstypedefs.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsmessage.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsscrdata.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsversion.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsbytearray.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsplatform.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xscoordinatesystem.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xslibraryloader.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xssyncrole.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsstringarray.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xstypesdynlib.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xssyncline.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsvector3.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsstringoutputtypearray.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xspressure.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsmath.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsmath2.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsbaudrate.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xscandataidentifier.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsmfmresultvalue.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsmessagearray.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xssnapshot.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsbaud.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xssyncfunction.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xscanconfigidentifier.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsdevicecapabilities.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xscanframeformat.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsbaudcode.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsthread.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsfilterprofile.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsrawgnsssatinfo.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsstring.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xscopy.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsoutputconfiguration.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xstriggerindicationdata.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsstringoutputtype.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xssocket.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsmatrix.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xstypesconfig.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xssyncpolarity.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsdid.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xseuler.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsrawgnsspvtdata.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsarray.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsdeviceidarray.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsdebugcounters.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsresetmethod.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsdeviceoptionflag.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xscanoutputconfigurationarray.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xssyncsetting.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/pstdint.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsdatapacketptrarray.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsstringstreaming.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsquaternion.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsportinfoarray.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsfilterprofilekind.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsoutputconfigurationarray.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsmatrix3x3.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsrssi.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsbusid.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xssensorranges.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsdataidentifier.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsinforequest.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xstypesinfo.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsdataidentifiervalue.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xstypesdef.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsfilterprofilearray.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsquaternionarray.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsdatapacket.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsvector.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xstimeinfo.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsint64array.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsresultvalue.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsintarray.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsdatapacketptr.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xscalibrateddata.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsportinfo.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsglovesnapshot.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xstimestamp.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsushortvector.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsens_compat.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsprotocol.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsfloatmath.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsfile.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xscontrolline.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xssyncsettingarray.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsdeviceid.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens/xstypes/xsutctime.h
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens_mtw_driver
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens_mtw_driver/xsens_mtw_visualization.hpp
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens_mtw_driver/mastercallback.hpp
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens_mtw_driver/mtwcallback.hpp
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens_mtw_driver/vqf.hpp
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/include/xsens_mtw_driver/xsens_mtw_manager.hpp
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/libxstypes.so.2022
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/libxstypes.so.2022.2.0
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/libxsensdeviceapi.so.2022.0.0
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/libxsensdeviceapi.so.2022
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/libxstypes.so
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/libxstypes.so.2022.0.0
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/libxsensdeviceapi.so.2022.2.0
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/libxsensdeviceapi.so
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/launch
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/launch/xsens_mtw_manager.launch.py
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/launch/xsens_mtw_visualization.launch.py
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/config
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/config/params.yaml
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/xsens_mtw_driver/xsens_mtw_manager
+-- Set non-toolchain portion of runtime path of "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/xsens_mtw_driver/xsens_mtw_manager" to ""
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/xsens_mtw_driver/xsens_mtw_visualization
+-- Set non-toolchain portion of runtime path of "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/xsens_mtw_driver/xsens_mtw_visualization" to ""
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/xsens_mtw_driver/IMU_manager
+-- Set non-toolchain portion of runtime path of "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib/xsens_mtw_driver/IMU_manager" to ""
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/ament_index/resource_index/package_run_dependencies/xsens_mtw_driver
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/ament_index/resource_index/parent_prefix_path/xsens_mtw_driver
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/environment/ament_prefix_path.sh
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/environment/ament_prefix_path.dsv
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/environment/path.sh
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/environment/path.dsv
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/local_setup.bash
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/local_setup.sh
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/local_setup.zsh
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/local_setup.dsv
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/package.dsv
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/ament_index/resource_index/packages/xsens_mtw_driver
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/cmake/xsens_mtw_driverConfig.cmake
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/cmake/xsens_mtw_driverConfig-version.cmake
+-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/share/xsens_mtw_driver/package.xml

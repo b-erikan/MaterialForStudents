@@ -1,0 +1,24 @@
+[  2%] Built target base_com__rosidl_generator_type_description
+[  2%] Built target ament_cmake_python_copy_base_com
+[  5%] Built target base_com__cpp
+[ 19%] Built target base_com__rosidl_generator_c
+[ 27%] Built target base_com__rosidl_typesupport_fastrtps_cpp
+[ 36%] Built target base_com__rosidl_typesupport_c
+[ 44%] Built target base_com__rosidl_typesupport_introspection_cpp
+[ 52%] Built target base_com__rosidl_typesupport_cpp
+[ 61%] Built target base_com__rosidl_typesupport_fastrtps_c
+[ 69%] Built target base_com__rosidl_typesupport_introspection_c
+[ 69%] Built target base_com
+[ 75%] Built target start_com
+[ 77%] Built target base_com__py
+[ 83%] Built target base_com__rosidl_generator_py
+[ 88%] Built target base_com_s__rosidl_typesupport_fastrtps_c
+[ 94%] Built target base_com_s__rosidl_typesupport_introspection_c
+[100%] Built target base_com_s__rosidl_typesupport_c
+running egg_info
+writing base_com.egg-info/PKG-INFO
+writing dependency_links to base_com.egg-info/dependency_links.txt
+writing top-level names to base_com.egg-info/top_level.txt
+reading manifest file 'base_com.egg-info/SOURCES.txt'
+writing manifest file 'base_com.egg-info/SOURCES.txt'
+[100%] Built target ament_cmake_python_build_base_com_egg

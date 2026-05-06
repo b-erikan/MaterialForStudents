@@ -1,0 +1,19 @@
+[1.461s] Invoking command in '/home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build --no-deps symlink_data --force
+[2.011s] running develop
+[2.401s] running egg_info
+[2.435s] writing odom_visualizer.egg-info/PKG-INFO
+[2.438s] writing dependency_links to odom_visualizer.egg-info/dependency_links.txt
+[2.438s] writing entry points to odom_visualizer.egg-info/entry_points.txt
+[2.438s] writing requirements to odom_visualizer.egg-info/requires.txt
+[2.438s] writing top-level names to odom_visualizer.egg-info/top_level.txt
+[2.526s] reading manifest file 'odom_visualizer.egg-info/SOURCES.txt'
+[2.527s] writing manifest file 'odom_visualizer.egg-info/SOURCES.txt'
+[2.575s] running build_ext
+[2.575s] Creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom-visualizer.egg-link (link to .)
+[2.575s] Installing plotter script to /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/odom_visualizer
+[2.576s] 
+[2.576s] Installed /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer
+[2.576s] running symlink_data
+[2.576s] symbolically linking /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/resource/odom_visualizer -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/share/ament_index/resource_index/packages
+[2.576s] symbolically linking /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/package.xml -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/share/odom_visualizer
+[2.641s] Invoked command in '/home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build --no-deps symlink_data --force

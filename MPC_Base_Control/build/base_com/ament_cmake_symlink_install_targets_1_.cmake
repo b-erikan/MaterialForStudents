@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/lrs-rptu/Projects/Ahmet/MPC_Base_Control/build/base_com/rosidl_generator_py/base_com/base_com_s__rosidl_typesupport_introspection_c.so" "TARGETS" "base_com_s__rosidl_typesupport_introspection_c" "DESTINATION" "lib/python3.12/site-packages/base_com")

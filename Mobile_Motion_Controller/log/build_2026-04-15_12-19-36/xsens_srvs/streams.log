@@ -1,0 +1,24 @@
+[0.032s] Invoking command in '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/xsens_srvs -- -j8 -l8
+[0.114s] [  2%] Built target xsens_srvs__rosidl_generator_type_description
+[0.138s] [  2%] Built target ament_cmake_python_copy_xsens_srvs
+[0.160s] [  4%] Built target xsens_srvs__cpp
+[0.177s] [ 22%] Built target xsens_srvs__rosidl_generator_c
+[0.276s] [ 31%] Built target xsens_srvs__rosidl_typesupport_fastrtps_cpp
+[0.287s] [ 40%] Built target xsens_srvs__rosidl_typesupport_cpp
+[0.294s] [ 50%] Built target xsens_srvs__rosidl_typesupport_introspection_cpp
+[0.296s] [ 59%] Built target xsens_srvs__rosidl_typesupport_c
+[0.307s] [ 68%] Built target xsens_srvs__rosidl_typesupport_introspection_c
+[0.307s] [ 77%] Built target xsens_srvs__rosidl_typesupport_fastrtps_c
+[0.354s] [ 77%] Built target xsens_srvs
+[0.393s] [ 79%] Built target xsens_srvs__py
+[0.468s] [ 86%] Built target xsens_srvs__rosidl_generator_py
+[0.512s] [ 90%] Built target xsens_srvs_s__rosidl_typesupport_c
+[0.521s] [ 95%] Built target xsens_srvs_s__rosidl_typesupport_fastrtps_c
+[0.527s] [100%] Built target xsens_srvs_s__rosidl_typesupport_introspection_c
+[0.742s] running egg_info
+[0.786s] writing xsens_srvs.egg-info/PKG-INFO
+[0.787s] writing dependency_links to xsens_srvs.egg-info/dependency_links.txt
+[0.787s] writing top-level names to xsens_srvs.egg-info/top_level.txt
+[0.912s] reading manifest file 'xsens_srvs.egg-info/SOURCES.txt'
+[0.913s] writing manifest file 'xsens_srvs.egg-info/SOURCES.txt'
+[0.960s] [100%] Built target ament_cmake_python_build_xsens_srvs_egg

@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from imu_msgs/msg/IMUDataSingle.msg
+// generated code does not contain a copyright notice
+
+#include "imu_msgs/msg/IMUData.idl"
+
+module imu_msgs {
+  module msg {
+    struct IMUDataSingle {
+      uint64 timestamp;
+
+      imu_msgs::msg::IMUData imu_data;
+    };
+  };
+};

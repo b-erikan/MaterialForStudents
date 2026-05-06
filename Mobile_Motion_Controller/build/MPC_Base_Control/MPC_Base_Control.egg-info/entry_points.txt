@@ -1,0 +1,2 @@
+[console_scripts]
+mpc_base_control = MPC_Base_Control.mpc_controller_start:main

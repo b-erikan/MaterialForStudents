@@ -1,0 +1,2 @@
+[console_scripts]
+plotter = odom_visualizer.odom_plotter:main

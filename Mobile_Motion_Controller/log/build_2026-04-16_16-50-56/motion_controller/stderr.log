@@ -1,0 +1,10 @@
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KstartControlLoop[m[K()[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:598:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcmd_vx[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  598 |         float  [01;35m[Kcmd_vx[m[K = 0.0f, cmd_vy = 0.0f, cmd_wz = 0.0f;
+      |                [01;35m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:598:31:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcmd_vy[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  598 |         float  cmd_vx = 0.0f, [01;35m[Kcmd_vy[m[K = 0.0f, cmd_wz = 0.0f;
+      |                               [01;35m[K^~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:598:46:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcmd_wz[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  598 |         float  cmd_vx = 0.0f, cmd_vy = 0.0f, [01;35m[Kcmd_wz[m[K = 0.0f;
+      |                                              [01;35m[K^~~~~~[m[K

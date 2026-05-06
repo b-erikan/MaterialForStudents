@@ -1,0 +1,67 @@
+[0.000000] (-) TimerEvent: {}
+[0.000757] (odom_visualizer) JobQueued: {'identifier': 'odom_visualizer', 'dependencies': OrderedDict()}
+[0.000987] (odom_visualizer) JobStarted: {'identifier': 'odom_visualizer'}
+[0.099668] (-) TimerEvent: {}
+[0.199966] (-) TimerEvent: {}
+[0.300254] (-) TimerEvent: {}
+[0.400504] (-) TimerEvent: {}
+[0.501938] (-) TimerEvent: {}
+[0.602211] (-) TimerEvent: {}
+[0.702472] (-) TimerEvent: {}
+[0.802754] (-) TimerEvent: {}
+[0.903020] (-) TimerEvent: {}
+[1.003319] (-) TimerEvent: {}
+[1.103599] (-) TimerEvent: {}
+[1.203850] (-) TimerEvent: {}
+[1.304203] (-) TimerEvent: {}
+[1.404476] (-) TimerEvent: {}
+[1.504793] (-) TimerEvent: {}
+[1.572734] (odom_visualizer) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', 'build/odom_visualizer', 'build', '--build-base', '/home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build', 'install', '--record', '/home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/lrs-rptu/Projects/Ahmet/odom_visualizer', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'lrs-rptu', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver/lib:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/lrs-rptu', 'OLDPWD': '/home/lrs-rptu/Projects/Ahmet/odom_visualizer/odom_visualizer', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1937', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'lrs-rptu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'lrs-rptu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/MobileArm:@/tmp/.ICE-unix/1727,unix/MobileArm:/tmp/.ICE-unix/1727', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/ca09c90f_ab56_4fb2_97a5_173c45d6e406', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.6I3XN3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.137', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs/lib/python3.12/site-packages:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs/lib/python3.12/site-packages:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_mtw_driver:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/xsens_srvs:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/state_estimator:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/motion_controller:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/imu_msgs:/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[1.604918] (-) TimerEvent: {}
+[1.705237] (-) TimerEvent: {}
+[1.805572] (-) TimerEvent: {}
+[1.905915] (-) TimerEvent: {}
+[2.006234] (-) TimerEvent: {}
+[2.048158] (odom_visualizer) StdoutLine: {'line': b'running egg_info\n'}
+[2.048713] (odom_visualizer) StdoutLine: {'line': b'creating build/odom_visualizer/odom_visualizer.egg-info\n'}
+[2.077899] (odom_visualizer) StdoutLine: {'line': b'writing build/odom_visualizer/odom_visualizer.egg-info/PKG-INFO\n'}
+[2.078283] (odom_visualizer) StdoutLine: {'line': b'writing dependency_links to build/odom_visualizer/odom_visualizer.egg-info/dependency_links.txt\n'}
+[2.078577] (odom_visualizer) StdoutLine: {'line': b'writing entry points to build/odom_visualizer/odom_visualizer.egg-info/entry_points.txt\n'}
+[2.078780] (odom_visualizer) StdoutLine: {'line': b'writing requirements to build/odom_visualizer/odom_visualizer.egg-info/requires.txt\n'}
+[2.078978] (odom_visualizer) StdoutLine: {'line': b'writing top-level names to build/odom_visualizer/odom_visualizer.egg-info/top_level.txt\n'}
+[2.079202] (odom_visualizer) StdoutLine: {'line': b"writing manifest file 'build/odom_visualizer/odom_visualizer.egg-info/SOURCES.txt'\n"}
+[2.106301] (-) TimerEvent: {}
+[2.161989] (odom_visualizer) StdoutLine: {'line': b"reading manifest file 'build/odom_visualizer/odom_visualizer.egg-info/SOURCES.txt'\n"}
+[2.163359] (odom_visualizer) StdoutLine: {'line': b"writing manifest file 'build/odom_visualizer/odom_visualizer.egg-info/SOURCES.txt'\n"}
+[2.163607] (odom_visualizer) StdoutLine: {'line': b'running build\n'}
+[2.163901] (odom_visualizer) StdoutLine: {'line': b'running build_py\n'}
+[2.164639] (odom_visualizer) StdoutLine: {'line': b'creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build\n'}
+[2.164810] (odom_visualizer) StdoutLine: {'line': b'creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build/lib\n'}
+[2.164960] (odom_visualizer) StdoutLine: {'line': b'creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build/lib/odom_visualizer\n'}
+[2.165086] (odom_visualizer) StdoutLine: {'line': b'copying odom_visualizer/__init__.py -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build/lib/odom_visualizer\n'}
+[2.165163] (odom_visualizer) StdoutLine: {'line': b'copying odom_visualizer/odom_plotter.py -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build/lib/odom_visualizer\n'}
+[2.165331] (odom_visualizer) StdoutLine: {'line': b'running install\n'}
+[2.181036] (odom_visualizer) StdoutLine: {'line': b'running install_lib\n'}
+[2.206396] (-) TimerEvent: {}
+[2.218858] (odom_visualizer) StdoutLine: {'line': b'creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer\n'}
+[2.219273] (odom_visualizer) StdoutLine: {'line': b'copying /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build/lib/odom_visualizer/__init__.py -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer\n'}
+[2.219480] (odom_visualizer) StdoutLine: {'line': b'copying /home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/build/lib/odom_visualizer/odom_plotter.py -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer\n'}
+[2.219975] (odom_visualizer) StdoutLine: {'line': b'byte-compiling /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer/__init__.py to __init__.cpython-312.pyc\n'}
+[2.220317] (odom_visualizer) StdoutLine: {'line': b'byte-compiling /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer/odom_plotter.py to odom_plotter.cpython-312.pyc\n'}
+[2.221895] (odom_visualizer) StdoutLine: {'line': b'running install_data\n'}
+[2.222171] (odom_visualizer) StdoutLine: {'line': b'creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/share/ament_index\n'}
+[2.222502] (odom_visualizer) StdoutLine: {'line': b'creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/share/ament_index/resource_index\n'}
+[2.222696] (odom_visualizer) StdoutLine: {'line': b'creating /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/share/ament_index/resource_index/packages\n'}
+[2.222879] (odom_visualizer) StdoutLine: {'line': b'copying resource/odom_visualizer -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/share/ament_index/resource_index/packages\n'}
+[2.223120] (odom_visualizer) StdoutLine: {'line': b'copying package.xml -> /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/share/odom_visualizer\n'}
+[2.223298] (odom_visualizer) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.260248] (odom_visualizer) StdoutLine: {'line': b'Copying build/odom_visualizer/odom_visualizer.egg-info to /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/python3.12/site-packages/odom_visualizer-0.0.0-py3.12.egg-info\n'}
+[2.261545] (odom_visualizer) StdoutLine: {'line': b'running install_scripts\n'}
+[2.306502] (-) TimerEvent: {}
+[2.406859] (-) TimerEvent: {}
+[2.492519] (odom_visualizer) StdoutLine: {'line': b'Installing plotter script to /home/lrs-rptu/Projects/Ahmet/odom_visualizer/install/odom_visualizer/lib/odom_visualizer\n'}
+[2.493069] (odom_visualizer) StdoutLine: {'line': b"writing list of installed files to '/home/lrs-rptu/Projects/Ahmet/odom_visualizer/build/odom_visualizer/install.log'\n"}
+[2.506964] (-) TimerEvent: {}
+[2.541091] (odom_visualizer) CommandEnded: {'returncode': 0}
+[2.556407] (odom_visualizer) JobEnded: {'identifier': 'odom_visualizer', 'rc': 0}
+[2.557417] (-) EventReactorShutdown: {}

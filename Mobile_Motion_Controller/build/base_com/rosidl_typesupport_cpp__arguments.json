@@ -1,0 +1,17 @@
+{
+  "package_name": "base_com",
+  "output_dir": "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com/rosidl_typesupport_cpp/base_com",
+  "template_dir": "/opt/ros/jazzy/share/rosidl_typesupport_cpp/resource",
+  "idl_tuples": [
+    "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com/rosidl_adapter/base_com:msg/BaseWheelVel.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/jazzy/lib/rosidl_typesupport_cpp/rosidl_typesupport_cpp",
+    "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_typesupport_cpp/__init__.py",
+    "/opt/ros/jazzy/share/rosidl_typesupport_cpp/resource/action__type_support.cpp.em",
+    "/opt/ros/jazzy/share/rosidl_typesupport_cpp/resource/idl__type_support.cpp.em",
+    "/opt/ros/jazzy/share/rosidl_typesupport_cpp/resource/msg__type_support.cpp.em",
+    "/opt/ros/jazzy/share/rosidl_typesupport_cpp/resource/srv__type_support.cpp.em",
+    "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/base_com/rosidl_adapter/base_com/msg/BaseWheelVel.idl"
+  ]
+}

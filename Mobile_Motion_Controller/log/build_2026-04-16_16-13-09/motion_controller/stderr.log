@@ -1,0 +1,7 @@
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[KstartControlLoop[m[K()[m[K’:
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:559:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kmpc_period[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  559 |     const int [01;35m[Kmpc_period[m[K = static_cast<int>(
+      |               [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/src/motion_controller/src/motion_control.cpp:563:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kloop_ctr[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  563 |     size_t [01;35m[Kloop_ctr[m[K = 0;
+      |            [01;35m[K^~~~~~~~[m[K

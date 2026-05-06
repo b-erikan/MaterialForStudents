@@ -1,0 +1,205 @@
+[0.000000] (-) TimerEvent: {}
+[0.000543] (state_estimator) JobQueued: {'identifier': 'state_estimator', 'dependencies': OrderedDict()}
+[0.000589] (state_estimator) JobStarted: {'identifier': 'state_estimator'}
+[0.018179] (state_estimator) JobProgress: {'identifier': 'state_estimator', 'progress': 'cmake'}
+[0.019063] (state_estimator) Command: {'cmd': ['/usr/bin/cmake', '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator', '-DCMAKE_INSTALL_PREFIX=/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator'], 'cwd': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'lrs-rptu', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/lrs-rptu', 'OLDPWD': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '4806', 'IM_CONFIG_CHECK_ENV': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'lrs-rptu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'lrs-rptu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/MobileArm:@/tmp/.ICE-unix/4379,unix/MobileArm:/tmp/.ICE-unix/4379', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/47147dcc_edcd_44af_9564_b12c57b65fc6', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RAHMM3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.110', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099717] (-) TimerEvent: {}
+[0.200117] (-) TimerEvent: {}
+[0.222805] (state_estimator) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.300307] (-) TimerEvent: {}
+[0.375836] (state_estimator) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.400460] (-) TimerEvent: {}
+[0.401391] (state_estimator) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.500586] (-) TimerEvent: {}
+[0.530912] (state_estimator) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.542642] (state_estimator) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.543246] (state_estimator) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.543977] (state_estimator) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.556312] (state_estimator) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.600676] (-) TimerEvent: {}
+[0.680889] (state_estimator) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.696737] (state_estimator) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.697136] (state_estimator) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.697718] (state_estimator) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.700810] (-) TimerEvent: {}
+[0.705701] (state_estimator) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.800988] (-) TimerEvent: {}
+[0.898394] (state_estimator) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.901102] (-) TimerEvent: {}
+[1.001381] (-) TimerEvent: {}
+[1.062077] (state_estimator) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[1.101482] (-) TimerEvent: {}
+[1.131036] (state_estimator) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[1.152545] (state_estimator) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[1.180053] (state_estimator) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.201586] (-) TimerEvent: {}
+[1.212787] (state_estimator) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.301701] (-) TimerEvent: {}
+[1.342275] (state_estimator) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[1.348565] (state_estimator) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.401802] (-) TimerEvent: {}
+[1.478226] (state_estimator) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[1.501919] (-) TimerEvent: {}
+[1.513317] (state_estimator) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[1.556124] (state_estimator) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.602035] (-) TimerEvent: {}
+[1.690693] (state_estimator) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[1.702126] (-) TimerEvent: {}
+[1.792658] (state_estimator) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[1.802227] (-) TimerEvent: {}
+[1.842718] (state_estimator) StdoutLine: {'line': b'-- Found tf2: 0.36.19 (/opt/ros/jazzy/share/tf2/cmake)\n'}
+[1.852514] (state_estimator) StdoutLine: {'line': b'-- Found tf2_ros: 0.36.19 (/opt/ros/jazzy/share/tf2_ros/cmake)\n'}
+[1.902373] (-) TimerEvent: {}
+[2.002633] (-) TimerEvent: {}
+[2.072266] (state_estimator) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.36.19 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)\n'}
+[2.094294] (state_estimator) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)\n'}
+[2.096700] (state_estimator) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[2.096985] (state_estimator) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[2.102746] (-) TimerEvent: {}
+[2.203003] (-) TimerEvent: {}
+[2.224364] (state_estimator) StdoutLine: {'line': b'-- Configuring done (2.2s)\n'}
+[2.247822] (state_estimator) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[2.257109] (state_estimator) StdoutLine: {'line': b'-- Build files have been written to: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator\n'}
+[2.268872] (state_estimator) CommandEnded: {'returncode': 0}
+[2.269582] (state_estimator) JobProgress: {'identifier': 'state_estimator', 'progress': 'build'}
+[2.270602] (state_estimator) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator', '--', '-j8', '-l8'], 'cwd': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'lrs-rptu', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/lrs-rptu', 'OLDPWD': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '4806', 'IM_CONFIG_CHECK_ENV': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'lrs-rptu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'lrs-rptu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/MobileArm:@/tmp/.ICE-unix/4379,unix/MobileArm:/tmp/.ICE-unix/4379', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/47147dcc_edcd_44af_9564_b12c57b65fc6', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RAHMM3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.110', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[2.303126] (-) TimerEvent: {}
+[2.342017] (state_estimator) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/mecanum_odometry.dir/src/mecanum_odometry.cpp.o\x1b[0m\n'}
+[2.403250] (-) TimerEvent: {}
+[2.503534] (-) TimerEvent: {}
+[2.603797] (-) TimerEvent: {}
+[2.704092] (-) TimerEvent: {}
+[2.804412] (-) TimerEvent: {}
+[2.904703] (-) TimerEvent: {}
+[3.005147] (-) TimerEvent: {}
+[3.105421] (-) TimerEvent: {}
+[3.205713] (-) TimerEvent: {}
+[3.306026] (-) TimerEvent: {}
+[3.406321] (-) TimerEvent: {}
+[3.506628] (-) TimerEvent: {}
+[3.606916] (-) TimerEvent: {}
+[3.707204] (-) TimerEvent: {}
+[3.807503] (-) TimerEvent: {}
+[3.907867] (-) TimerEvent: {}
+[4.008199] (-) TimerEvent: {}
+[4.108484] (-) TimerEvent: {}
+[4.208780] (-) TimerEvent: {}
+[4.309085] (-) TimerEvent: {}
+[4.409434] (-) TimerEvent: {}
+[4.509713] (-) TimerEvent: {}
+[4.609952] (-) TimerEvent: {}
+[4.710254] (-) TimerEvent: {}
+[4.810530] (-) TimerEvent: {}
+[4.910820] (-) TimerEvent: {}
+[5.011100] (-) TimerEvent: {}
+[5.111386] (-) TimerEvent: {}
+[5.211663] (-) TimerEvent: {}
+[5.311950] (-) TimerEvent: {}
+[5.412264] (-) TimerEvent: {}
+[5.512556] (-) TimerEvent: {}
+[5.612782] (-) TimerEvent: {}
+[5.713065] (-) TimerEvent: {}
+[5.813334] (-) TimerEvent: {}
+[5.913652] (-) TimerEvent: {}
+[6.013939] (-) TimerEvent: {}
+[6.114225] (-) TimerEvent: {}
+[6.214474] (-) TimerEvent: {}
+[6.314851] (-) TimerEvent: {}
+[6.415422] (-) TimerEvent: {}
+[6.515778] (-) TimerEvent: {}
+[6.616050] (-) TimerEvent: {}
+[6.716337] (-) TimerEvent: {}
+[6.816669] (-) TimerEvent: {}
+[6.917031] (-) TimerEvent: {}
+[7.017391] (-) TimerEvent: {}
+[7.117702] (-) TimerEvent: {}
+[7.218023] (-) TimerEvent: {}
+[7.318301] (-) TimerEvent: {}
+[7.418582] (-) TimerEvent: {}
+[7.518877] (-) TimerEvent: {}
+[7.619151] (-) TimerEvent: {}
+[7.719433] (-) TimerEvent: {}
+[7.819986] (-) TimerEvent: {}
+[7.920321] (-) TimerEvent: {}
+[8.020608] (-) TimerEvent: {}
+[8.120917] (-) TimerEvent: {}
+[8.221308] (-) TimerEvent: {}
+[8.321578] (-) TimerEvent: {}
+[8.421875] (-) TimerEvent: {}
+[8.523779] (-) TimerEvent: {}
+[8.624175] (-) TimerEvent: {}
+[8.724449] (-) TimerEvent: {}
+[8.826781] (-) TimerEvent: {}
+[8.927130] (-) TimerEvent: {}
+[9.027415] (-) TimerEvent: {}
+[9.127764] (-) TimerEvent: {}
+[9.228023] (-) TimerEvent: {}
+[9.328319] (-) TimerEvent: {}
+[9.428596] (-) TimerEvent: {}
+[9.528852] (-) TimerEvent: {}
+[9.629099] (-) TimerEvent: {}
+[9.729391] (-) TimerEvent: {}
+[9.829666] (-) TimerEvent: {}
+[9.929985] (-) TimerEvent: {}
+[10.030264] (-) TimerEvent: {}
+[10.130541] (-) TimerEvent: {}
+[10.230827] (-) TimerEvent: {}
+[10.331138] (-) TimerEvent: {}
+[10.431418] (-) TimerEvent: {}
+[10.531681] (-) TimerEvent: {}
+[10.631967] (-) TimerEvent: {}
+[10.732210] (-) TimerEvent: {}
+[10.832509] (-) TimerEvent: {}
+[10.932789] (-) TimerEvent: {}
+[11.033051] (-) TimerEvent: {}
+[11.133338] (-) TimerEvent: {}
+[11.233615] (-) TimerEvent: {}
+[11.333896] (-) TimerEvent: {}
+[11.434209] (-) TimerEvent: {}
+[11.536786] (-) TimerEvent: {}
+[11.637144] (-) TimerEvent: {}
+[11.737460] (-) TimerEvent: {}
+[11.837783] (-) TimerEvent: {}
+[11.938067] (-) TimerEvent: {}
+[12.038391] (-) TimerEvent: {}
+[12.138808] (-) TimerEvent: {}
+[12.239273] (-) TimerEvent: {}
+[12.339528] (-) TimerEvent: {}
+[12.439841] (-) TimerEvent: {}
+[12.540142] (-) TimerEvent: {}
+[12.640429] (-) TimerEvent: {}
+[12.740742] (-) TimerEvent: {}
+[12.841042] (-) TimerEvent: {}
+[12.941371] (-) TimerEvent: {}
+[12.956109] (state_estimator) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable mecanum_odometry\x1b[0m\n'}
+[13.041531] (-) TimerEvent: {}
+[13.141845] (-) TimerEvent: {}
+[13.242146] (-) TimerEvent: {}
+[13.342444] (-) TimerEvent: {}
+[13.442727] (-) TimerEvent: {}
+[13.510976] (state_estimator) StdoutLine: {'line': b'[100%] Built target mecanum_odometry\n'}
+[13.525035] (state_estimator) CommandEnded: {'returncode': 0}
+[13.525746] (state_estimator) JobProgress: {'identifier': 'state_estimator', 'progress': 'install'}
+[13.536650] (state_estimator) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator'], 'cwd': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'lrs-rptu', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/lrs-rptu', 'OLDPWD': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '4806', 'IM_CONFIG_CHECK_ENV': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'lrs-rptu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'lrs-rptu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/MobileArm:@/tmp/.ICE-unix/4379,unix/MobileArm:/tmp/.ICE-unix/4379', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/47147dcc_edcd_44af_9564_b12c57b65fc6', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RAHMM3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.110', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/build/state_estimator', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/base_com:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[13.542798] (-) TimerEvent: {}
+[13.547572] (state_estimator) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[13.547950] (state_estimator) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/lib/state_estimator/mecanum_odometry\n'}
+[13.556754] (state_estimator) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/lib/state_estimator/mecanum_odometry" to ""\n'}
+[13.557079] (state_estimator) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/ament_index/resource_index/package_run_dependencies/state_estimator\n'}
+[13.557233] (state_estimator) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/ament_index/resource_index/parent_prefix_path/state_estimator\n'}
+[13.557362] (state_estimator) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/environment/ament_prefix_path.sh\n'}
+[13.557485] (state_estimator) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/environment/ament_prefix_path.dsv\n'}
+[13.557606] (state_estimator) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/environment/path.sh\n'}
+[13.557783] (state_estimator) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/environment/path.dsv\n'}
+[13.557912] (state_estimator) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/local_setup.bash\n'}
+[13.558096] (state_estimator) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/local_setup.sh\n'}
+[13.558233] (state_estimator) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/local_setup.zsh\n'}
+[13.558430] (state_estimator) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/local_setup.dsv\n'}
+[13.558597] (state_estimator) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/package.dsv\n'}
+[13.558793] (state_estimator) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/ament_index/resource_index/packages/state_estimator\n'}
+[13.558917] (state_estimator) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/cmake/state_estimatorConfig.cmake\n'}
+[13.559039] (state_estimator) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/cmake/state_estimatorConfig-version.cmake\n'}
+[13.559155] (state_estimator) StdoutLine: {'line': b'-- Installing: /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/state_estimator/install/state_estimator/share/state_estimator/package.xml\n'}
+[13.561451] (state_estimator) CommandEnded: {'returncode': 0}
+[13.583284] (state_estimator) JobEnded: {'identifier': 'state_estimator', 'rc': 0}
+[13.584524] (-) EventReactorShutdown: {}

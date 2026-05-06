@@ -1,0 +1,32 @@
+running egg_info
+creating ../../build/MPC_Base_Control/MPC_Base_Control.egg-info
+writing ../../build/MPC_Base_Control/MPC_Base_Control.egg-info/PKG-INFO
+writing dependency_links to ../../build/MPC_Base_Control/MPC_Base_Control.egg-info/dependency_links.txt
+writing entry points to ../../build/MPC_Base_Control/MPC_Base_Control.egg-info/entry_points.txt
+writing requirements to ../../build/MPC_Base_Control/MPC_Base_Control.egg-info/requires.txt
+writing top-level names to ../../build/MPC_Base_Control/MPC_Base_Control.egg-info/top_level.txt
+writing manifest file '../../build/MPC_Base_Control/MPC_Base_Control.egg-info/SOURCES.txt'
+reading manifest file '../../build/MPC_Base_Control/MPC_Base_Control.egg-info/SOURCES.txt'
+writing manifest file '../../build/MPC_Base_Control/MPC_Base_Control.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/MPC_Base_Control/build
+creating /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/MPC_Base_Control/build/lib
+creating /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/MPC_Base_Control/build/lib/MPC_Base_Control
+copying MPC_Base_Control/__init__.py -> /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/MPC_Base_Control/build/lib/MPC_Base_Control
+running install
+running install_lib
+creating /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/MPC_Base_Control/lib/python3.12/site-packages/MPC_Base_Control
+copying /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/MPC_Base_Control/build/lib/MPC_Base_Control/__init__.py -> /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/MPC_Base_Control/lib/python3.12/site-packages/MPC_Base_Control
+byte-compiling /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/MPC_Base_Control/lib/python3.12/site-packages/MPC_Base_Control/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/MPC_Base_Control/share/ament_index
+creating /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/MPC_Base_Control/share/ament_index/resource_index
+creating /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/MPC_Base_Control/share/ament_index/resource_index/packages
+copying resource/MPC_Base_Control -> /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/MPC_Base_Control/share/ament_index/resource_index/packages
+copying package.xml -> /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/MPC_Base_Control/share/MPC_Base_Control
+running install_egg_info
+Copying ../../build/MPC_Base_Control/MPC_Base_Control.egg-info to /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/MPC_Base_Control/lib/python3.12/site-packages/MPC_Base_Control-0.0.0-py3.12.egg-info
+running install_scripts
+Installing mpc_base_control script to /home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/install/MPC_Base_Control/lib/MPC_Base_Control
+writing list of installed files to '/home/lrs-rptu/Projects/Ahmet/Mobile_Motion_Controller/build/MPC_Base_Control/install.log'
